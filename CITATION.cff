@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Cite the version and exercise used, and disclose any changes to the controls."
+title: "Nth Peak evaluation examples"
+authors:
+  - name: "Nth Peak"
+version: "1.0.0"
+date-released: 2026-12-21
+repository-code: "https://github.com/czstudio/nthpeak-evaluation-examples"
+url: "https://www.nthpeak.tech/company-brief"
+abstract: "Synthetic controls for regression testing, numerical scoring, workbook integrity and chart annotation sensitivity."
+keywords:
+  - agent evaluation
+  - scientific computing
+  - regression testing
+  - multimodal reasoning
