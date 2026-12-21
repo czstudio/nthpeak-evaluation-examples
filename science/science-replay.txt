@@ -1,0 +1,39 @@
+Nth Peak | Scientific evaluation replay record | 2026-12-19
+Synthetic calibration example. Keep the reference and controls with reviewers.
+
+Task ID and version:
+Input version / selection / units / missing-value policy:
+Interpreter, package versions, operating system and hardware:
+Allowed tools / resource limit / timeout rule:
+Random generator / seed / repeats / aggregation, if applicable:
+Statistic / divisor / precision and rounding:
+Output file / field / required units:
+Reviewer reference / tolerance / inclusive or exclusive bounds:
+Observed value / error / verdict / first discrepancy:
+Reviewer and run date:
+
+Worked example
+Input: all three observations [2, 4, 6] ms, no missing values.
+Environment: Python 3.10+ standard library. No network or random inputs.
+Task: report the population standard deviation, with divisor N.
+Output: sd_ms, a finite number in milliseconds. Compare before rounding.
+Rule: absolute error <= 0.001 ms. Relative tolerance is zero.
+Missing output, a timeout or a non-finite value fails. Record the cause.
+Expected verdicts: population passes, sample fails.
+
+Copy only the lines between BEGIN and END into a Python file.
+
+BEGIN
+import math
+import platform
+import statistics
+print(platform.python_version(), platform.system(), platform.machine())
+data = [2.0, 4.0, 6.0]
+reference = math.sqrt(8 / 3)
+for label, function in [('population', statistics.pstdev), ('sample', statistics.stdev)]:
+    sd_ms = function(data)
+    error = abs(sd_ms - reference)
+    passed = math.isfinite(sd_ms) and error <= 0.001
+    print(label, f'{sd_ms:.6f}', f'{error:.6f}', 'PASS' if passed else 'FAIL')
+    assert passed == (label == 'population')
+END

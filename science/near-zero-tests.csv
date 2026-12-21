@@ -1,0 +1,6 @@
+case,reference_nA,prediction_nA,absolute_error_nA,limit_nA,expected
+zero_edge,0,2,2,2,pass
+zero_outside,0,-3,3,2,fail
+sign_flip,1,-1,2,2,pass
+rule_check,100,103,3,2,fail
+relative_edge,1000,1010,10,10,pass
