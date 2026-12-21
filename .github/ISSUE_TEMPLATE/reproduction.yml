@@ -1,0 +1,69 @@
+name: Reproduction report
+description: Record a matching result or a discrepancy in a public Nth Peak example.
+title: "[Reproduction] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use only the [public synthetic examples](https://www.nthpeak.tech/evaluation-examples).
+        This issue is public. Omit personal details, credentials, private paths, customer data, proprietary tasks and hidden test answers.
+        Report only checks you actually ran. A matching result verifies that exercise in your setup.
+  - type: dropdown
+    id: exercise
+    attributes:
+      label: Which example did you run?
+      options:
+        - Full suite
+        - Code repair
+        - Spreadsheet editing
+        - Numerical replay
+        - Fourier frequency units
+        - Chart annotation
+        - Policy citations
+        - Retry coverage
+        - Candidate selection
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Release tag or commit
+      placeholder: v1.2.0
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Observed outcome
+      options:
+        - Matched the published result
+        - Different result
+        - Unable to finish the run
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Software versions
+      description: Include the operating system, Python version and LibreOffice version if applicable. Omit device names.
+    validations:
+      required: true
+  - type: textarea
+    id: procedure
+    attributes:
+      label: Commands and changes
+      description: Use relative paths. Explain any altered input, dependency or scoring rule. State whether you ran the optional spreadsheet recalculation.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: Expected and observed values
+      description: Include the case name, units and first difference, if any. For a failed run, summarize the error without uploading raw logs.
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Optional public write-up
+      description: Link only to supporting evidence you are allowed to share publicly.

@@ -68,6 +68,12 @@ These three scripts require only Python 3.10 or later. Run them individually fro
 
 All results describe the supplied controls. None measure the performance of a particular model.
 
+## Report a reproduction
+
+[Share a matching result or report a discrepancy](https://github.com/czstudio/nthpeak-evaluation-examples/issues/new?template=reproduction.yml) after running a public example. Include the release tag, software versions, command and observed values. For example, the [policy citation control](context/README.md) should accept 8 of 24 first-document answers. If you observe a different count, identify the first case that differs.
+
+GitHub issues are public. Use only the supplied synthetic material. Omit private data, local account names, full logs and hidden answers. For the eight methods and their original articles, see [Nth Peak’s reproduction guide](https://www.nthpeak.tech/evaluation-examples).
+
 ## Citation and reuse
 
 Cite Nth Peak, *Evaluation examples*, the exercise name and the specific Git commit you used. Link to the corresponding method and report any changes to inputs or scoring. These files are public for inspection. Contact contact@nthpeak.tech for redistribution or training rights. Commercial collections are scoped separately.
