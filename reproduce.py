@@ -120,11 +120,31 @@ def charts():
         return {"changed_regions": regions, "fictional_pairs": dict(pairs)}
 
 
+def additional_controls():
+    citations = json.loads("\n".join(run("context/citations.py", "controls")))
+    check("applicability", {k: v["accepted"] for k,v in citations.items()},
+          {"governing_page": 24, "first_page": 8, "latest_publication": 6,
+           "correct_amount_wrong_page": 0})
+    run("context/test_citations.py")
+    spectrum = run("experiments/spectrum.py")
+    check("frequency table", spectrum, (ROOT / "experiments/spectrum.csv").read_text().splitlines())
+    cases = list(csv.DictReader(spectrum))
+    scores = [sum(int(row[key]) for row in cases) for key in ("index_as_hz_pass", "converted_hz_pass")]
+    check("frequency scores", scores, [9, 24])
+    retry = run("experiments/retries.py")
+    check("retry coverage", [float(s.split()[-1]) for s in retry], [0.25]*5+[0.5,0.75,1.0])
+    selection = run("experiments/selection.py")
+    check("selection probability", selection, ["1 2.07%", "10 18.87%", "20 34.18%", "50 64.85%", "100 87.65%"])
+    return {"citation_controls": citations, "frequency_passes": scores,
+            "retry_coverage": retry, "selection_probabilities": selection}
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--recalculate", action="store_true", help="Run LibreOffice on temporary copies")
     args = parser.parse_args()
     report = {"coding": coding(), "science": science(), "workbooks": workbook(), "charts": charts()}
+    report.update(additional_controls())
     if args.recalculate:
         report["six_units"] = recalculate()
     print(json.dumps(report, indent=2))

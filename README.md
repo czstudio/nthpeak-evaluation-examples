@@ -1,16 +1,16 @@
 # Nth Peak evaluation examples
 
-Four small, synthetic exercises for testing a grader before evaluating a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
+[Nth Peak](https://www.nthpeak.tech/about) publishes eight small, synthetic exercises for testing a grader before evaluating a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Reproduce all four examples
+## Reproduce all eight examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.1.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.2.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
 ```
 
-The command installs openpyxl and Pillow in an isolated environment and writes a JSON report. It checks the two different coding failures, numerical verdicts, workbook formulas and cached totals, pixel differences inside both legend regions, the absence of differences elsewhere, and the ten fictional paired outcomes. A discrepancy stops the run with a nonzero exit code.
+The command installs openpyxl and Pillow in an isolated environment and writes a JSON report. It checks the two different coding failures, numerical verdicts, workbook formulas and cached totals, pixel differences inside both legend regions, the absence of differences elsewhere, and the ten fictional paired outcomes. It also checks policy citations across all six document orders, frequency calculations, retry coverage and selection probabilities. A discrepancy stops the run with a nonzero exit code.
 
 For an actual spreadsheet recalculation, install LibreOffice and run:
 
@@ -51,6 +51,22 @@ Extract [the workbook kit](agents/workbook-audit.zip). Follow README.txt in a re
 ## 4. Does a legend reveal the answer?
 
 Extract [the chart pair](charts/legend-test.zip). Send each PNG and question.txt separately to a fresh evaluator. Keep reviewer-only.txt and practice.csv out of the input. The paired outcomes are fictional. [Interpret the contrast](https://www.nthpeak.tech/blog/chart-legend-leakage).
+
+## 5. Can the right answer cite the wrong page?
+
+[Generate 24 prompts or grade your responses](context/README.md). A deliberately misleading control quotes an existing amount accurately and returns the correct final value on every question. It cites the wrong authority all 24 times. [Why document scope matters](https://www.nthpeak.tech/blog/long-context-citation-audit).
+
+## 6–8. Numerical and agent experiments
+
+These three scripts require only Python 3.10 or later. Run them individually from the repository root.
+
+|Command|Result to check|Method|
+|---|---|---|
+|`python3 experiments/spectrum.py`|Taking the bin number as hertz passes 9/24 cases. Conversion passes 24/24.|[FFT experiment](https://www.nthpeak.tech/blog/terminal-spectrum) and [reference CSV](experiments/spectrum.csv)|
+|`python3 experiments/retries.py`|Both groups average 25% per attempt. Four attempts cover 25% versus 100% of tasks.|[Agent retries](https://www.nthpeak.tech/blog/pass-at-k-agent-reliability)|
+|`python3 experiments/selection.py`|Under the stated independence assumptions, the chance that at least one of 50 candidates passes 15 or more of 20 items is 64.85%.|[Selection bias](https://www.nthpeak.tech/blog/research-agent-selection-bias)|
+
+All results describe the supplied controls. None measure the performance of a particular model.
 
 ## Citation and reuse
 

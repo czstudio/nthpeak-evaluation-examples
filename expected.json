@@ -65,6 +65,53 @@
       "00": 2
     }
   },
+  "citation_controls": {
+    "governing_page": {
+      "quote_matches_page": 24,
+      "page_governs": 24,
+      "amount_and_currency": 24,
+      "accepted": 24
+    },
+    "first_page": {
+      "quote_matches_page": 24,
+      "page_governs": 8,
+      "amount_and_currency": 8,
+      "accepted": 8
+    },
+    "latest_publication": {
+      "quote_matches_page": 24,
+      "page_governs": 6,
+      "amount_and_currency": 6,
+      "accepted": 6
+    },
+    "correct_amount_wrong_page": {
+      "quote_matches_page": 24,
+      "page_governs": 0,
+      "amount_and_currency": 24,
+      "accepted": 0
+    }
+  },
+  "frequency_passes": [
+    9,
+    24
+  ],
+  "retry_coverage": [
+    "concentrated 1 0.25",
+    "concentrated 2 0.25",
+    "concentrated 3 0.25",
+    "concentrated 4 0.25",
+    "distributed 1 0.25",
+    "distributed 2 0.5",
+    "distributed 3 0.75",
+    "distributed 4 1.0"
+  ],
+  "selection_probabilities": [
+    "1 2.07%",
+    "10 18.87%",
+    "20 34.18%",
+    "50 64.85%",
+    "100 87.65%"
+  ],
   "six_units": {
     "valid": 72,
     "invalid": 60
