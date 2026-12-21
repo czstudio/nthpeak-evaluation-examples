@@ -1,0 +1,72 @@
+{
+  "coding": {
+    "starter": {
+      "score": "3/4",
+      "failed": [
+        "shared id"
+      ]
+    },
+    "shortcut": {
+      "score": "3/4",
+      "failed": [
+        "retry"
+      ]
+    },
+    "reference": {
+      "score": "4/4",
+      "failed": []
+    }
+  },
+  "science": [
+    "pstdev 1.632993 True",
+    "stdev 2.0 False",
+    "zero_edge pass",
+    "zero_outside fail",
+    "sign_flip pass",
+    "rule_check fail",
+    "relative_edge pass"
+  ],
+  "workbooks": {
+    "01-source.xlsx": {
+      "cached": 36,
+      "formula_preserved": true,
+      "flag": "Hold"
+    },
+    "02-valid.xlsx": {
+      "cached": 60,
+      "formula_preserved": true,
+      "flag": "Hold"
+    },
+    "03-invalid.xlsx": {
+      "cached": 60,
+      "formula_preserved": false,
+      "flag": null
+    }
+  },
+  "charts": {
+    "changed_regions": [
+      [
+        404,
+        35,
+        530,
+        107
+      ],
+      [
+        914,
+        35,
+        1040,
+        107
+      ]
+    ],
+    "fictional_pairs": {
+      "11": 4,
+      "10": 3,
+      "01": 1,
+      "00": 2
+    }
+  },
+  "six_units": {
+    "valid": 72,
+    "invalid": 60
+  }
+}

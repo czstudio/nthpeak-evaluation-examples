@@ -3,7 +3,7 @@ message: "Cite the version and exercise used, and disclose any changes to the co
 title: "Nth Peak evaluation examples"
 authors:
   - name: "Nth Peak"
-version: "1.0.0"
+version: "1.1.0"
 date-released: 2026-12-21
 repository-code: "https://github.com/czstudio/nthpeak-evaluation-examples"
 url: "https://www.nthpeak.tech/company-brief"

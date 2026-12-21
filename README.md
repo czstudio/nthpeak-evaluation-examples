@@ -2,6 +2,24 @@
 
 Four small, synthetic exercises for testing a grader before evaluating a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Reproduce all four examples
+
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.1.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+
+```sh
+uv run reproduce.py
+```
+
+The command installs openpyxl and Pillow in an isolated environment and writes a JSON report. It checks the two different coding failures, numerical verdicts, workbook formulas and cached totals, pixel differences inside both legend regions, the absence of differences elsewhere, and the ten fictional paired outcomes. A discrepancy stops the run with a nonzero exit code.
+
+For an actual spreadsheet recalculation, install LibreOffice and run:
+
+```sh
+uv run reproduce.py --recalculate
+```
+
+This changes the quantity to six in temporary copies and checks the recalculated totals of 72 and 60. The original files stay unchanged. Compare the output to [the complete expected report](expected.json). Without LibreOffice, the first command skips the six-unit intervention. For individual coding and science checks, Python alone is enough.
+
 ## 1. Does a fix preserve retry handling?
 
 Use Python 3.10 or later, standard library only. From the repository root run each command separately.
