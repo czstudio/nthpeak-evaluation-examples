@@ -40,6 +40,12 @@ Repair only `coding/ledger.py`. Each account has its own event IDs. Count only t
 
 A single regression test rewards the shortcut. Even the two scores of 3/4 obscure which requirement broke. Retain case-level outcomes. This is a teaching fixture with visible tests, not a secure execution environment. Run only reviewed code.
 
+### A patch that passes all four tests
+
+Run `python3 -B coding/replay_audit.py` and compare stdout to [replay_counts.csv](coding/replay_counts.csv). This separate audit covers all 9,840 nonempty strings of length at most eight over X (A, 1, +10), Y (B, 1, +7), Z (A, 2, −2). Every row is posted. A repeated symbol is an identical delivery. The adjacent-only implementation passes the original suite and fails 9,312 traces. The oracle computes balances from symbol presence. The script checks the counts against a run-count formula and rejects any reference mismatch.
+
+The shortest witness XYX should yield A=10, B=7. The adjacent-only patch yields A=20, B=7. The output-only check also misses some duplicate writes that cancel. For example, XXZZZZZZ yields A=8 with both the shortcut and reference. Do not infer production or model failure rates from this finite enumeration. [Method, derivation and scope](https://www.nthpeak.tech/blog/coding-agent-regression-tests).
+
 ## 2. Can a reviewer replay a numerical grade?
 
 Run `python3 science/replay.py`. Population and sample standard deviations of [2, 4, 6] are 1.632993 and 2.000000 ms. Only the first matches the population specification within 0.001 ms. The five separate boundary controls should return pass, fail, pass, fail, pass. See [replay record](https://www.nthpeak.tech/blog/scientific-replay-record) and [near-zero tolerances](https://www.nthpeak.tech/blog/scoring-near-zero).

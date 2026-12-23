@@ -1,0 +1,9 @@
+length,traces,starter_fail,shortcut_fail,adjacent_fail,reference_fail,first_adjacent_failure
+1,3,0,0,0,0,
+2,9,2,3,0,0,
+3,27,12,21,6,0,XYX
+4,81,50,81,42,0,XXYX
+5,243,180,243,180,0,XXXYX
+6,729,602,729,636,0,XXXXYX
+7,2187,1932,2187,2058,0,XXXXXYX
+8,6561,6050,6533,6390,0,XXXXXXYX
