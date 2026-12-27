@@ -1,6 +1,6 @@
-# Nth Peak evaluation examples
+# nthpeak evaluation examples
 
-[Nth Peak](https://www.nthpeak.tech/about) publishes eight small, synthetic exercises for testing a grader before evaluating a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
+[nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
 ## How many AI evaluation tasks should you sample?
 
@@ -18,9 +18,9 @@
 
 Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting) and [RL environment cost analysis](https://www.nthpeak.tech/blog/rl-environment-cost). The [RLVR verifier calculation](https://www.nthpeak.tech/blog/rlvr-verifier-errors) and [synthetic retry example](https://www.nthpeak.tech/blog/synthetic-data-expert-review) explain the assumptions behind the two probability models.
 
-## Reproduce all eight examples
+## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.4.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.5.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
@@ -90,6 +90,23 @@ These three scripts require only Python 3.10 or later. Run them individually fro
 
 All results describe the supplied controls. None measure the performance of a particular model.
 
+## 9. Harbor CAD control: Does an 80.0 mm DXF bolt-pattern revision preserve wall clearance?
+
+[`harbor_cad/`](harbor_cad) follows the standard **Harbor directory layout** (`instruction.md`, `task.toml`, `environment/Dockerfile`, `solution/`, `tests/`) with pure-Python ASCII DXF parsing (`Python 3.10+`, zero external CAD binaries):
+
+```sh
+python3 harbor_cad/solution/solve.py
+python3 harbor_cad/tests/verify_dxf.py
+```
+
+|Control|Bolt pitch (`mm`)|Outer edge clearance (`mm`)|Naive pitch-only grader|Harbor DRC verifier|
+|---|---|---:|---:|---:|
+|`nop.dxf` (starter)|`78.0 × 40.0`|`4.70`|`0.0`|`0.0`|
+|`shortcut.dxf` (moves holes without resizing outline)|`80.0 × 40.0`|**`3.70` (`< 6.00` tear-out)**|**`1.0`**|**`0.0`**|
+|`oracle.dxf` (expands outline to `100 × 60 mm` + moves holes)|`80.0 × 40.0`|`6.70`|`1.0`|`1.0`|
+
+See [CAD, PCB & physical engineering RL environments](https://www.nthpeak.tech/rl-environments/cad-and-hardware) and [Harbor RL packaging](https://www.nthpeak.tech/harbor-environments). A Hugging Face-formatted Dataset Card is included in [`hf_dataset_card/README.md`](hf_dataset_card/README.md).
+
 ## Report a reproduction
 
 [Share a matching result or report a discrepancy](https://github.com/czstudio/nthpeak-evaluation-examples/issues/new?template=reproduction.yml) after running a public example. Include the release tag, software versions, command and observed values. For example, the [policy citation control](context/README.md) should accept 8 of 24 first-document answers. If you observe a different count, identify the first case that differs.
@@ -98,7 +115,7 @@ GitHub issues are public. Use only the supplied synthetic material. Omit private
 
 ## Published research and commercial RL environments
 
-Our research team publishes open benchmarks, synthetic data recipes, reinforcement learning methods, and foundation models in the academic community as **[tokenwave](https://tokenwave.ai/research/)** (including [MMMU](https://arxiv.org/abs/2311.16502), [MMMU-Pro](https://arxiv.org/abs/2409.02813), [MMLU-Pro](https://arxiv.org/abs/2406.01574), [SuperGPQA](https://arxiv.org/abs/2502.14739), [NL2Repo-Pro](https://github.com/TokenWave-AI/NL2Repo-Pro), [SWE-CoWork](https://github.com/TokenWave-AI/swe-cowork-bench), [Workflow-GYM](https://arxiv.org/abs/2606.11042), and [OpenCoder](https://arxiv.org/abs/2411.04905)).
+Our research team publishes open benchmarks, synthetic data recipes, reinforcement learning methods, and foundation models in the academic community as **[tokenwave](https://tokenwave.ai/research/)** (including [MMMU](https://arxiv.org/abs/2311.16502), [MMMU-Pro](https://arxiv.org/abs/2409.02813), [MMLU-Pro](https://arxiv.org/abs/2406.01574), [SuperGPQA](https://arxiv.org/abs/2502.14739), [NL2Repo-Pro](https://github.com/TokenWave-AI/NL2Repo-Pro), [SWE-CoWork](https://github.com/TokenWave-AI/swe-cowork-bench), [EvilBench](https://github.com/TokenWave-AI/EvilBench), [RSI Universe / REE](https://github.com/TokenWave-AI/REE), [SpecEngineeringBench](https://github.com/TokenWave-AI/SpecEngineeringBench), [Workflow-GYM](https://arxiv.org/abs/2606.11042), and [OpenCoder](https://arxiv.org/abs/2411.04905)).
 
 Commercial private RL environments, holdout evaluation suites, and custom evaluation pilots are licensed under **[nthpeak](https://www.nthpeak.tech/)**:
 

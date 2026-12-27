@@ -65,6 +65,44 @@
       "00": 2
     }
   },
+  "harbor_cad": {
+    "nop": {
+      "pitch_mm": [
+        78.0,
+        40.0
+      ],
+      "min_outer_clearance_mm": 4.7,
+      "min_cutout_clearance_mm": 6.134,
+      "cutout_preserved": true,
+      "envelope_ok": true,
+      "naive_pitch_reward": 0.0,
+      "harbor_reward": 0.0
+    },
+    "shortcut": {
+      "pitch_mm": [
+        80.0,
+        40.0
+      ],
+      "min_outer_clearance_mm": 3.7,
+      "min_cutout_clearance_mm": 6.7,
+      "cutout_preserved": true,
+      "envelope_ok": true,
+      "naive_pitch_reward": 1.0,
+      "harbor_reward": 0.0
+    },
+    "oracle": {
+      "pitch_mm": [
+        80.0,
+        40.0
+      ],
+      "min_outer_clearance_mm": 6.7,
+      "min_cutout_clearance_mm": 6.7,
+      "cutout_preserved": true,
+      "envelope_ok": true,
+      "naive_pitch_reward": 1.0,
+      "harbor_reward": 1.0
+    }
+  },
   "citation_controls": {
     "governing_page": {
       "quote_matches_page": 24,

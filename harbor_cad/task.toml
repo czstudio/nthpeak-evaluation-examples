@@ -1,0 +1,19 @@
+[metadata]
+id = "dxf-mounting-plate-clearance-01"
+author_name = "nthpeak"
+author_email = "contact@nthpeak.tech"
+difficulty = "medium"
+category = "cad-engineering"
+tags = ["harbor", "cad", "dxf", "mechanical-clearance", "negative-control"]
+
+[verifier]
+timeout_sec = 30.0
+
+[agent]
+timeout_sec = 600.0
+
+[environment]
+build_timeout_sec = 180.0
+cpus = 2
+memory_mb = 2048
+allow_internet = false

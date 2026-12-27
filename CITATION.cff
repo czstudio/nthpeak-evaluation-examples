@@ -1,15 +1,18 @@
 cff-version: 1.2.0
 message: "Cite the version and exercise used, and disclose any changes to the controls."
-title: "Nth Peak evaluation examples"
+title: "nthpeak evaluation examples"
 authors:
-  - name: "Nth Peak"
-version: "1.4.0"
+  - name: "nthpeak"
+version: "1.5.0"
 date-released: 2026-12-27
 repository-code: "https://github.com/czstudio/nthpeak-evaluation-examples"
-url: "https://www.nthpeak.tech/company-brief"
-abstract: "Synthetic controls for regression testing, numerical scoring, workbook integrity, chart annotation sensitivity, citation applicability, retry coverage and selection bias. Includes SWE-bench weighting, pilot sampling and RLVR calculations."
+url: "https://www.nthpeak.tech/evaluation-examples"
+abstract: "Nine synthetic verification controls for Harbor CAD DXF wall-clearance DRC, repository code regression testing, numerical scoring, workbook formula integrity, chart annotation sensitivity, citation applicability, retry coverage and selection bias. Includes SWE-bench weighting, pilot sampling and RLVR verifier error calculations."
 keywords:
+  - rl environments
+  - harbor
   - agent evaluation
   - scientific computing
   - regression testing
+  - cad dxf
   - multimodal reasoning

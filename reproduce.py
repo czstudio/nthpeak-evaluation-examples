@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["openpyxl==3.1.5", "pillow>=11,<13"]
 # ///
-"""Reproduce Nth Peak's synthetic controls. Run with uv run reproduce.py."""
+"""Reproduce Nth Peak's nine synthetic controls. Run with uv run reproduce.py."""
 import argparse
 import csv
 import shutil
@@ -139,11 +139,20 @@ def additional_controls():
             "retry_coverage": retry, "selection_probabilities": selection}
 
 
+def harbor_cad():
+    result = json.loads("\n".join(run("harbor_cad/tests/verify_dxf.py")))
+    check("harbor cad nop", [result["nop"]["naive_pitch_reward"], result["nop"]["harbor_reward"]], [0.0, 0.0])
+    check("harbor cad shortcut", [result["shortcut"]["naive_pitch_reward"], result["shortcut"]["harbor_reward"]], [1.0, 0.0])
+    check("harbor cad oracle", [result["oracle"]["naive_pitch_reward"], result["oracle"]["harbor_reward"]], [1.0, 1.0])
+    check("harbor cad clearances", [result["shortcut"]["min_outer_clearance_mm"], result["oracle"]["min_outer_clearance_mm"]], [3.7, 6.7])
+    return result
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--recalculate", action="store_true", help="Run LibreOffice on temporary copies")
     args = parser.parse_args()
-    report = {"coding": coding(), "science": science(), "workbooks": workbook(), "charts": charts()}
+    report = {"coding": coding(), "science": science(), "workbooks": workbook(), "charts": charts(), "harbor_cad": harbor_cad()}
     report.update(additional_controls())
     if args.recalculate:
         report["six_units"] = recalculate()

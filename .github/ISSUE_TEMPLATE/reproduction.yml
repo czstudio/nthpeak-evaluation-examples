@@ -22,13 +22,14 @@ body:
         - Policy citations
         - Retry coverage
         - Candidate selection
+        - Harbor CAD DXF clearance
     validations:
       required: true
   - type: input
     id: revision
     attributes:
       label: Release tag or commit
-      placeholder: v1.2.0
+      placeholder: v1.5.0
     validations:
       required: true
   - type: dropdown
