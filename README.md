@@ -6,9 +6,11 @@
 
 [How repository weighting changes SWE-bench Verified rankings](studies/swebench) reproduces 55 pairwise comparisons from 11 public submissions. Try your own task weights offline. The [RLVR verifier calculation](studies/controls) separates independent mistakes from errors shared across attempts. These studies are separate from the eight synthetic exercises below.
 
+Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting) and [RL environment cost analysis](https://www.nthpeak.tech/blog/rl-environment-cost). The [RLVR verifier calculation](https://www.nthpeak.tech/blog/rlvr-verifier-errors) and [synthetic retry example](https://www.nthpeak.tech/blog/synthetic-data-expert-review) explain the assumptions behind the two probability models.
+
 ## Reproduce all eight examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.2.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.3.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

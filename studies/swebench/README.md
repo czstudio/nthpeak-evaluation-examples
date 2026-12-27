@@ -18,4 +18,4 @@ Run `python3 fetch.py` in a fresh directory containing these scripts and manifes
 
 This describes a historical sample with one recorded outcome per submission and issue. The exclusions were explored after seeing the results. Different infrastructure, grading errors, contamination and run variance can all affect rankings. Read the [Verified audit](https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified/) before drawing procurement conclusions.
 
-Cite Nth Peak, *How repository weighting changes SWE-bench Verified rankings*, study version v1.3.0, with the upstream snapshot and weighting rule. [Research notes](https://www.nthpeak.tech/blog/).
+Cite Nth Peak, *How repository weighting changes SWE-bench Verified rankings*, study version v1.3.0, with the upstream snapshot and weighting rule. [Compare two submissions in your browser](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting#seaborn-weight) · [Workload analysis](https://www.nthpeak.tech/blog/rl-environment-cost).
