@@ -2,6 +2,10 @@
 
 [Nth Peak](https://www.nthpeak.tech/about) publishes eight small, synthetic exercises for testing a grader before evaluating a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Grade a terminal agent’s output
+
+[Scientific computing task and executable grader](science) includes a standalone prompt, a JSON output contract and 20 checks. A sample standard deviation gives a plausible but incorrect result. The grader separates numerical error from malformed output. This extension is on main after v1.3.0.
+
 ## Research companions
 
 [How repository weighting changes SWE-bench Verified rankings](studies/swebench) reproduces 55 pairwise comparisons from 11 public submissions. Try your own task weights offline. The [RLVR verifier calculation](studies/controls) separates independent mistakes from errors shared across attempts. These studies are separate from the eight synthetic exercises below.
