@@ -1,0 +1,13 @@
+omitted,n_removed,issue_gap_pp,repository_gap_pp,issue_leader
+astropy__astropy,22,-0.209205,5.166833,claude-4-5-opus-high
+django__django,231,0.743494,5.658766,claude-4-5-opus-high
+matplotlib__matplotlib,34,0.214592,5.847436,claude-4-5-opus-high
+mwaskom__seaborn,2,-0.401606,-3.510853,claude-4-5-opus-high
+pallets__flask,1,0.0,5.580057,claude-4-5-opus-high
+psf__requests,8,0.406504,7.852784,claude-4-5-opus-high
+pydata__xarray,22,-0.209205,5.166833,claude-4-5-opus-high
+pylint-dev__pylint,10,0.408163,7.398238,claude-4-5-opus-high
+pytest-dev__pytest,19,0.2079,6.058525,claude-4-5-opus-high
+scikit-learn__scikit-learn,32,0.213675,5.864147,claude-4-5-opus-high
+sphinx-doc__sphinx,44,-0.657895,4.960222,claude-4-5-opus-high
+sympy__sympy,75,-0.470588,5.337632,claude-4-5-opus-high

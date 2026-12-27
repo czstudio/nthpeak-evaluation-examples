@@ -1,0 +1,13 @@
+repository,weight
+astropy__astropy,1
+django__django,1
+matplotlib__matplotlib,1
+mwaskom__seaborn,1
+pallets__flask,1
+psf__requests,1
+pydata__xarray,1
+pylint-dev__pylint,1
+pytest-dev__pytest,1
+scikit-learn__scikit-learn,1
+sphinx-doc__sphinx,1
+sympy__sympy,1

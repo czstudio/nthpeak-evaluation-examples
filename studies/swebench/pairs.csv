@@ -1,0 +1,56 @@
+first,second,issue_gap_pp,repository_gap_pp,direction
+claude-4-5-haiku-high,claude-4-5-opus-high,-10.2,-10.169877,same direction
+claude-4-5-haiku-high,claude-4-5-sonnet-high,-4.8,-4.944503,same direction
+claude-4-5-haiku-high,claude-4-6-opus,-9.0,-4.29572,same direction
+claude-4-5-haiku-high,deepseek-3-2-high,-3.4,-0.843302,same direction
+claude-4-5-haiku-high,gemini-3-flash-high,-9.2,-4.905013,same direction
+claude-4-5-haiku-high,glm-5-high,-6.2,-5.022707,same direction
+claude-4-5-haiku-high,gpt-5-2-high,-6.2,-1.181634,same direction
+claude-4-5-haiku-high,gpt-5-mini,10.4,7.603957,same direction
+claude-4-5-haiku-high,kimi-k2-5-high,-4.2,-0.779827,same direction
+claude-4-5-haiku-high,minimax-2-5-high,-9.2,-10.020065,same direction
+claude-4-5-opus-high,claude-4-5-sonnet-high,5.4,5.225374,same direction
+claude-4-5-opus-high,claude-4-6-opus,1.2,5.874157,same direction
+claude-4-5-opus-high,deepseek-3-2-high,6.8,9.326575,same direction
+claude-4-5-opus-high,gemini-3-flash-high,1.0,5.264864,same direction
+claude-4-5-opus-high,glm-5-high,4.0,5.147171,same direction
+claude-4-5-opus-high,gpt-5-2-high,4.0,8.988243,same direction
+claude-4-5-opus-high,gpt-5-mini,20.6,17.773834,same direction
+claude-4-5-opus-high,kimi-k2-5-high,6.0,9.39005,same direction
+claude-4-5-opus-high,minimax-2-5-high,1.0,0.149812,same direction
+claude-4-5-sonnet-high,claude-4-6-opus,-4.2,0.648783,reversal
+claude-4-5-sonnet-high,deepseek-3-2-high,1.4,4.1012,same direction
+claude-4-5-sonnet-high,gemini-3-flash-high,-4.4,0.03949,reversal
+claude-4-5-sonnet-high,glm-5-high,-1.4,-0.078204,same direction
+claude-4-5-sonnet-high,gpt-5-2-high,-1.4,3.762868,reversal
+claude-4-5-sonnet-high,gpt-5-mini,15.2,12.548459,same direction
+claude-4-5-sonnet-high,kimi-k2-5-high,0.6,4.164676,same direction
+claude-4-5-sonnet-high,minimax-2-5-high,-4.4,-5.075562,same direction
+claude-4-6-opus,deepseek-3-2-high,5.6,3.452417,same direction
+claude-4-6-opus,gemini-3-flash-high,-0.2,-0.609293,same direction
+claude-4-6-opus,glm-5-high,2.8,-0.726987,reversal
+claude-4-6-opus,gpt-5-2-high,2.8,3.114085,same direction
+claude-4-6-opus,gpt-5-mini,19.4,11.899676,same direction
+claude-4-6-opus,kimi-k2-5-high,4.8,3.515893,same direction
+claude-4-6-opus,minimax-2-5-high,-0.2,-5.724345,same direction
+deepseek-3-2-high,gemini-3-flash-high,-5.8,-4.061711,same direction
+deepseek-3-2-high,glm-5-high,-2.8,-4.179404,same direction
+deepseek-3-2-high,gpt-5-2-high,-2.8,-0.338332,same direction
+deepseek-3-2-high,gpt-5-mini,13.8,8.447259,same direction
+deepseek-3-2-high,kimi-k2-5-high,-0.8,0.063475,reversal
+deepseek-3-2-high,minimax-2-5-high,-5.8,-9.176762,same direction
+gemini-3-flash-high,glm-5-high,3.0,-0.117694,reversal
+gemini-3-flash-high,gpt-5-2-high,3.0,3.723378,same direction
+gemini-3-flash-high,gpt-5-mini,19.6,12.50897,same direction
+gemini-3-flash-high,kimi-k2-5-high,5.0,4.125186,same direction
+gemini-3-flash-high,minimax-2-5-high,0.0,-5.115052,tie involved
+glm-5-high,gpt-5-2-high,0.0,3.841072,tie involved
+glm-5-high,gpt-5-mini,16.6,12.626663,same direction
+glm-5-high,kimi-k2-5-high,2.0,4.24288,same direction
+glm-5-high,minimax-2-5-high,-3.0,-4.997358,same direction
+gpt-5-2-high,gpt-5-mini,16.6,8.785591,same direction
+gpt-5-2-high,kimi-k2-5-high,2.0,0.401807,same direction
+gpt-5-2-high,minimax-2-5-high,-3.0,-8.83843,same direction
+gpt-5-mini,kimi-k2-5-high,-14.6,-8.383784,same direction
+gpt-5-mini,minimax-2-5-high,-19.6,-17.624021,same direction
+kimi-k2-5-high,minimax-2-5-high,-5.0,-9.240238,same direction

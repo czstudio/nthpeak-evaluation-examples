@@ -2,6 +2,10 @@
 
 [Nth Peak](https://www.nthpeak.tech/about) publishes eight small, synthetic exercises for testing a grader before evaluating a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Research companions
+
+[How repository weighting changes SWE-bench Verified rankings](studies/swebench) reproduces 55 pairwise comparisons from 11 public submissions. Try your own task weights offline. The [RLVR verifier calculation](studies/controls) separates independent mistakes from errors shared across attempts. These studies are separate from the eight synthetic exercises below.
+
 ## Reproduce all eight examples
 
 Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.2.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
