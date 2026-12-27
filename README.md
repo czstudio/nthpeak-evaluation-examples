@@ -12,6 +12,8 @@
 
 ## Research companions
 
+[What fails together in an overnight agent evaluation?](studies/startup) Calculate how shared dependencies change the risk of losing a batch. The two implementations agree on 72 scenarios. This analytical example is on main after v1.4.0.
+
 [How repository weighting changes SWE-bench Verified rankings](studies/swebench) reproduces 55 pairwise comparisons from 11 public submissions. Try your own task weights offline. The [RLVR verifier calculation](studies/controls) separates independent mistakes from errors shared across attempts. These studies are separate from the eight synthetic exercises below.
 
 Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting) and [RL environment cost analysis](https://www.nthpeak.tech/blog/rl-environment-cost). The [RLVR verifier calculation](https://www.nthpeak.tech/blog/rlvr-verifier-errors) and [synthetic retry example](https://www.nthpeak.tech/blog/synthetic-data-expert-review) explain the assumptions behind the two probability models.
