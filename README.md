@@ -96,6 +96,17 @@ All results describe the supplied controls. None measure the performance of a pa
 
 GitHub issues are public. Use only the supplied synthetic material. Omit private data, local account names, full logs and hidden answers. For the eight methods and their original articles, see [Nth Peak’s reproduction guide](https://www.nthpeak.tech/evaluation-examples).
 
+## Published research and commercial RL environments
+
+Our research team publishes open benchmarks, synthetic data recipes, reinforcement learning methods, and foundation models in the academic community as **[tokenwave](https://tokenwave.ai/research/)** (including [MMMU](https://arxiv.org/abs/2311.16502), [MMMU-Pro](https://arxiv.org/abs/2409.02813), [MMLU-Pro](https://arxiv.org/abs/2406.01574), [SuperGPQA](https://arxiv.org/abs/2502.14739), [NL2Repo-Pro](https://github.com/TokenWave-AI/NL2Repo-Pro), [SWE-CoWork](https://github.com/TokenWave-AI/swe-cowork-bench), [Workflow-GYM](https://arxiv.org/abs/2606.11042), and [OpenCoder](https://arxiv.org/abs/2411.04905)).
+
+Commercial private RL environments, holdout evaluation suites, and custom evaluation pilots are licensed under **[nthpeak](https://www.nthpeak.tech/)**:
+
+- [Harbor RL environments](https://www.nthpeak.tech/harbor-environments) — 48 commercial RL collections in isolated Harbor/Docker containers (`oracle=1.0 / nop=0.0` gated), compatible with Harbor, Inspect AI, SkyRL, and ARES.
+- [Coding agent RL benchmarks](https://www.nthpeak.tech/benchmarks/coding-agents) · [Cybersecurity RL environments](https://www.nthpeak.tech/benchmarks/cybersecurity-rl) · [Published research index](https://www.nthpeak.tech/research)
+- [Enterprise procurement & compliance](https://www.nthpeak.tech/procurement) — Zero-contamination isolation from public benchmarks, mutual NDA, EU AI Act Article 53 provenance support, GDPR zero-PII controls, and 14-day pilots.
+- [Machine-readable catalog manifest (`catalog.json`)](https://www.nthpeak.tech/catalog.json)
+
 ## Citation and reuse
 
-Cite Nth Peak, *Evaluation examples*, the exercise name and the specific Git commit you used. Link to the corresponding method and report any changes to inputs or scoring. These files are public for inspection. Contact contact@nthpeak.tech for redistribution or training rights. Commercial collections are scoped separately.
+Cite **nthpeak**, *Evaluation examples*, the exercise name, and the specific Git commit you used. Link to the corresponding method and report any changes to inputs or scoring. These files are public for inspection. Contact `contact@nthpeak.tech` for redistribution, private holdout splits, or training rights. Commercial collections are strictly separated from these public fixtures.
