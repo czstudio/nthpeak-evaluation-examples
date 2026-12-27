@@ -2,9 +2,13 @@
 
 [Nth Peak](https://www.nthpeak.tech/about) publishes eight small, synthetic exercises for testing a grader before evaluating a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## How many AI evaluation tasks should you sample?
+
+[Run the Nth Peak sampling study](studies/pilot). A random draw of 100 SWE-bench Verified issues covers every repository only 5.12% of the time. Change the distribution in the notebook and see why.
+
 ## Grade a terminal agent’s output
 
-[Scientific computing task and executable grader](science) includes a standalone prompt, a JSON output contract and 20 checks. A sample standard deviation gives a plausible but incorrect result. The grader separates numerical error from malformed output. This extension is on main after v1.3.0.
+[Scientific computing task and executable grader](science) includes a standalone prompt, a JSON output contract and 20 checks. A sample standard deviation gives a plausible but incorrect result. The grader separates numerical error from malformed output. Included in v1.4.0.
 
 ## Research companions
 
@@ -14,7 +18,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all eight examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.3.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.4.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
