@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-four longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-five longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及二十四项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及二十五项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -44,7 +44,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [32.py](32.py) | [A save-game regression that a round-trip test misses](https://www.nthpeak.tech/blog/save-game-regression) | [存档读回来还是七枚金币。再开一次宝箱试试](https://www.nthpeak.tech/zh/blog/save-game-regression) |  |
 | [33.py](33.py) | [Does a multimodal STEM question actually need its figure?](https://www.nthpeak.tech/blog/scientific-agent-data) | [这道读图题，拿走图还能答吗？](https://www.nthpeak.tech/zh/blog/scientific-agent-data) | [blind](../studies/blind) |
 | [34.py](34.py) | [A replay record for scientific AI evaluations](https://www.nthpeak.tech/blog/scientific-replay-record) | [同一份数据，两台机器算出两个标准差](https://www.nthpeak.tech/zh/blog/scientific-replay-record) | [variance](../studies/variance) |
-| [35.py](35.py) | [How to score numerical answers near zero](https://www.nthpeak.tech/blog/scoring-near-zero) | [从正一变成负一，判分器为什么还给满分？](https://www.nthpeak.tech/zh/blog/scoring-near-zero) |  |
+| [35.py](35.py) | [How to score numerical answers near zero](https://www.nthpeak.tech/blog/scoring-near-zero) | [从正一变成负一，判分器为什么还给满分？](https://www.nthpeak.tech/zh/blog/scoring-near-zero) | [units](../studies/units) |
 | [36.py](36.py) | [Does Reinforcement Learning Forget Less Than SFT?](https://www.nthpeak.tech/blog/sft-rl-on-policy-distillation) | [老师改代码差了七倍，学生怎么学得差不多？](https://www.nthpeak.tech/zh/blog/sft-rl-on-policy-distillation) | [fork](../studies/fork) |
 | [37.py](37.py) | [How to test a spreadsheet agent for unintended edits](https://www.nthpeak.tech/blog/spreadsheet-agent-side-effects) | [两份 Excel 都算出 60，把 5 改成 6 试试](https://www.nthpeak.tech/zh/blog/spreadsheet-agent-side-effects) | [sheet](../studies/sheet) |
 | [38.py](38.py) | [Two Issues Can Flip a SWE-bench Verified Ranking](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting) | [两份 SWE-bench 提交同得 379 分，两道绘图题如何改变排名？](https://www.nthpeak.tech/zh/blog/swe-bench-verified-repository-weighting) | [paired](../studies/paired) |

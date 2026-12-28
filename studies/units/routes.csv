@@ -1,0 +1,10 @@
+unit,offset_pA,rows,direct_errors,scale_after_read_errors,one_ulp_errors,compare_endpoints_errors,exact_on_floats_errors,max_excess_steps
+nA,-1,2002,0,0,0,0,0,
+nA,0,2002,777,777,777,0,777,61
+nA,1,2002,0,0,0,0,0,
+uA,-1,2002,0,0,0,0,0,
+uA,0,2002,1098,773,1080,204,1098,125
+uA,1,2002,0,0,0,0,0,
+A,-1,2002,0,0,0,0,0,
+A,0,2002,954,792,938,274,954,124
+A,1,2002,0,0,0,0,0,

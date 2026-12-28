@@ -1,4 +1,4 @@
-"""Recalculate the journal examples and audit the twenty-four study tables offline."""
+"""Recalculate the journal examples and audit the twenty-five study tables offline."""
 from pathlib import Path
 import csv, json, shutil, subprocess, sys, tempfile, math
 source=Path(__file__).resolve().parents[1]
@@ -35,6 +35,7 @@ with tempfile.TemporaryDirectory() as tmp:
         ('fork',['pairs.py'],['pairs.csv','trio.csv','compatible.csv']),
         ('looks',['stopping.py','compare.py'],['operating.csv','calibration.csv','first.csv','matched.csv']),
         ('retry',['replay.py','sensitivity.py','bootstrap.py'],['gate.csv','pairs.csv','strata.csv','summary.csv','switch.csv','profiles.csv','bounds.csv','contrasts.csv','bootstrap.csv']),
+        ('units',['units.py', 'audit.py', 'panel.py', 'repair.py'],['boundaries.csv', 'summary.csv', 'routes.csv', 'pairs.csv', 'own.csv', 'panel.csv', 'replay.csv', 'agreement.csv']),
         ('handoff',['audit.py','verify.py','draws.py','recovery.py','sensitivity.py'],['tables.csv','draws.csv','recovery.csv']),
         ('pick',['recover.py','select_file.py','audit.py','dependence.py','overlap.py'],['margins.csv','limits.csv','histograms.csv','selectors.csv','gaps.csv','witness.csv','vertices.csv','dependence.csv','overlap.csv']),
         ('map',['screen.py','batch.py','tail.py','share.py','flip.py'],['screen.csv','means.csv','effort.csv','groups.csv','batch.csv','bounds.csv','extra.csv','share.csv','flip.csv']),
@@ -53,7 +54,7 @@ with tempfile.TemporaryDirectory() as tmp:
         study=root/folder
         original=source/'studies'/folder
         shutil.copytree(original,study,ignore=shutil.ignore_patterns('raw','base','rerun','__pycache__','.venv'))
-        if folder in ('fork','looks','retry','verdict','blind','precision','mix','search','variance','cite','tone','rework','context','stop','map','pick','handoff'):
+        if folder in ('fork','looks','retry','verdict','blind','precision','mix','search','variance','cite','tone','rework','context','stop','map','pick','handoff','units'):
             for name in tables:(study/name).unlink()
         for command in commands: result=run(study/command)
         if folder=='precision':
@@ -61,7 +62,7 @@ with tempfile.TemporaryDirectory() as tmp:
         if folder=='paired':compare(result,(study/'exact-results.csv').read_text().strip(),folder)
         if folder=='django':compare(result,(study/'results.txt').read_text().strip(),folder)
         for table in tables:
-            if folder in ('variance','cite','rework','context','stop','map','pick','handoff'):compare((study/table).read_text(),(original/table).read_text(),table)
+            if folder in ('variance','cite','rework','context','stop','map','pick','handoff','units'):compare((study/table).read_text(),(original/table).read_text(),table)
             else:compare_csv(study/table,original/table)
         print(folder,'matches the archived results')
 

@@ -1,0 +1,4 @@
+unit,lower_pass,upper_pass,both,lower_only,upper_only,neither
+nA,613,612,609,4,3,385
+uA,454,450,222,232,228,319
+A,521,527,257,264,270,210

@@ -1,0 +1,7 @@
+rule,side,decimal_endpoints,unit_flips,nA_errors,uA_errors,A_errors
+max,-1,1001,756,388,547,480
+max,1,1001,795,389,551,474
+add,-1,1001,714,478,479,483
+add,1,1001,763,478,485,481
+sym,-1,1001,756,388,547,480
+sym,1,207,178,0,164,84

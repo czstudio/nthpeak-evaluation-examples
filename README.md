@@ -2,11 +2,15 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Coding agent handoffs in v1.12.0 · 交接报告与抽查
+## Numerical grading in v1.13.0 · 数值评测与单位换算
 
-[Download v1.12.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.12.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.13.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.13.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 24 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 25 studies.
+
+**[Changing the unit flips the winner](studies/units)** · [English](https://www.nthpeak.tech/blog/scoring-near-zero#unit-switch) · [中文](https://www.nthpeak.tech/zh/blog/scoring-near-zero#unit-switch)
+
+Two synthetic answer sequences tie under exact decimal grading. With a binary64 implementation, the lower sequence leads by one in nanoamperes and trails by six in amperes. Run the 6,006-row grid in Python and JavaScript, then inspect the 180 endpoints where all three units agree on the wrong verdict.
 
 **[Does a coding agent’s to-do list beat random review?](studies/handoff)** · [English](https://www.nthpeak.tech/blog/the-unfinished-handoff#review-queue) · [中文](https://www.nthpeak.tech/zh/blog/the-unfinished-handoff#review-queue)
 
@@ -139,7 +143,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.12.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.13.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
