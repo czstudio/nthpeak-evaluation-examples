@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-one longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及二十项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及二十一项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -10,7 +10,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 
 | Example | English | 中文 | Extended study |
 |---|---|---|---|
-| [01.py](01.py) | [When two scientific reviewers disagree, check the denominator](https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations) | [70% 和 83.3%，哪位评审算错了？](https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations) |  |
+| [01.py](01.py) | [When two scientific reviewers disagree, check the denominator](https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations) | [70% 和 83.3%，哪位评审算错了？](https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations) | [stop](../studies/stop) |
 | [02.py](02.py) | [How to Compare AI Data Providers When 12 Tasks Beat 100](https://www.nthpeak.tech/blog/ai-data-provider-pilot) | [比较 AI 数据供应商，为什么我会先要 12 道题？](https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot) | [preview](../studies/preview) |
 | [03.py](03.py) | [A Four-Case Test for an RL Environment Vendor](https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist) | [验收 RL 环境时，带上一份差一点就对的答案](https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist) |  |
 | [04.py](04.py) | [Build or buy an AI evaluation set? Price the rework](https://www.nthpeak.tech/blog/build-or-buy-evaluation-data) | [报价 6,000 美元的评测集，怎么比自建还贵？](https://www.nthpeak.tech/zh/blog/build-or-buy-evaluation-data) | [rework](../studies/rework) |

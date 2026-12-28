@@ -1,5 +1,5 @@
 script,english_title,english_url,chinese_title,chinese_url,extended_study
-01.py,"When two scientific reviewers disagree, check the denominator",https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations,70% 和 83.3%，哪位评审算错了？,https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations,
+01.py,"When two scientific reviewers disagree, check the denominator",https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations,70% 和 83.3%，哪位评审算错了？,https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations,../studies/stop
 02.py,How to Compare AI Data Providers When 12 Tasks Beat 100,https://www.nthpeak.tech/blog/ai-data-provider-pilot,比较 AI 数据供应商，为什么我会先要 12 道题？,https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot,../studies/preview
 03.py,A Four-Case Test for an RL Environment Vendor,https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist,验收 RL 环境时，带上一份差一点就对的答案,https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist,
 04.py,Build or buy an AI evaluation set? Price the rework,https://www.nthpeak.tech/blog/build-or-buy-evaluation-data,"报价 6,000 美元的评测集，怎么比自建还贵？",https://www.nthpeak.tech/zh/blog/build-or-buy-evaluation-data,../studies/rework

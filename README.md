@@ -2,6 +2,12 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Since v1.10.0 · 主分支新增研究
+
+**[Stop at the first pass](studies/stop)** · [English](https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations#stop-at-one) · [中文](https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations#stop-at-one)
+
+Replay 278 historical τ²-bench tasks. One agent passes 61.51% of the full four-trial panel. Stop on the first success in trial index order and only 41.43% of retained rows pass, while 79.14% of tasks finish successfully. Compare [all trial orders](studies/stop/orders.csv) and [581 fixed audit budgets](studies/stop/audit.csv). The main branch checks 21 studies. The v1.10.0 archive checks 20.
+
 ## Six new studies in v1.10.0 · 新增六项研究
 
 [Download v1.10.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.10.0) · [43 bilingual articles](journal/README.md) · [Cite this version](CITATION.cff)
