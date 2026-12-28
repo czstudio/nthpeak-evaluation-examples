@@ -2,11 +2,17 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## CAD grader controls in v1.18.0 · 判分器验收与公差
+## Invoice reconciliation in v1.19.0 · 发票错配实验
 
-[Download v1.18.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.18.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.19.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.19.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 31 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 32 studies.
+
+**[Every subtotal agreed. £2.53 million was on the wrong invoices.](studies/ledger)** · [English](https://www.nthpeak.tech/blog/dataset-delivery#invoice-swap) · [中文](https://www.nthpeak.tech/zh/blog/dataset-delivery#invoice-swap)
+
+[Paired invoice amounts](studies/ledger/paired.csv) · [SQLite comparison](studies/ledger/reconcile.sql) · [Five audit levels](studies/ledger/bounds.csv)
+
+We deliberately reassigned amounts within groups in a filtered public workbook. No actual billing errors were inferred. Data adapted from Daqing Chen (2015), [Online Retail](https://doi.org/10.24432/C5BW33), UCI, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the study for filters and modifications.
 
 **[Seven drawings that isolate missing conditions](studies/vendor)** · [English](https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist#fourth-plate) · [中文](https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist#fourth-plate)
 
@@ -177,7 +183,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.18.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.19.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

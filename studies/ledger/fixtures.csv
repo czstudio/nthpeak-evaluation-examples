@@ -1,0 +1,5 @@
+case,count_equal,total_equal,set_equal,discrepancy_records,accepted
+order,True,True,True,0,True
+swap,True,True,False,4,False
+duplicate_key,True,True,False,2,False
+multiplicity,True,True,True,4,False
