@@ -1,0 +1,8 @@
+solved 379 379
+both 351
+other mean -0.03510852514124397
+break-even weight 0.033917723879680436
+Counter({0: 444, 1: 28, -1: 28})
+micro central interval (pp) -2.8 2.8
+macro central interval (pp) 0.74729772 9.21422401
+without_seaborn central interval (pp) -8.27567521 0.96097164

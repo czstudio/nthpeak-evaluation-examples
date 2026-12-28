@@ -12,6 +12,8 @@
 
 ## Research companions
 
+[Why a positive bootstrap interval can coexist with p = 0.469](studies/paired) counts all 2⁵⁶ label assignments for two SWE-bench Verified submissions. Includes an offline exact test, paired bootstrap and [中文说明](studies/paired/README.zh.md).
+
 [What fails together in an overnight agent evaluation?](studies/startup) Calculate how shared dependencies change the risk of losing a batch. The two implementations agree on 72 scenarios. This analytical example is on main after v1.4.0.
 
 [How repository weighting changes SWE-bench Verified rankings](studies/swebench) reproduces 55 pairwise comparisons from 11 public submissions. Try your own task weights offline. The [RLVR verifier calculation](studies/controls) separates independent mistakes from errors shared across attempts. These studies are separate from the eight synthetic exercises below.

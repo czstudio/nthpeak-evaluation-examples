@@ -1,0 +1,13 @@
+repository,n,minimax_only,gemini_only,same_verdict
+astropy__astropy,22,1,0,21
+django__django,231,10,12,209
+matplotlib__matplotlib,34,1,2,31
+mwaskom__seaborn,2,2,0,0
+pallets__flask,1,0,0,1
+psf__requests,8,0,2,6
+pydata__xarray,22,1,0,21
+pylint-dev__pylint,10,0,2,8
+pytest-dev__pytest,19,2,3,14
+scikit-learn__scikit-learn,32,1,2,29
+sphinx-doc__sphinx,44,4,1,39
+sympy__sympy,75,6,4,65
