@@ -1,0 +1,27 @@
+disjoint supports [6, 6, 6, 11]
+full covers 444
+binary all (15, [['product', 'reversed', 'hold_deleted'], ['round_total', 'truncate']])
+binary first (9, [['product', 'reversed', 'hold_deleted'], ['fixed', 'linear'], ['round_price', 'round_total', 'truncate', 'cap_ten', 'discount', 'both_up'], ['min_price', 'zero_fallback']])
+binary range 8 10
+numeric all (16, [['product', 'reversed', 'hold_deleted']])
+numeric first (15, [['product', 'reversed', 'hold_deleted'], ['min_price', 'zero_fallback']])
+numeric range 13 16
+chosen ((0, Fraction(23, 2)), (1, Fraction(0, 1)), (1, Fraction(15, 1)), (11, Fraction(49, 4)))
+(0, Fraction(23, 2)) ['fixed', 'frozen_qty', 'linear', 'min_one']
+(1, Fraction(0, 1)) ['fixed', 'frozen_price', 'linear', 'min_price', 'small_order', 'zero_fallback']
+(1, Fraction(15, 1)) ['cap_price', 'fixed', 'frozen_price', 'frozen_qty', 'linear', 'small_order']
+(11, Fraction(49, 4)) ['both_up', 'cap_ten', 'discount', 'fixed', 'frozen_price', 'frozen_qty', 'linear', 'round_price', 'round_total', 'truncate']
+(6, 12) ['fixed', 'frozen_qty']
+(5, 13) ['fixed', 'frozen_price']
+(6, 13) ['both_up', 'fixed', 'frozen_price', 'frozen_qty', 'linear']
+diagnostic ((0, Fraction(23, 2)), (1, Fraction(0, 1)), (10, Fraction(15, 1)), (11, Fraction(23, 2))) (16, [['product', 'reversed', 'hold_deleted']]) (10, [['product', 'reversed', 'hold_deleted'], ['fixed', 'linear'], ['round_price', 'round_total', 'truncate', 'cap_ten'], ['cap_price', 'both_up'], ['zero_fallback', 'small_order']])
+(0, Fraction(23, 2)) ['fixed', 'frozen_qty', 'linear', 'min_one']
+(1, Fraction(0, 1)) ['fixed', 'frozen_price', 'linear', 'min_price', 'small_order', 'zero_fallback']
+(10, Fraction(15, 1)) ['both_up', 'cap_price', 'discount', 'fixed', 'frozen_price', 'frozen_qty', 'linear']
+(11, Fraction(23, 2)) ['cap_ten', 'discount', 'fixed', 'frozen_price', 'frozen_qty', 'linear', 'min_price', 'round_price', 'round_total', 'truncate']
+max signatures 48
+extra 11 ['both_up', 'cap_price', 'cap_ten', 'discount', 'fixed', 'frozen_price', 'frozen_qty', 'linear', 'round_price', 'round_total', 'truncate']
+expanded 1 49 0
+expanded 2 1176 0
+expanded 3 18424 12
+quantity only ['cap_ten', 'discount', 'fixed', 'frozen_qty', 'min_one', 'small_order']

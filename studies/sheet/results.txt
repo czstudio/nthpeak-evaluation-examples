@@ -1,0 +1,30 @@
+survive ['hold_deleted', 'product', 'reversed']
+both_up 12
+cap_price 6
+cap_ten 6
+discount 12
+fixed 47
+frozen_price 36
+frozen_qty 36
+linear 36
+min_one 6
+min_price 12
+round_price 18
+round_total 11
+small_order 14
+truncate 11
+zero_fallback 6
+1 2 ['both_up', 'cap_price', 'cap_ten', 'discount', 'frozen_price', 'linear', 'min_one', 'min_price', 'round_price', 'round_total', 'small_order', 'truncate', 'zero_fallback']
+2 3 ['both_up', 'cap_price', 'cap_ten', 'discount', 'linear', 'min_one', 'min_price', 'round_price', 'round_total', 'small_order', 'truncate', 'zero_fallback']
+3 5 ['cap_price', 'cap_ten', 'discount', 'min_one', 'min_price', 'round_price', 'round_total', 'small_order', 'truncate', 'zero_fallback']
+12 13 ['both_up', 'linear']
+domain 48 15 []
+1 [(2, 3), (3, 5), (4, 7), (5, 9), (6, 10), (7, 5), (8, 4), (9, 2), (10, 3)] mean 5.604166666666667
+2 [(3, 9), (4, 43), (5, 61), (6, 120), (7, 211), (8, 244), (9, 167), (10, 139), (11, 99), (12, 30), (13, 5)] mean 8.03191489361702
+3 [(3, 1), (4, 76), (5, 193), (6, 507), (7, 1436), (8, 2723), (9, 3275), (10, 3346), (11, 3016), (12, 1908), (13, 711), (14, 104)] mean 9.589269195189638
+4 [(4, 74), (5, 327), (6, 1239), (7, 5044), (8, 14224), (9, 26051), (10, 36086), (11, 43029), (12, 38434), (13, 22854), (14, 6774), (15, 444)] mean 10.725197862061878
+first ((0, Decimal('11.5')), (1, Decimal('0')), (1, Decimal('11.5')), (11, Decimal('15')))
+domain 35 13 ['min_one', 'zero_fallback']
+1 [(2, 2), (3, 4), (4, 1), (5, 6), (6, 8), (7, 5), (8, 4), (9, 2), (10, 3)] mean 6.085714285714285
+2 [(3, 6), (4, 8), (5, 20), (6, 59), (7, 91), (8, 123), (9, 108), (10, 92), (11, 69), (12, 18), (13, 1)] mean 8.411764705882353
+first ((1, Decimal('11.5')), (11, Decimal('15')))
