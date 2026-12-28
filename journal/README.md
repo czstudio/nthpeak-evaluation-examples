@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Fourteen longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Fifteen longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及十四项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及十五项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -37,7 +37,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [25.py](25.py) | [Pass@k for AI agents with the same 25% success rate](https://www.nthpeak.tech/blog/pass-at-k-agent-reliability) | [同样 25% 的成功率，重试四次能救回多少任务？](https://www.nthpeak.tech/zh/blog/pass-at-k-agent-reliability) | [retry](../studies/retry) |
 | [26.py](26.py) | [A fourfold area error can start with one diagram label](https://www.nthpeak.tech/blog/radius-diameter) | [都标着 12 厘米，两块扇形的面积差了四倍](https://www.nthpeak.tech/zh/blog/radius-diameter) |  |
 | [27.py](27.py) | [When a physics answer is right but its time unit is wrong](https://www.nthpeak.tech/blog/replaying-experiments) | [半衰期是 3。请问是三秒，还是三分钟？](https://www.nthpeak.tech/zh/blog/replaying-experiments) |  |
-| [28.py](28.py) | [How search budget inflates a research agent’s best score](https://www.nthpeak.tech/blog/research-agent-selection-bias) | [研究智能体试了 50 次，最好的那次值多少分？](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias) |  |
+| [28.py](28.py) | [How search budget inflates a research agent’s best score](https://www.nthpeak.tech/blog/research-agent-selection-bias) | [研究智能体试了 50 次，最好的那次值多少分？](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias) | [search](../studies/search) |
 | [29.py](29.py) | [The Economics of RL Environments After the First Run](https://www.nthpeak.tech/blog/rl-environment-cost) | [第九轮才回本的 RL 环境，第六轮就得重建](https://www.nthpeak.tech/zh/blog/rl-environment-cost) | [retirement](../studies/retirement) |
 | [30.py](30.py) | [When a Better RLVR Training Signal Means a Worse Verifier](https://www.nthpeak.tech/blog/rlvr-verifier-errors) | [判分器放错了 2%，混合组却涨到近三倍](https://www.nthpeak.tech/zh/blog/rlvr-verifier-errors) | [credit](../studies/credit) |
 | [31.py](31.py) | [How many independent recoveries are in a robot dataset?](https://www.nthpeak.tech/blog/robot-detours) | [一千条机器人动作里，有几次真的在救场？](https://www.nthpeak.tech/zh/blog/robot-detours) |  |

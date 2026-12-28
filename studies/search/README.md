@@ -1,0 +1,25 @@
+# When 99.55% validation accuracy is the worse search
+
+Nth Peak · [English](https://www.nthpeak.tech/blog/research-agent-selection-bias#perfect-score) · [中文](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias#perfect-score)
+
+We ran nearest-neighbor classifiers, not a language model or an autonomous research agent. The discovery exercise compares ways to spend 2,000 candidate-by-example validation predictions. This is a count of validation calls, not equal training, memory, wall time, money or annotation cost. The design deliberately restricts each candidate to 20 input cells. The separate full-input baseline beats every restricted candidate on the official test.
+
+## Data and reproduction
+
+E. Alpaydin and C. Kaynak (1998), [Optical Recognition of Handwritten Digits](https://doi.org/10.24432/C50P49), UCI Machine Learning Repository, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Nth Peak partitioned the training file, selected features, scored predictions, computed selection statistics and retained three rows of block counts for illustration. No endorsement implied.
+
+Work in a copy. Run these scripts with Python 3.10+ and assertions enabled, in this folder. Only the standard library is needed for the first three commands. Use the archived inputs to avoid differences in random sampling across Python versions.
+
+1. `python3 analyze.py` regenerates curve.csv, budget.csv, winners.csv and masks.csv from runs.csv.
+2. `python3 checks.py` enumerates all 100, 4,950 and 161,700 subsets of sizes 1–3 on the first 20-row panel and checks six outputs. It also verifies writer accuracy using rank probabilities at 18 settings and generates lottery.csv and rankcheck.csv.
+3. `python3 race.py` regenerates grid.csv, stages.csv and race.csv. The two-stage variants are exploratory. For each screen, break cutoff ties by drawing the needed finalists 100 times, then average the test outcomes of all tied finalists with the best fresh score. Do not add the first-stage score to the second. Seed 2381 for cutoff draws.
+4. For full reproduction, download [digits.zip](https://archive.ics.uci.edu/static/public/80/optical+recognition+of+handwritten+digits.zip). Use NumPy for `python3 build.py digits.zip`, then rerun 1–3. The mask IDs follow creation order. Squared distances omit the common query norm. The first reference in the shuffled training order wins distance ties.
+5. Run `python3 audit.py digits.zip` to verify the split and check 3,030 flags with direct integer distances, `python3 example.py digits.zip` for example.csv and `python3 pools.py digits.zip` for ten additional banks of 100 masks (seeds 701–710). The example was chosen after inspection. It is the first test row where 37 succeeds and 60 fails. Rows are zero-based in the original files. The last two example rows are their nearest training neighbors.
+
+## Reading the tables
+
+- Split seed 20261229 with Python random.sample. Of 3,823 original training rows, 3,000 are references, 500 are available to validation, 323 form a separate check. The 1,797 original test rows come from 13 other writers. The training file pools 30 writers. Writer IDs are not in the 65-column tables. No writer-level resampling was done.
+- runs.csv records feature indices and three bit strings of correctness in panel, check and official test order. split.csv lists the original training row indices. The test remains in file order. IDs 0–99 have 20 features. ID 64 is one of these. Only ID 100 uses all 64 inputs, and it never enters selection.
+- Validation order uses a separate random.Random(20261229) and 200 permutations of the 500 rows. The 20 and 100 panels are nested prefixes. The 500 panel is identical up to permutation, so it is counted once in curve.csv. These are overlapping panels, not independent datasets. For a single-stage draw of m candidates, each subset is equally likely. Among ties choose uniformly. In a tied group of b masks with L strictly lower scores, the number of winning subsets is C(L+b,m) − C(L,m). The expected number of winning masks in the subset contributed by that group is b C(L+b−1,m−1)/C(100,m). Probabilities use exact integer counts with floating-point averaging.
+- Table rates are fractions. The top_count column is mean multiplicity including unique winners. tied means two or more. In budget.csv, individual rows are conditional expectations over subsets and tie choices. In race.csv, the beats column counts panel-wise differences of conditional averages. Selection never uses check or writer marks. Mask 64 was identified retrospectively as the best test mask and is used only to diagnose retention. This test has now informed the analysis and must not be treated as a fresh confirmatory benchmark.
+- The primary fixed-bank exercise varied validation size and number of candidates. The equal-cost grid, two-stage policies, tie diagnostics and added mask banks are exploratory. Changing banks does not independently repeat the data split. All results describe this digit task. A uniform random candidate scores 83.66% on the writer test. The unrestricted baseline scores 97.66%.
