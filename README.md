@@ -2,7 +2,7 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Latest studies on main
+## Three additions in v1.7.0
 
 **[Does switching models remove demo selection bias?](studies/preview)** · [Notebook](studies/preview/pilot.ipynb) · [Buyer log](studies/preview/pilot-log.csv) · [English](https://www.nthpeak.tech/blog/ai-data-provider-pilot#second-choice) · [中文](https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot#second-choice)
 
@@ -16,13 +16,13 @@ We saved and reopened 900 synthetic workbooks in LibreOffice. On the original gr
 
 Among 165 overlapping groups of eight Django patches, the number with both verdicts went from 164 to 165. In 155 of the original mixed groups a patch failing the extended suite had positive centered credit. The study includes a one-label sensitivity check. This is an enumeration for one selected issue, with no model training. Run `python3 studies/credit/check.py`.
 
-These three additions are available on main after the frozen v1.6.0 archive.
+The four earlier studies remain available in the [v1.6.0 archive](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.6.0).
 
-## Research archive · v1.6.0
+## Research archive · v1.7.0
 
 [43 calculations with English and Chinese articles](journal) · [BibTeX](journal/notes.bib) · [Zotero / CSL JSON](journal/notes.json)
 
-Run `python3 journal/check.py` offline to verify the short examples and selected results from the four companion studies. For the original nine controls, use the separate command below. The public examples are unsuitable for private holdout evaluation.
+Run `python3 journal/check.py` offline to verify the short examples and selected results from the seven companion studies. For the original nine controls, use the separate command below. The public examples are unsuitable for private holdout evaluation.
 
 ## How many AI evaluation tasks should you sample?
 
@@ -50,7 +50,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.6.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.7.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

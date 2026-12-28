@@ -1,17 +1,17 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Four longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Seven longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及四项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及七项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
-Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run or download upstream results. See each study for those steps.
+Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
 [CSL JSON](notes.json) · [BibTeX](notes.bib) · [Index CSV](index.csv) · [Expected output](results.json)
 
 | Example | English | 中文 | Extended study |
 |---|---|---|---|
 | [01.py](01.py) | [When two scientific reviewers disagree, check the denominator](https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations) | [70% 和 83.3%，哪位评审算错了？](https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations) |  |
-| [02.py](02.py) | [How to Compare AI Data Providers When 12 Tasks Beat 100](https://www.nthpeak.tech/blog/ai-data-provider-pilot) | [比较 AI 数据供应商，为什么我会先要 12 道题？](https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot) |  |
+| [02.py](02.py) | [How to Compare AI Data Providers When 12 Tasks Beat 100](https://www.nthpeak.tech/blog/ai-data-provider-pilot) | [比较 AI 数据供应商，为什么我会先要 12 道题？](https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot) | [preview](../studies/preview) |
 | [03.py](03.py) | [A Four-Case Test for an RL Environment Vendor](https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist) | [验收 RL 环境时，带上一份差一点就对的答案](https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist) |  |
 | [04.py](04.py) | [Build or buy an AI evaluation set? Price the rework](https://www.nthpeak.tech/blog/build-or-buy-evaluation-data) | [报价 6,000 美元的评测集，怎么比自建还贵？](https://www.nthpeak.tech/zh/blog/build-or-buy-evaluation-data) |  |
 | [05.py](05.py) | [How to test expert judgment in an AI dataset pilot](https://www.nthpeak.tech/blog/buying-agent-data) | [怎样知道标注员真的懂那条报销规定？](https://www.nthpeak.tech/zh/blog/buying-agent-data) |  |
@@ -39,14 +39,14 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [27.py](27.py) | [When a physics answer is right but its time unit is wrong](https://www.nthpeak.tech/blog/replaying-experiments) | [半衰期是 3。请问是三秒，还是三分钟？](https://www.nthpeak.tech/zh/blog/replaying-experiments) |  |
 | [28.py](28.py) | [How search budget inflates a research agent’s best score](https://www.nthpeak.tech/blog/research-agent-selection-bias) | [研究智能体试了 50 次，最好的那次值多少分？](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias) |  |
 | [29.py](29.py) | [The Economics of RL Environments After the First Run](https://www.nthpeak.tech/blog/rl-environment-cost) | [第九轮才回本的 RL 环境，第六轮就得重建](https://www.nthpeak.tech/zh/blog/rl-environment-cost) | [retirement](../studies/retirement) |
-| [30.py](30.py) | [When a Better RLVR Training Signal Means a Worse Verifier](https://www.nthpeak.tech/blog/rlvr-verifier-errors) | [判分器放错了 2%，混合组却涨到近三倍](https://www.nthpeak.tech/zh/blog/rlvr-verifier-errors) |  |
+| [30.py](30.py) | [When a Better RLVR Training Signal Means a Worse Verifier](https://www.nthpeak.tech/blog/rlvr-verifier-errors) | [判分器放错了 2%，混合组却涨到近三倍](https://www.nthpeak.tech/zh/blog/rlvr-verifier-errors) | [credit](../studies/credit) |
 | [31.py](31.py) | [How many independent recoveries are in a robot dataset?](https://www.nthpeak.tech/blog/robot-detours) | [一千条机器人动作里，有几次真的在救场？](https://www.nthpeak.tech/zh/blog/robot-detours) |  |
 | [32.py](32.py) | [A save-game regression that a round-trip test misses](https://www.nthpeak.tech/blog/save-game-regression) | [存档读回来还是七枚金币。再开一次宝箱试试](https://www.nthpeak.tech/zh/blog/save-game-regression) |  |
 | [33.py](33.py) | [Does a multimodal STEM question actually need its figure?](https://www.nthpeak.tech/blog/scientific-agent-data) | [这道读图题，拿走图还能答吗？](https://www.nthpeak.tech/zh/blog/scientific-agent-data) |  |
 | [34.py](34.py) | [A replay record for scientific AI evaluations](https://www.nthpeak.tech/blog/scientific-replay-record) | [同一份数据，两台机器算出两个标准差](https://www.nthpeak.tech/zh/blog/scientific-replay-record) |  |
 | [35.py](35.py) | [How to score numerical answers near zero](https://www.nthpeak.tech/blog/scoring-near-zero) | [从正一变成负一，判分器为什么还给满分？](https://www.nthpeak.tech/zh/blog/scoring-near-zero) |  |
 | [36.py](36.py) | [Does Reinforcement Learning Forget Less Than SFT?](https://www.nthpeak.tech/blog/sft-rl-on-policy-distillation) | [老师改代码差了七倍，学生怎么学得差不多？](https://www.nthpeak.tech/zh/blog/sft-rl-on-policy-distillation) |  |
-| [37.py](37.py) | [How to test a spreadsheet agent for unintended edits](https://www.nthpeak.tech/blog/spreadsheet-agent-side-effects) | [两份 Excel 都算出 60，把 5 改成 6 试试](https://www.nthpeak.tech/zh/blog/spreadsheet-agent-side-effects) |  |
+| [37.py](37.py) | [How to test a spreadsheet agent for unintended edits](https://www.nthpeak.tech/blog/spreadsheet-agent-side-effects) | [两份 Excel 都算出 60，把 5 改成 6 试试](https://www.nthpeak.tech/zh/blog/spreadsheet-agent-side-effects) | [sheet](../studies/sheet) |
 | [38.py](38.py) | [Two Issues Can Flip a SWE-bench Verified Ranking](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting) | [两份 SWE-bench 提交同得 379 分，两道绘图题如何改变排名？](https://www.nthpeak.tech/zh/blog/swe-bench-verified-repository-weighting) | [paired](../studies/paired) |
 | [39.py](39.py) | [How Many Synthetic Examples Is One Expert Worth?](https://www.nthpeak.tech/blog/synthetic-data-expert-review) | [一个三事件漏洞，为什么十二条随机测试能抓住，换个生成器却抓不到？](https://www.nthpeak.tech/zh/blog/synthetic-data-expert-review) |  |
 | [40.py](40.py) | [How to test a scientific agent’s FFT frequency estimate](https://www.nthpeak.tech/blog/terminal-spectrum) | [FFT 程序把编号当赫兹，居然过了九道题](https://www.nthpeak.tech/zh/blog/terminal-spectrum) |  |

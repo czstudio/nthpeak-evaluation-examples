@@ -1,4 +1,4 @@
-"""Recalculate the journal examples and audit the four study tables offline."""
+"""Recalculate the journal examples and audit the seven study tables offline."""
 from pathlib import Path
 import csv, json, shutil, subprocess, sys, tempfile, math
 source=Path(__file__).resolve().parents[1]
@@ -39,5 +39,17 @@ with tempfile.TemporaryDirectory() as tmp:
         for command in commands: result=run(study/command)
         if folder=='paired':compare(result,(study/'exact-results.csv').read_text().strip(),folder)
         if folder=='django':compare(result,(study/'results.txt').read_text().strip(),folder)
+        for table in tables:compare_csv(study/table,original/table)
+        print(folder,'matches the archived results')
+
+    for folder,commands,tables in [
+        ('credit', [('analyze.py','results.txt'),('check.py','checks.txt')], []),
+        ('sheet', [('analyze.py','results.txt'),('check.py','checks.txt')], []),
+        ('preview', [('analyze.py','summary.txt'),('check.py','checks.txt'),('controls.py','controls.txt')], ['results.csv','controls.csv'])]:
+        study=root/folder
+        original=source/'studies'/folder
+        shutil.copytree(original,study,ignore=shutil.ignore_patterns('__pycache__'))
+        for script,reference in commands:
+            compare(run(study/script),(original/reference).read_text().strip(),folder+'/'+script)
         for table in tables:compare_csv(study/table,original/table)
         print(folder,'matches the archived results')
