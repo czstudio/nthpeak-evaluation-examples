@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-eight longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-nine longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及二十八项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及二十九项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -40,7 +40,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [28.py](28.py) | [How search budget inflates a research agent’s best score](https://www.nthpeak.tech/blog/research-agent-selection-bias) | [研究智能体试了 50 次，最好的那次值多少分？](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias) | [search](../studies/search) |
 | [29.py](29.py) | [The Economics of RL Environments After the First Run](https://www.nthpeak.tech/blog/rl-environment-cost) | [第九轮才回本的 RL 环境，第六轮就得重建](https://www.nthpeak.tech/zh/blog/rl-environment-cost) | [retirement](../studies/retirement) |
 | [30.py](30.py) | [When a Better RLVR Training Signal Means a Worse Verifier](https://www.nthpeak.tech/blog/rlvr-verifier-errors) | [判分器放错了 2%，混合组却涨到近三倍](https://www.nthpeak.tech/zh/blog/rlvr-verifier-errors) | [credit](../studies/credit) |
-| [31.py](31.py) | [How many independent recoveries are in a robot dataset?](https://www.nthpeak.tech/blog/robot-detours) | [一千条机器人动作里，有几次真的在救场？](https://www.nthpeak.tech/zh/blog/robot-detours) |  |
+| [31.py](31.py) | [How many independent recoveries are in a robot dataset?](https://www.nthpeak.tech/blog/robot-detours) | [一千条机器人动作里，有几次真的在救场？](https://www.nthpeak.tech/zh/blog/robot-detours) | [robot](../studies/robot) |
 | [32.py](32.py) | [A save-game regression that a round-trip test misses](https://www.nthpeak.tech/blog/save-game-regression) | [存档读回来还是七枚金币。再开一次宝箱试试](https://www.nthpeak.tech/zh/blog/save-game-regression) |  |
 | [33.py](33.py) | [Does a multimodal STEM question actually need its figure?](https://www.nthpeak.tech/blog/scientific-agent-data) | [这道读图题，拿走图还能答吗？](https://www.nthpeak.tech/zh/blog/scientific-agent-data) | [blind](../studies/blind) |
 | [34.py](34.py) | [A replay record for scientific AI evaluations](https://www.nthpeak.tech/blog/scientific-replay-record) | [同一份数据，两台机器算出两个标准差](https://www.nthpeak.tech/zh/blog/scientific-replay-record) | [variance](../studies/variance) |

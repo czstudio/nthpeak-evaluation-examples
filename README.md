@@ -2,11 +2,17 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## CAD evaluation in v1.16.0 · CAD 尺寸评测
+## Robot data in v1.17.0 · 机器人评测
 
-[Download v1.16.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.16.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.17.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.17.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 28 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 29 studies.
+
+**[463 robot records, 251 distinct sensor traces](studies/robot)** · [English](https://www.nthpeak.tech/blog/robot-detours#same-window) · [中文](https://www.nthpeak.tech/zh/blog/robot-detours#same-window)
+
+[Record crosswalk](studies/robot/groups.csv) · [Prefix audit](studies/robot/prefix.csv) · [Point scores](studies/robot/summary.csv)
+
+A nearest-neighbor diagnostic scores 58.90% in expectation after shuffling LP1 labels across records when sibling measurements remain available. With the entire query record excluded, the expectation falls to 26.83%. These are point classifications, not recovery rates.
 
 **[444 of 490 dimensions without a drawing](studies/cad)** · [English](https://www.nthpeak.tech/blog/cad-part-family-split#no-drawing) · [中文](https://www.nthpeak.tech/zh/blog/cad-part-family-split#no-drawing)
 
@@ -163,7 +169,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.16.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.17.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
