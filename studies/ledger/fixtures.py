@@ -17,3 +17,7 @@ cases=[check('order',[a,b],[b,a]),check('swap',[a,b],[setvalue(a,b[-1]),setvalue
 assert [r[-2] for r in cases]==[0,4,2,4]
 write('fixtures','case count_equal total_equal set_equal discrepancy_records accepted',cases)
 print(cases)
+check('swap',[a,b],[setvalue(a,b[-1]),setvalue(b,a[-1])])
+report=list(db.execute(Path('report.sql').read_text()))
+assert report==[('536530',20175,95009,74834),('536531',95009,20175,-74834)]
+write('report','invoice expected_pence delivered_pence delta_pence',report)

@@ -35,7 +35,7 @@ with tempfile.TemporaryDirectory() as tmp:
         ('fork',['pairs.py'],['pairs.csv','trio.csv','compatible.csv']),
         ('looks',['stopping.py','compare.py'],['operating.csv','calibration.csv','first.csv','matched.csv']),
         ('retry',['replay.py','sensitivity.py','bootstrap.py'],['gate.csv','pairs.csv','strata.csv','summary.csv','switch.csv','profiles.csv','bounds.csv','contrasts.csv','bootstrap.csv']),
-        ('ledger',['audit.py','controls.py','density.py','fixtures.py','influence.py'],['bounds.csv','paired.csv','groups.csv','sensitivity.csv','overlap.csv','fixtures.csv','placement.csv','influence.csv']),
+        ('ledger',['audit.py','controls.py','density.py','fixtures.py','influence.py'],['bounds.csv','paired.csv','groups.csv','sensitivity.csv','overlap.csv','fixtures.csv','placement.csv','influence.csv','report.csv']),
         ('vendor',['grid.py', 'controls.py', 'logic.py', 'proof.py'],['grid.csv', 'panel.csv', 'extra.csv', 'survivors.csv', 'random.csv']),
         ('tolerance',['sweep.py', 'boundary.py', 'independent.py', 'spacing.py', 'fine.py'],['sweep.csv', 'corners.csv', 'boundary.csv', 'spacing.csv', 'fine.csv']),
         ('robot',['windows.py', 'overlap.py', 'leakage.py', 'prefix.py', 'verify.py'],['neighbors.csv', 'summary.csv', 'groups.csv', 'cross.csv', 'exposure.csv', 'prefix.csv']),

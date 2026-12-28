@@ -1,0 +1,3 @@
+invoice,expected_pence,delivered_pence,delta_pence
+536530,20175,95009,74834
+536531,95009,20175,-74834

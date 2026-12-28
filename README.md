@@ -8,7 +8,7 @@
 
 Run `python3 -B journal/check.py` for 43 examples and selected results across 32 studies.
 
-**[Every subtotal agreed. £2.53 million was on the wrong invoices.](studies/ledger)** · [English](https://www.nthpeak.tech/blog/dataset-delivery#invoice-swap) · [中文](https://www.nthpeak.tech/zh/blog/dataset-delivery#invoice-swap)
+**[How £2.53m could move across invoices with 11,958 subtotals unchanged](studies/ledger)** · [English](https://www.nthpeak.tech/blog/dataset-delivery#invoice-swap) · [中文](https://www.nthpeak.tech/zh/blog/dataset-delivery#invoice-swap)
 
 [Paired invoice amounts](studies/ledger/paired.csv) · [SQLite comparison](studies/ledger/reconcile.sql) · [Five audit levels](studies/ledger/bounds.csv)
 
