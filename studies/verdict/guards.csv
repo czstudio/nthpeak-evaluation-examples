@@ -1,0 +1,16 @@
+agent,policy,added,removed,passes
+sonnet,action,39,8,112
+sonnet,block_cancel,18,8,91
+sonnet,keep_lookup_outcome,12,8,85
+sonnet,require_both,0,8,73
+sonnet,either,39,0,120
+gpt41,action,25,10,101
+gpt41,block_cancel,14,10,90
+gpt41,keep_lookup_outcome,10,10,86
+gpt41,require_both,0,10,76
+gpt41,either,25,0,111
+o4mini,action,9,22,79
+o4mini,block_cancel,5,22,75
+o4mini,keep_lookup_outcome,3,17,78
+o4mini,require_both,0,22,70
+o4mini,either,9,0,101

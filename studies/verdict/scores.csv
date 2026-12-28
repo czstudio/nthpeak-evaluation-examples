@@ -1,0 +1,16 @@
+agent,bucket,runs,both,action_only,outcome_only,neither,outcome,action_or_fallback,db
+sonnet,nonempty,172,73,39,8,52,81,112,83
+sonnet,lookup,48,21,27,0,0,21,48,21
+sonnet,other,124,52,12,8,52,60,64,62
+sonnet,empty,28,19,0,0,9,19,19,19
+sonnet,all,200,92,39,8,61,100,131,102
+gpt41,nonempty,172,76,25,10,61,86,101,90
+gpt41,lookup,48,30,15,0,3,30,45,30
+gpt41,other,124,46,10,10,58,56,56,60
+gpt41,empty,28,26,0,0,2,26,26,26
+gpt41,all,200,102,25,10,63,112,127,116
+o4mini,nonempty,172,70,9,22,71,92,79,93
+o4mini,lookup,48,35,6,5,2,40,41,40
+o4mini,other,124,35,3,17,69,52,38,53
+o4mini,empty,28,26,0,0,2,26,26,26
+o4mini,all,200,96,9,22,73,118,105,119
