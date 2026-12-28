@@ -2,6 +2,18 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Latest studies on main
+
+**[The spreadsheet price that cut a test suite from four orders to three](studies/sheet)** · [Interactive article](https://www.nthpeak.tech/blog/spreadsheet-agent-side-effects#grid-audit) · [中文试算](https://www.nthpeak.tech/zh/blog/spreadsheet-agent-side-effects#grid-audit)
+
+We saved and reopened 900 synthetic workbooks in LibreOffice. On the original grid only 444 of 194,580 four-order sets caught all 15 planted arithmetic changes. Adding one order at 11 units for $13.50 made a three-order solution possible. Neither total-only test can see a deleted approval flag. Download the [original readings](studies/sheet/readings.csv) and [counterexample](studies/sheet/extra.csv), or audit every reading offline with `python3 studies/sheet/check.py`.
+
+**[An RLVR counter that moved by one group](studies/credit)** · [English](https://www.nthpeak.tech/blog/rlvr-verifier-errors#credit) · [中文分析](https://www.nthpeak.tech/zh/blog/rlvr-verifier-errors#credit)
+
+Among 165 overlapping groups of eight Django patches, the number with both verdicts went from 164 to 165. In 155 of the original mixed groups a patch failing the extended suite had positive centered credit. The study includes a one-label sensitivity check. This is an enumeration for one selected issue, with no model training. Run `python3 studies/credit/check.py`.
+
+These two additions are available on main after the frozen v1.6.0 archive.
+
 ## Research archive · v1.6.0
 
 [43 calculations with English and Chinese articles](journal) · [BibTeX](journal/notes.bib) · [Zotero / CSL JSON](journal/notes.json)
