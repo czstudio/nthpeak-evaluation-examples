@@ -12,6 +12,8 @@
 
 ## Research companions
 
+[Three coding agents failed 80 tasks. Should we drop them?](studies/retirement) Rebuild all 2,046 pilot panels and compare four ways to audit a discard pile with 40 attempts. [Interactive comparison](https://www.nthpeak.tech/blog/rl-environment-cost#pilot-screening) · [中文试算](https://www.nthpeak.tech/zh/blog/rl-environment-cost#pilot-screening).
+
 [Eleven SWE-bench patches and the test Django added five days later](studies/django) follows one predicate from a filter to a selected column to CASE. Inspect 240 recorded probes and enumerate every subset of the 16 checks offline.
 
 [Why a positive bootstrap interval can coexist with p = 0.469](studies/paired) counts all 2⁵⁶ label assignments for two SWE-bench Verified submissions. Includes an offline exact test, paired bootstrap and [中文说明](studies/paired/README.zh.md).
