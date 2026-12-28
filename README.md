@@ -2,6 +2,16 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## New studies on main · 主分支新增研究
+
+**[Both solved 379 problems. Which 379?](studies/fork)** · [English](https://www.nthpeak.tech/blog/sft-rl-on-policy-distillation#same-score) · [中文](https://www.nthpeak.tech/zh/blog/sft-rl-on-policy-distillation#same-score) · [All 29 compatible tables](studies/fork/compatible.csv)
+
+On 500 SWE-bench Verified issues, three complete pair tables still leave 4 to 32 wins exclusive to the third run. The observed count is 15. This is an illustration of what a distillation evaluation should retain. The archived runs are separate systems.
+
+**[What happens when approval is continuous?](studies/looks)** · [English](https://www.nthpeak.tech/blog/eight-of-ten-wilson-interval#first-green) · [中文](https://www.nthpeak.tech/zh/blog/eight-of-ten-wilson-interval#first-green) · [Bilingual notebook](studies/looks/dashboard.ipynb) · [20 calibrated designs](studies/looks/matched.csv)
+
+At a true 80% pass rate, an ordinary two-sided 95% Wilson lower endpoint clears a strict 80% bar with probability 2.53% at task 100, or 10.20% if any earlier crossing counts. Reproduce the calculations under independent Bernoulli sampling. No suppliers were scored.
+
 ## Three additions in v1.7.0
 
 **[Does switching models remove demo selection bias?](studies/preview)** · [Notebook](studies/preview/pilot.ipynb) · [Buyer log](studies/preview/pilot-log.csv) · [English](https://www.nthpeak.tech/blog/ai-data-provider-pilot#second-choice) · [中文](https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot#second-choice)
