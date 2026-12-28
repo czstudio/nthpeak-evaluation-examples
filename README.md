@@ -4,6 +4,10 @@
 
 ## Latest studies on main
 
+**[Does switching models remove demo selection bias?](studies/preview)** · [Notebook](studies/preview/pilot.ipynb) · [Buyer log](studies/preview/pilot-log.csv) · [English](https://www.nthpeak.tech/blog/ai-data-provider-pilot#second-choice) · [中文](https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot#second-choice)
+
+In a retrospective replay of 11 public submissions, letting one run choose between two candidate issues per repository increased a different run’s expected weighted pilot score by 12.52 percentage points on average. All 12 projects still appeared. See the joint tables and exact shuffle controls before applying this example to an audit. No commercial delivery was evaluated.
+
 **[The spreadsheet price that cut a test suite from four orders to three](studies/sheet)** · [Interactive article](https://www.nthpeak.tech/blog/spreadsheet-agent-side-effects#grid-audit) · [中文试算](https://www.nthpeak.tech/zh/blog/spreadsheet-agent-side-effects#grid-audit)
 
 We saved and reopened 900 synthetic workbooks in LibreOffice. On the original grid only 444 of 194,580 four-order sets caught all 15 planted arithmetic changes. Adding one order at 11 units for $13.50 made a three-order solution possible. Neither total-only test can see a deleted approval flag. Download the [original readings](studies/sheet/readings.csv) and [counterexample](studies/sheet/extra.csv), or audit every reading offline with `python3 studies/sheet/check.py`.
@@ -12,7 +16,7 @@ We saved and reopened 900 synthetic workbooks in LibreOffice. On the original gr
 
 Among 165 overlapping groups of eight Django patches, the number with both verdicts went from 164 to 165. In 155 of the original mixed groups a patch failing the extended suite had positive centered credit. The study includes a one-label sensitivity check. This is an enumeration for one selected issue, with no model training. Run `python3 studies/credit/check.py`.
 
-These two additions are available on main after the frozen v1.6.0 archive.
+These three additions are available on main after the frozen v1.6.0 archive.
 
 ## Research archive · v1.6.0
 

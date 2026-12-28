@@ -1,0 +1,10 @@
+1320 tables and 440 rows checked
+2 min mean max 0.000000 0.000000 0.000000
+3 min mean max 9.422460 11.696132 14.063865
+4 min mean max 10.130291 12.139891 14.632374
+5 min mean max 9.877557 12.515357 15.935028
+leave one submission out 12.285311 12.580547 12.259638 12.734595 12.354788 12.560695 12.546842 12.547286 12.774096 12.387999 12.637130
+mean residual 0.375466
+shuffle 0 mean changed flags, singleton issues 189.61 1.0
+shuffle 1 mean changed flags, singleton issues 67.713 8.036
+shuffle 2 mean changed flags, singleton issues 54.372 25.764

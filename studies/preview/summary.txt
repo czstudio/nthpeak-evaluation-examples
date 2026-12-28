@@ -1,0 +1,5 @@
+1 min median mean max 0.000000 0.000000 0.000000 0.000000 gate avg 48.300731 positive 0
+2 min median mean max 9.877557 12.518007 12.515357 15.935028 gate avg 75.268163 positive 110
+ends ('claude-4-6-opus', 'gpt-5-mini') ('claude-4-5-haiku-high', 'claude-4-5-sonnet-high')
+3 min median mean max 12.213550 15.926621 16.108156 21.088594 gate avg 82.457971 positive 110
+5 min median mean max 12.991824 17.447554 17.692880 23.776917 gate avg 85.139079 positive 110
