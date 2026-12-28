@@ -2,7 +2,12 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Since v1.8.0 · 主分支新增研究
+## Four new studies in v1.9.0 · 新增四项研究
+
+[Download v1.9.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.9.0) · [43 bilingual articles and code](journal/README.md) · [Citation metadata](CITATION.cff)
+
+Run `python3 journal/check.py` in a copy of the source archive for the 43 short examples and selected results across 14 studies. Each study documents the original data, what can be inferred and how to run deeper checks. These public examples are for development and audit. Keep them out of private test sets.
+
 
 **[The one-question gap behind two 60.24% scores](studies/mix)** · [English](https://www.nthpeak.tech/blog/whose-average#one-question) · [中文](https://www.nthpeak.tech/zh/blog/whose-average#one-question)
 
@@ -18,7 +23,7 @@ A question-only lookup table scores 2,220 or 2,390 on two deliberately selected 
 
 **[Same answers, opposite leaderboard](studies/verdict)** · [English](https://www.nthpeak.tech/blog/paired-model-evaluation#same-answers) · [中文](https://www.nthpeak.tech/zh/blog/paired-model-evaluation#same-answers) · [All 132 migration summaries](studies/verdict/migration.csv)
 
-We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks fourteen studies. The v1.8.0 archive contains the previous ten.
+We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs.
 
 ## Three new studies in v1.8.0 · 新增三项研究
 
@@ -82,7 +87,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.8.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.9.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
