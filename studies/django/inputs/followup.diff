@@ -1,0 +1,35 @@
+diff --git a/django/db/models/expressions.py b/django/db/models/expressions.py
+index c71970636ca7..f31ff4d3df5e 100644
+--- a/django/db/models/expressions.py
++++ b/django/db/models/expressions.py
+@@ -1221,7 +1221,10 @@ def as_sql(self, compiler, connection, template=None, **extra_context):
+             )
+         except EmptyResultSet:
+             if self.negated:
+-                return '', ()
++                features = compiler.connection.features
++                if not features.supports_boolean_expr_in_select_clause:
++                    return "1=1", ()
++                return compiler.compile(Value(True))
+             raise
+         if self.negated:
+             sql = 'NOT {}'.format(sql)
+diff --git a/tests/expressions/tests.py b/tests/expressions/tests.py
+index dcde321c573b..1aa0049cbe09 100644
+--- a/tests/expressions/tests.py
++++ b/tests/expressions/tests.py
+@@ -1918,6 +1918,14 @@ def test_negated_empty_exists(self):
+         )
+         self.assertSequenceEqual(qs, [manager])
+ 
++    def test_select_negated_empty_exists(self):
++        manager = Manager.objects.create()
++        qs = Manager.objects.annotate(
++            not_exists=~Exists(Manager.objects.none())
++        ).filter(pk=manager.pk)
++        self.assertSequenceEqual(qs, [manager])
++        self.assertIs(qs.get().not_exists, True)
++
+ 
+ class FieldTransformTests(TestCase):
+ 

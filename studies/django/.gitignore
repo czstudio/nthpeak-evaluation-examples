@@ -1,0 +1,6 @@
+inputs/*/
+rerun/
+base/
+django.tar.gz
+.venv/
+__pycache__/

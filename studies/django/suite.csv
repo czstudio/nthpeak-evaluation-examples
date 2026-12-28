@@ -1,0 +1,16 @@
+revision,original_module_ok,original_where,next_django_test,our_case_test,extended_module_ok
+base,0,FAIL,FAIL,FAIL,0
+maintainer,1,ok,ERROR,ERROR,0
+claude-4-5-haiku-high,1,ok,ERROR,ERROR,0
+claude-4-5-opus-high,1,ok,ERROR,ERROR,0
+claude-4-5-sonnet-high,1,ok,ok,ok,1
+claude-4-6-opus,1,ok,ok,ERROR,0
+deepseek-3-2-high,1,ok,ok,ok,1
+gemini-3-flash-high,1,ok,ok,ok,1
+glm-5-high,1,ok,ERROR,ERROR,0
+gpt-5-2-high,1,ok,ok,ok,1
+gpt-5-mini,1,ok,ok,ok,1
+kimi-k2-5-high,1,ok,ok,ok,1
+minimax-2-5-high,1,ok,ok,FAIL,0
+discussion_control,1,ok,ok,ok,1
+followup,1,ok,ok,ok,1

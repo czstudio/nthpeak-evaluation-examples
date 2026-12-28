@@ -12,6 +12,8 @@
 
 ## Research companions
 
+[Eleven SWE-bench patches and the test Django added five days later](studies/django) follows one predicate from a filter to a selected column to CASE. Inspect 240 recorded probes and enumerate every subset of the 16 checks offline.
+
 [Why a positive bootstrap interval can coexist with p = 0.469](studies/paired) counts all 2⁵⁶ label assignments for two SWE-bench Verified submissions. Includes an offline exact test, paired bootstrap and [中文说明](studies/paired/README.zh.md).
 
 [What fails together in an overnight agent evaluation?](studies/startup) Calculate how shared dependencies change the risk of losing a batch. The two implementations agree on 72 scenarios. This analytical example is on main after v1.4.0.
