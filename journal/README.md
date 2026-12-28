@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-nine longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Thirty-one longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及二十九项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及三十一项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -12,7 +12,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 |---|---|---|---|
 | [01.py](01.py) | [When two scientific reviewers disagree, check the denominator](https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations) | [70% 和 83.3%，哪位评审算错了？](https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations) | [stop](../studies/stop) |
 | [02.py](02.py) | [How to Compare AI Data Providers When 12 Tasks Beat 100](https://www.nthpeak.tech/blog/ai-data-provider-pilot) | [比较 AI 数据供应商，为什么我会先要 12 道题？](https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot) | [preview](../studies/preview) |
-| [03.py](03.py) | [A Four-Case Test for an RL Environment Vendor](https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist) | [验收 RL 环境时，带上一份差一点就对的答案](https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist) |  |
+| [03.py](03.py) | [A Four-Case Test for an RL Environment Vendor](https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist) | [验收 RL 环境时，带上一份差一点就对的答案](https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist) | [vendor](../studies/vendor) |
 | [04.py](04.py) | [Build or buy an AI evaluation set? Price the rework](https://www.nthpeak.tech/blog/build-or-buy-evaluation-data) | [报价 6,000 美元的评测集，怎么比自建还贵？](https://www.nthpeak.tech/zh/blog/build-or-buy-evaluation-data) | [rework](../studies/rework) |
 | [05.py](05.py) | [How to test expert judgment in an AI dataset pilot](https://www.nthpeak.tech/blog/buying-agent-data) | [怎样知道标注员真的懂那条报销规定？](https://www.nthpeak.tech/zh/blog/buying-agent-data) | [expert](../studies/expert) |
 | [06.py](06.py) | [How to audit a CAD train/test split by part family](https://www.nthpeak.tech/blog/cad-part-family-split) | [CAD 测试集去重之后，怎么还见过这张图？](https://www.nthpeak.tech/zh/blog/cad-part-family-split) | [cad](../studies/cad) |
@@ -28,7 +28,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [16.py](16.py) | [A four-column rights matrix for game repository purchases](https://www.nthpeak.tech/blog/game-asset-rights-matrix) | [游戏能随包运行，音乐文件能交给外包吗？](https://www.nthpeak.tech/zh/blog/game-asset-rights-matrix) |  |
 | [17.py](17.py) | [What to request with a game patch that migrates old saves](https://www.nthpeak.tech/blog/game-patch-migration-kit) | [老玩家一觉醒来，矿场怎么变成了集市？](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit) |  |
 | [18.py](18.py) | [A unit-aware grader for chemistry answers](https://www.nthpeak.tech/blog/grader-calibration) | [删掉单位，判分器放过了一个千倍误差](https://www.nthpeak.tech/zh/blog/grader-calibration) |  |
-| [19.py](19.py) | [Why an 80 mm CAD Edit Passes Pitch Checks and Fails DRC](https://www.nthpeak.tech/blog/harbor-cad-dxf-clearance-verifier) | [孔距改到 80 毫米，为什么板边又薄了一毫米？](https://www.nthpeak.tech/zh/blog/harbor-cad-dxf-clearance-verifier) |  |
+| [19.py](19.py) | [Why an 80 mm CAD Edit Passes Pitch Checks and Fails DRC](https://www.nthpeak.tech/blog/harbor-cad-dxf-clearance-verifier) | [孔距改到 80 毫米，为什么板边又薄了一毫米？](https://www.nthpeak.tech/zh/blog/harbor-cad-dxf-clearance-verifier) | [tolerance](../studies/tolerance) |
 | [20.py](20.py) | [Harbor-Format RL Environments: Spec, Oracle Gates, and Portability](https://www.nthpeak.tech/blog/harbor-format-rl-environments-guide) | [Harbor 环境能跑，拔掉网线再试一次](https://www.nthpeak.tech/zh/blog/harbor-format-rl-environments-guide) |  |
 | [21.py](21.py) | [A citation can be accurate and still support the wrong answer](https://www.nthpeak.tech/blog/long-context-citation-audit) | [故意引错页码，为什么 24 次引用检查全过了？](https://www.nthpeak.tech/zh/blog/long-context-citation-audit) | [cite](../studies/cite) |
 | [22.py](22.py) | [Long-Context AI Can Find the Right Sentence and Still Be Wrong](https://www.nthpeak.tech/blog/long-context-retrieval-evidence) | [买更长的上下文之前，先给模型加一页纸](https://www.nthpeak.tech/zh/blog/long-context-retrieval-evidence) | [context](../studies/context) |

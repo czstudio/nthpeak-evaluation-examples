@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import math
+from decimal import Decimal
 import sys
 from pathlib import Path
 
@@ -57,18 +58,18 @@ def parse_ascii_dxf(text: str) -> dict:
             continue
         if in_entities and code == 0 and val == "CIRCLE":
             layer = ""
-            cx = cy = r = 0.0
+            cx = cy = r = Decimal(0)
             i += 1
             while i < len(pairs) and pairs[i][0] != 0:
                 c, v = pairs[i]
                 if c == 8:
                     layer = v
                 elif c == 10:
-                    cx = float(v)
+                    cx = Decimal(v)
                 elif c == 20:
-                    cy = float(v)
+                    cy = Decimal(v)
                 elif c == 40:
-                    r = float(v)
+                    r = Decimal(v)
                 i += 1
             circles.append({"layer": layer, "cx": cx, "cy": cy, "r": r})
             continue
@@ -92,17 +93,18 @@ def verify_file(path: Path) -> dict:
     holes = [c for c in parsed["circles"] if c["layer"] == "HOLES"]
 
     # Check 1: Naive pitch-and-diameter check (what weak verifiers check)
-    xs = sorted({round(h["cx"], 4) for h in holes})
-    ys = sorted({round(h["cy"], 4) for h in holes})
-    radii_ok = len(holes) == 4 and all(abs(2.0 * h["r"] - 6.60) <= 0.02 for h in holes)
+    # Compare decimal tokens before rounding for display. Clearance math below is unchanged.
+    xs = sorted({h["cx"] for h in holes})
+    ys = sorted({h["cy"] for h in holes})
+    radii_ok = len(holes) == 4 and all(abs(2 * h["r"] - Decimal("6.60")) <= Decimal("0.02") for h in holes)
     pitch_x = (xs[-1] - xs[0]) if len(xs) == 2 else 0.0
     pitch_y = (ys[-1] - ys[0]) if len(ys) == 2 else 0.0
-    centered_holes = len(xs) == 2 and len(ys) == 2 and abs(xs[0] + xs[1]) <= 0.02 and abs(ys[0] + ys[1]) <= 0.02
+    centered_holes = len(xs) == 2 and len(ys) == 2 and abs(xs[0] + xs[1]) <= Decimal("0.02") and abs(ys[0] + ys[1]) <= Decimal("0.02")
     naive_pass = (
         radii_ok
         and centered_holes
-        and abs(pitch_x - 80.00) <= 0.02
-        and abs(pitch_y - 40.00) <= 0.02
+        and abs(pitch_x - 80) <= Decimal("0.02")
+        and abs(pitch_y - 40) <= Decimal("0.02")
     )
 
     # Check 2: Full Harbor deterministic DRC & geometric invariant verification
@@ -134,7 +136,7 @@ def verify_file(path: Path) -> dict:
         outer_clearances = []
         cutout_clearances = []
         for h in holes:
-            cx, cy, r = h["cx"], h["cy"], h["r"]
+            cx, cy, r = float(h["cx"]), float(h["cy"]), float(h["r"])
             d_outer = min(cx - ox0, ox1 - cx, cy - oy0, oy1 - cy) - r
             dx_in = max(ix0 - cx, 0.0, cx - ix1)
             dy_in = max(iy0 - cy, 0.0, cy - iy1)
@@ -151,7 +153,7 @@ def verify_file(path: Path) -> dict:
     harbor_pass = bool(units_ok and naive_pass and envelope_ok and cutout_preserved and clearance_ok)
 
     return {
-        "pitch_mm": [round(pitch_x, 4), round(pitch_y, 4)],
+        "pitch_mm": [round(float(pitch_x), 4), round(float(pitch_y), 4)],
         "min_outer_clearance_mm": round(min_outer_clearance, 4),
         "min_cutout_clearance_mm": round(min_cutout_clearance, 4),
         "cutout_preserved": cutout_preserved,

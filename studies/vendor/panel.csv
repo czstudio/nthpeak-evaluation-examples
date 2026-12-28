@@ -1,0 +1,12 @@
+drawing,bits,pitch_only,walls_only,full,outer_mm,inner_mm
+starter,01100111,0,0,0,4.7,6.134
+move_only,11100111,1,0,0,3.7,6.7
+reference,11111111,1,1,1,6.7,6.7
+wide_wrong_pitch,01111111,0,1,0,6.7,6.134
+diameter,11011111,0,1,0,6.6,6.6
+pitch_y,10111111,0,1,0,6.2,7.1043
+wall_x,11101111,1,0,0,5.7,6.7
+wall_y,11110111,1,0,0,5.7,6.7
+aperture,11111011,1,1,0,6.7,7.3301
+envelope,11111110,1,1,0,6.7,6.7
+both_inner,11111001,1,0,0,6.7,5.6443
