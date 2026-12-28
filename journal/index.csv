@@ -12,7 +12,7 @@ script,english_title,english_url,chinese_title,chinese_url,extended_study
 11.py,When a coding agent passes every test but counts a retry twice,https://www.nthpeak.tech/blog/coding-agent-regression-tests,四个测试全过，为什么多记了十块钱？,https://www.nthpeak.tech/zh/blog/coding-agent-regression-tests,../studies/django
 12.py,Acceptance sampling for AI datasets,https://www.nthpeak.tech/blog/dataset-acceptance-sampling,抽了 20 道题，一道坏题也没见到,https://www.nthpeak.tech/zh/blog/dataset-acceptance-sampling,../studies/acceptance
 13.py,How to grade an agent that exports the right total and the wrong rows,https://www.nthpeak.tech/blog/dataset-delivery,三行，合计 120。三份导出文件只有一份能交,https://www.nthpeak.tech/zh/blog/dataset-delivery,
-14.py,Eight correct out of ten. How precise is an 80% score?,https://www.nthpeak.tech/blog/eight-of-ten-wilson-interval,十次全过，能证明成功率超过八成吗？,https://www.nthpeak.tech/zh/blog/eight-of-ten-wilson-interval,
+14.py,Eight correct out of ten. How precise is an 80% score?,https://www.nthpeak.tech/blog/eight-of-ten-wilson-interval,十次全过，能证明成功率超过八成吗？,https://www.nthpeak.tech/zh/blog/eight-of-ten-wilson-interval,../studies/looks
 15.py,The library passed 87% of its tests. Can you install it?,https://www.nthpeak.tech/blog/from-mmmu-to-swe-cowork,单测平均通过率 87.2%，150 个库里只有 7 个完整过关,https://www.nthpeak.tech/zh/blog/from-mmmu-to-swe-cowork,
 16.py,A four-column rights matrix for game repository purchases,https://www.nthpeak.tech/blog/game-asset-rights-matrix,游戏能随包运行，音乐文件能交给外包吗？,https://www.nthpeak.tech/zh/blog/game-asset-rights-matrix,
 17.py,What to request with a game patch that migrates old saves,https://www.nthpeak.tech/blog/game-patch-migration-kit,老玩家一觉醒来，矿场怎么变成了集市？,https://www.nthpeak.tech/zh/blog/game-patch-migration-kit,
@@ -23,7 +23,7 @@ script,english_title,english_url,chinese_title,chinese_url,extended_study
 22.py,Long-Context AI Can Find the Right Sentence and Still Be Wrong,https://www.nthpeak.tech/blog/long-context-retrieval-evidence,买更长的上下文之前，先给模型加一页纸,https://www.nthpeak.tech/zh/blog/long-context-retrieval-evidence,
 23.py,Why Coding Agents Fail on Long Tasks Even When the Tests Pass,https://www.nthpeak.tech/blog/long-running-coding-agents,多给编程智能体一小时，它能看见弹窗吗？,https://www.nthpeak.tech/zh/blog/long-running-coding-agents,
 24.py,Paired evaluation of model accuracy,https://www.nthpeak.tech/blog/paired-model-evaluation,模型升级后准确率没变，四成题的判决却换了,https://www.nthpeak.tech/zh/blog/paired-model-evaluation,
-25.py,Pass@k for AI agents with the same 25% success rate,https://www.nthpeak.tech/blog/pass-at-k-agent-reliability,同样 25% 的成功率，重试四次能救回多少任务？,https://www.nthpeak.tech/zh/blog/pass-at-k-agent-reliability,
+25.py,Pass@k for AI agents with the same 25% success rate,https://www.nthpeak.tech/blog/pass-at-k-agent-reliability,同样 25% 的成功率，重试四次能救回多少任务？,https://www.nthpeak.tech/zh/blog/pass-at-k-agent-reliability,../studies/retry
 26.py,A fourfold area error can start with one diagram label,https://www.nthpeak.tech/blog/radius-diameter,都标着 12 厘米，两块扇形的面积差了四倍,https://www.nthpeak.tech/zh/blog/radius-diameter,
 27.py,When a physics answer is right but its time unit is wrong,https://www.nthpeak.tech/blog/replaying-experiments,半衰期是 3。请问是三秒，还是三分钟？,https://www.nthpeak.tech/zh/blog/replaying-experiments,
 28.py,How search budget inflates a research agent’s best score,https://www.nthpeak.tech/blog/research-agent-selection-bias,研究智能体试了 50 次，最好的那次值多少分？,https://www.nthpeak.tech/zh/blog/research-agent-selection-bias,
@@ -34,7 +34,7 @@ script,english_title,english_url,chinese_title,chinese_url,extended_study
 33.py,Does a multimodal STEM question actually need its figure?,https://www.nthpeak.tech/blog/scientific-agent-data,这道读图题，拿走图还能答吗？,https://www.nthpeak.tech/zh/blog/scientific-agent-data,
 34.py,A replay record for scientific AI evaluations,https://www.nthpeak.tech/blog/scientific-replay-record,同一份数据，两台机器算出两个标准差,https://www.nthpeak.tech/zh/blog/scientific-replay-record,
 35.py,How to score numerical answers near zero,https://www.nthpeak.tech/blog/scoring-near-zero,从正一变成负一，判分器为什么还给满分？,https://www.nthpeak.tech/zh/blog/scoring-near-zero,
-36.py,Does Reinforcement Learning Forget Less Than SFT?,https://www.nthpeak.tech/blog/sft-rl-on-policy-distillation,老师改代码差了七倍，学生怎么学得差不多？,https://www.nthpeak.tech/zh/blog/sft-rl-on-policy-distillation,
+36.py,Does Reinforcement Learning Forget Less Than SFT?,https://www.nthpeak.tech/blog/sft-rl-on-policy-distillation,老师改代码差了七倍，学生怎么学得差不多？,https://www.nthpeak.tech/zh/blog/sft-rl-on-policy-distillation,../studies/fork
 37.py,How to test a spreadsheet agent for unintended edits,https://www.nthpeak.tech/blog/spreadsheet-agent-side-effects,两份 Excel 都算出 60，把 5 改成 6 试试,https://www.nthpeak.tech/zh/blog/spreadsheet-agent-side-effects,../studies/sheet
 38.py,Two Issues Can Flip a SWE-bench Verified Ranking,https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting,两份 SWE-bench 提交同得 379 分，两道绘图题如何改变排名？,https://www.nthpeak.tech/zh/blog/swe-bench-verified-repository-weighting,../studies/paired
 39.py,How Many Synthetic Examples Is One Expert Worth?,https://www.nthpeak.tech/blog/synthetic-data-expert-review,一个三事件漏洞，为什么十二条随机测试能抓住，换个生成器却抓不到？,https://www.nthpeak.tech/zh/blog/synthetic-data-expert-review,

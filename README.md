@@ -2,7 +2,11 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## New studies on main · 主分支新增研究
+## Three new studies in v1.8.0 · 新增三项研究
+
+**[Would you hire the last-place agent as your backup?](studies/retry)** · [English](https://www.nthpeak.tech/blog/pass-at-k-agent-reliability#second-agent) · [中文](https://www.nthpeak.tech/zh/blog/pass-at-k-agent-reliability#second-agent) · [Gate sensitivity](studies/retry/bounds.csv)
+
+In the June 2025 τ²-bench archive, replacing a Sonnet repeat with o4-mini on perfectly detected first failures gained 2.33 retail tasks and lost 3.33 telecom tasks per 114 on average. See the paired bootstrap, simulator assumptions and historical task revisions before interpreting the result.
 
 **[Both solved 379 problems. Which 379?](studies/fork)** · [English](https://www.nthpeak.tech/blog/sft-rl-on-policy-distillation#same-score) · [中文](https://www.nthpeak.tech/zh/blog/sft-rl-on-policy-distillation#same-score) · [All 29 compatible tables](studies/fork/compatible.csv)
 
@@ -28,11 +32,11 @@ Among 165 overlapping groups of eight Django patches, the number with both verdi
 
 The four earlier studies remain available in the [v1.6.0 archive](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.6.0).
 
-## Research archive · v1.7.0
+## Research archive · v1.8.0
 
 [43 calculations with English and Chinese articles](journal) · [BibTeX](journal/notes.bib) · [Zotero / CSL JSON](journal/notes.json)
 
-Run `python3 journal/check.py` offline to verify the short examples and selected results from the seven companion studies. For the original nine controls, use the separate command below. The public examples are unsuitable for private holdout evaluation.
+Run `python3 journal/check.py` offline to verify the short examples and selected results from the ten companion studies. For the original nine controls, use the separate command below. The public examples are unsuitable for private holdout evaluation.
 
 ## How many AI evaluation tasks should you sample?
 
@@ -60,7 +64,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.7.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.8.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

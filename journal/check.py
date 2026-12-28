@@ -1,4 +1,4 @@
-"""Recalculate the journal examples and audit the seven study tables offline."""
+"""Recalculate the journal examples and audit the ten study tables offline."""
 from pathlib import Path
 import csv, json, shutil, subprocess, sys, tempfile, math
 source=Path(__file__).resolve().parents[1]
@@ -32,10 +32,15 @@ with tempfile.TemporaryDirectory() as tmp:
         ('paired',['test_exact.py','exact.py'],[]),
         ('django',['analyze.py'],[]),
         ('retirement',['retire.py','audit.py'],['histogram.csv','summary.csv','panels.csv','audit.csv']),
+        ('fork',['pairs.py'],['pairs.csv','trio.csv','compatible.csv']),
+        ('looks',['stopping.py','compare.py'],['operating.csv','calibration.csv','first.csv','matched.csv']),
+        ('retry',['replay.py','sensitivity.py','bootstrap.py'],['gate.csv','pairs.csv','strata.csv','summary.csv','switch.csv','profiles.csv','bounds.csv','contrasts.csv','bootstrap.csv']),
         ('acceptance',['sampling.py','contract.py','verify.py'],['plans.csv','frontier.csv','thresholds.csv','contract.csv'])]:
         study=root/folder
         original=source/'studies'/folder
         shutil.copytree(original,study,ignore=shutil.ignore_patterns('raw','base','rerun','__pycache__','.venv'))
+        if folder in ('fork','looks','retry'):
+            for name in tables:(study/name).unlink()
         for command in commands: result=run(study/command)
         if folder=='paired':compare(result,(study/'exact-results.csv').read_text().strip(),folder)
         if folder=='django':compare(result,(study/'results.txt').read_text().strip(),folder)
