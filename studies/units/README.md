@@ -4,6 +4,12 @@
 
 A synthetic test for numerical graders. There are no model responses here. We intend exact decimal inputs. The inclusive allowance is the larger of 2 nA and 1% of the absolute reference. Scientific tolerances and sign requirements must be chosen independently for each actual application.
 
+## Interactive notebook and finer probes
+
+[Open the bilingual notebook on GitHub](unit-switch.ipynb) · [Download it](https://github.com/czstudio/nthpeak-evaluation-examples/releases/download/v1.13.0/unit-switch.ipynb) · [Finer sweep](https://github.com/czstudio/nthpeak-evaluation-examples/releases/download/v1.13.0/unit-boundary-sweep.zip)
+
+The notebook, fine.py and fine.csv are supplements to the v1.13.0 source archive and available as separate release assets. Run `python3 fine.py` here to reproduce 48,048 additional probes. Each offset is in steps of the binary64 limit in nA, with the physical offset fixed before conversion. Side −1 moves inward, +1 outward. At half a step outward 241 answers pass in all three units despite exceeding the exact tolerance. These off-grid decimals test a different contract from the integer pA exercise.
+
 ## Reproduce
 
 Use ordinary binary64 round-to-nearest Python 3.10+ with assertions enabled. Run in this directory, using the standard library.

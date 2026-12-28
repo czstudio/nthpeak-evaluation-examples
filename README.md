@@ -10,6 +10,8 @@ Run `python3 -B journal/check.py` for 43 examples and selected results across 25
 
 **[Changing the unit flips the winner](studies/units)** · [English](https://www.nthpeak.tech/blog/scoring-near-zero#unit-switch) · [中文](https://www.nthpeak.tech/zh/blog/scoring-near-zero#unit-switch)
 
+[Run the bilingual notebook](studies/units/unit-switch.ipynb) · [Inspect the fine sweep](studies/units/fine.csv)
+
 Two synthetic answer sequences tie under exact decimal grading. With a binary64 implementation, the lower sequence leads by one in nanoamperes and trails by six in amperes. Run the 6,006-row grid in Python and JavaScript, then inspect the 180 endpoints where all three units agree on the wrong verdict.
 
 **[Does a coding agent’s to-do list beat random review?](studies/handoff)** · [English](https://www.nthpeak.tech/blog/the-unfinished-handoff#review-queue) · [中文](https://www.nthpeak.tech/zh/blog/the-unfinished-handoff#review-queue)
