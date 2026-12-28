@@ -4,9 +4,13 @@
 
 ## Since v1.10.0 · 主分支新增研究
 
+**[The last three features](studies/map)** · [English](https://www.nthpeak.tech/blog/from-mmmu-to-swe-cowork#last-three) · [中文](https://www.nthpeak.tech/zh/blog/from-mmmu-to-swe-cowork#last-three)
+
+In a random-order replay of NL2Repo-Pro feature counts, screening up to 55 features per library gives 95.27% completeness conditional on a green result. The chance that at least one incomplete library slips through across 150 deliveries is 32.70%. Compare [batch risk](studies/map/batch.csv), [dependence bounds](studies/map/bounds.csv) and [extra work](studies/map/extra.csv). Costs count verdicts read, not tests executed.
+
 **[Stop at the first pass](studies/stop)** · [English](https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations#stop-at-one) · [中文](https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations#stop-at-one)
 
-Replay 278 historical τ²-bench tasks. One agent passes 61.51% of the full four-trial panel. Stop on the first success in trial index order and only 41.43% of retained rows pass, while 79.14% of tasks finish successfully. Compare [all trial orders](studies/stop/orders.csv) and [581 fixed audit budgets](studies/stop/audit.csv). The main branch checks 21 studies. The v1.10.0 archive checks 20.
+Replay 278 historical τ²-bench tasks. One agent passes 61.51% of the full four-trial panel. Stop on the first success in trial index order and only 41.43% of retained rows pass, while 79.14% of tasks finish successfully. Compare [all trial orders](studies/stop/orders.csv) and [581 fixed audit budgets](studies/stop/audit.csv). The main branch checks 22 studies. The v1.10.0 archive checks 20.
 
 ## Six new studies in v1.10.0 · 新增六项研究
 

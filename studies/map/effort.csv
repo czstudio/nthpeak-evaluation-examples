@@ -1,0 +1,5 @@
+group,libraries,full_scan,best_order,mean_order,worst_order
+complete,7,186,186,186.0,186
+one_miss,5,115,5,60.0,115
+other,138,9933,138,510.848499,6279
+all,150,10234,329,756.848499,6580

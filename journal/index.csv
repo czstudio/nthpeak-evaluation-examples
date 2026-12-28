@@ -13,7 +13,7 @@ script,english_title,english_url,chinese_title,chinese_url,extended_study
 12.py,Acceptance sampling for AI datasets,https://www.nthpeak.tech/blog/dataset-acceptance-sampling,抽了 20 道题，一道坏题也没见到,https://www.nthpeak.tech/zh/blog/dataset-acceptance-sampling,../studies/acceptance
 13.py,How to grade an agent that exports the right total and the wrong rows,https://www.nthpeak.tech/blog/dataset-delivery,三行，合计 120。三份导出文件只有一份能交,https://www.nthpeak.tech/zh/blog/dataset-delivery,
 14.py,Eight correct out of ten. How precise is an 80% score?,https://www.nthpeak.tech/blog/eight-of-ten-wilson-interval,十次全过，能证明成功率超过八成吗？,https://www.nthpeak.tech/zh/blog/eight-of-ten-wilson-interval,../studies/looks
-15.py,The library passed 87% of its tests. Can you install it?,https://www.nthpeak.tech/blog/from-mmmu-to-swe-cowork,单测平均通过率 87.2%，150 个库里只有 7 个完整过关,https://www.nthpeak.tech/zh/blog/from-mmmu-to-swe-cowork,
+15.py,The library passed 87% of its tests. Can you install it?,https://www.nthpeak.tech/blog/from-mmmu-to-swe-cowork,单测平均通过率 87.2%，150 个库里只有 7 个完整过关,https://www.nthpeak.tech/zh/blog/from-mmmu-to-swe-cowork,../studies/map
 16.py,A four-column rights matrix for game repository purchases,https://www.nthpeak.tech/blog/game-asset-rights-matrix,游戏能随包运行，音乐文件能交给外包吗？,https://www.nthpeak.tech/zh/blog/game-asset-rights-matrix,
 17.py,What to request with a game patch that migrates old saves,https://www.nthpeak.tech/blog/game-patch-migration-kit,老玩家一觉醒来，矿场怎么变成了集市？,https://www.nthpeak.tech/zh/blog/game-patch-migration-kit,
 18.py,A unit-aware grader for chemistry answers,https://www.nthpeak.tech/blog/grader-calibration,删掉单位，判分器放过了一个千倍误差,https://www.nthpeak.tech/zh/blog/grader-calibration,
