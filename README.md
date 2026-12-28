@@ -2,7 +2,15 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Since v1.9.0 · 主分支新增研究
+## Six new studies in v1.10.0 · 新增六项研究
+
+[Download v1.10.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.10.0) · [43 bilingual articles](journal/README.md) · [Cite this version](CITATION.cff)
+
+Run `python3 journal/check.py` to check 43 examples and selected results across 20 studies offline.
+
+**[The retriever that wins at two loses at eight](studies/context)** · [English](https://www.nthpeak.tech/blog/long-context-retrieval-evidence#one-more-page) · [中文](https://www.nthpeak.tech/zh/blog/long-context-retrieval-evidence#one-more-page)
+
+On 7,345 HotpotQA questions, adding paragraph overlap to a title signal nets 305 more complete evidence pairs at k=2 and 164 fewer at k=8. Compare [paired counts](studies/context/paired.csv) and [uniform tie orders](studies/context/uniform.csv). No model answers were generated.
 
 **[Two clean checks, two very different budgets](studies/rework)** · [English](https://www.nthpeak.tech/blog/build-or-buy-evaluation-data#clean-pilot) · [中文](https://www.nthpeak.tech/zh/blog/build-or-buy-evaluation-data#clean-pilot)
 
@@ -22,7 +30,7 @@ Try the [five-row test](studies/variance/twins.csv) with your own loader. A runn
 
 **[When 99.55% validation accuracy is the worse search](studies/search)** · [English](https://www.nthpeak.tech/blog/research-agent-selection-bias#perfect-score) · [中文](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias#perfect-score)
 
-We scored 100 feature subsets on handwritten digits. With the same number of validation predictions, testing fewer candidates on more examples raised the selected classifier’s score on new writers from 86.87% to 88.55%. See [all eleven allocations](studies/search/grid.csv). The full-input control reached 97.66%. The main branch checks 19 studies. The v1.9.0 archive contains 14.
+We scored 100 feature subsets on handwritten digits. With the same number of validation predictions, testing fewer candidates on more examples raised the selected classifier’s score on new writers from 86.87% to 88.55%. See [all eleven allocations](studies/search/grid.csv). The full-input control reached 97.66%.
 
 ## Four new studies in v1.9.0 · 新增四项研究
 
@@ -109,7 +117,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.9.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.10.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
