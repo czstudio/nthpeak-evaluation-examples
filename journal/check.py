@@ -1,4 +1,4 @@
-"""Recalculate the journal examples and audit the thirteen study tables offline."""
+"""Recalculate the journal examples and audit the fourteen study tables offline."""
 from pathlib import Path
 import csv, json, shutil, subprocess, sys, tempfile, math
 source=Path(__file__).resolve().parents[1]
@@ -35,6 +35,7 @@ with tempfile.TemporaryDirectory() as tmp:
         ('fork',['pairs.py'],['pairs.csv','trio.csv','compatible.csv']),
         ('looks',['stopping.py','compare.py'],['operating.csv','calibration.csv','first.csv','matched.csv']),
         ('retry',['replay.py','sensitivity.py','bootstrap.py'],['gate.csv','pairs.csv','strata.csv','summary.csv','switch.csv','profiles.csv','bounds.csv','contrasts.csv','bootstrap.csv']),
+        ('mix',['analyze.py','transfer.py','bands.py'],['ranks.csv','pairs.csv','focus.csv','path.csv','transfer.csv','two.csv','bands.csv']),
         ('precision',['analyze.py','audit.py','render.py'],['summary.csv','transition.csv','reversals.csv','audit.csv','questions.csv','key.csv']),
         ('blind',['check.py','tie_check.py'],['panels.csv','ties.csv']),
         ('verdict',['audit.py','check.py'],['scores.csv','tasks.csv','influence.csv','migration.csv','guards.csv']),
@@ -42,7 +43,7 @@ with tempfile.TemporaryDirectory() as tmp:
         study=root/folder
         original=source/'studies'/folder
         shutil.copytree(original,study,ignore=shutil.ignore_patterns('raw','base','rerun','__pycache__','.venv'))
-        if folder in ('fork','looks','retry','verdict','blind','precision'):
+        if folder in ('fork','looks','retry','verdict','blind','precision','mix'):
             for name in tables:(study/name).unlink()
         for command in commands: result=run(study/command)
         if folder=='precision':

@@ -4,6 +4,10 @@
 
 ## Since v1.8.0 · 主分支新增研究
 
+**[The one-question gap behind two 60.24% scores](studies/mix)** · [English](https://www.nthpeak.tech/blog/whose-average#one-question) · [中文](https://www.nthpeak.tech/zh/blog/whose-average#one-question)
+
+SuperGPQA reported the same pooled percentage for o1 and DeepSeek-R1-Zero. The 285 subfield tables imply a one-question difference. Of 80,940 ways to transfer two questions’ worth of weight from one subfield to another, just two reverse the order. [See the three directions that erase the lead](studies/mix/two.csv).
+
 **[One more decimal place made the answer wrong](studies/precision)** · [English](https://www.nthpeak.tech/blog/chart-legend-leakage#rounding) · [中文](https://www.nthpeak.tech/zh/blog/chart-legend-leakage#rounding)
 
 Try [item 21019](studies/precision/21019-plain.svg) before reading its [annotated version](studies/precision/21019-annotated.svg). On 23,436 comparisons of World Bank estimates, rounding endpoints to whole years reversed 174 strict comparisons. The article derives a two-step check for when the displayed winner is guaranteed to survive.
@@ -14,7 +18,7 @@ A question-only lookup table scores 2,220 or 2,390 on two deliberately selected 
 
 **[Same answers, opposite leaderboard](studies/verdict)** · [English](https://www.nthpeak.tech/blog/paired-model-evaluation#same-answers) · [中文](https://www.nthpeak.tech/zh/blog/paired-model-evaluation#same-answers) · [All 132 migration summaries](studies/verdict/migration.csv)
 
-We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks thirteen studies. The v1.8.0 archive contains the previous ten.
+We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks fourteen studies. The v1.8.0 archive contains the previous ten.
 
 ## Three new studies in v1.8.0 · 新增三项研究
 
