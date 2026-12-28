@@ -1,0 +1,13 @@
+kind,shape,questions,shared_cost,separate_cost,gold_cost,first_exact,second_exact,both_exact,first_to_second_improved,first_to_second_tied,first_to_second_worse
+all,gap,4301,24022,20360,10563,0,0,0,2570,187,1544
+all,shared,2534,5649,5649,5649,2169,478,148,365,148,2021
+all,total,7404,32048,27798,18001,2169,478,148,3504,335,3565
+all,unequal,569,2377,1789,1789,0,0,0,569,0,0
+bridge,gap,3941,22066,18683,9582,0,0,0,2322,183,1436
+bridge,shared,1500,3473,3473,3473,1198,365,85,302,85,1113
+bridge,total,5917,27522,23649,14548,1198,365,85,3100,268,2549
+bridge,unequal,476,1983,1493,1493,0,0,0,476,0,0
+comparison,gap,360,1956,1677,981,0,0,0,248,4,108
+comparison,shared,1034,2176,2176,2176,971,113,63,63,63,908
+comparison,total,1487,4526,4149,3453,971,113,63,404,67,1016
+comparison,unequal,93,394,296,296,0,0,0,93,0,0
