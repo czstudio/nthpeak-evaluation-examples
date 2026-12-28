@@ -2,6 +2,8 @@
 
 Nth Peak · [Article](https://www.nthpeak.tech/blog/chart-legend-leakage#rounding) · [中文](https://www.nthpeak.tech/zh/blog/chart-legend-leakage#rounding)
 
+[Read the bilingual notebook](rounding.ipynb) · [Open in Colab](https://colab.research.google.com/github/czstudio/nthpeak-evaluation-examples/blob/main/studies/precision/rounding.ipynb). Includes the 217-row snapshot and uses only the Python standard library.
+
 **Question 21019.** Which series had the larger change from 2000 to 2023, using only the four printed endpoints? A, B or equal? [Plain](21019-plain.svg) · [Annotated](21019-annotated.svg). A different prompt asks which series gained more in the original data. The display alone may leave this undecidable. No people or models were scored.
 
 Run on Python 3.10+ with only the standard library. Work in a copy if you want to preserve all originals.
