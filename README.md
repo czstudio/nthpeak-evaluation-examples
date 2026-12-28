@@ -2,6 +2,12 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Research archive · v1.6.0
+
+[43 calculations with English and Chinese articles](journal) · [BibTeX](journal/notes.bib) · [Zotero / CSL JSON](journal/notes.json)
+
+Run `python3 journal/check.py` offline to verify the short examples and selected results from the four companion studies. For the original nine controls, use the separate command below. The public examples are unsuitable for private holdout evaluation.
+
 ## How many AI evaluation tasks should you sample?
 
 [Run the Nth Peak sampling study](studies/pilot). A random draw of 100 SWE-bench Verified issues covers every repository only 5.12% of the time. Change the distribution in the notebook and see why.
@@ -22,13 +28,13 @@
 
 [What fails together in an overnight agent evaluation?](studies/startup) Calculate how shared dependencies change the risk of losing a batch. The two implementations agree on 72 scenarios. This analytical example is on main after v1.4.0.
 
-[How repository weighting changes SWE-bench Verified rankings](studies/swebench) reproduces 55 pairwise comparisons from 11 public submissions. Try your own task weights offline. The [RLVR verifier calculation](studies/controls) separates independent mistakes from errors shared across attempts. These studies are separate from the eight synthetic exercises below.
+[How repository weighting changes SWE-bench Verified rankings](studies/swebench) reproduces 55 pairwise comparisons from 11 public submissions. Try your own task weights offline. The [RLVR verifier calculation](studies/controls) separates independent mistakes from errors shared across attempts. These studies are separate from the nine synthetic exercises below.
 
 Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting) and [RL environment cost analysis](https://www.nthpeak.tech/blog/rl-environment-cost). The [RLVR verifier calculation](https://www.nthpeak.tech/blog/rlvr-verifier-errors) and [synthetic retry example](https://www.nthpeak.tech/blog/synthetic-data-expert-review) explain the assumptions behind the two probability models.
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.5.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.6.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

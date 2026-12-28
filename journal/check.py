@@ -1,0 +1,43 @@
+"""Recalculate the journal examples and audit the four study tables offline."""
+from pathlib import Path
+import csv, json, shutil, subprocess, sys, tempfile, math
+source=Path(__file__).resolve().parents[1]
+def run(path):
+    return subprocess.check_output([sys.executable,'-B',path.name],cwd=path.parent,text=True).strip()
+def compare(a,b,label):
+    if a==b:return
+    raise ValueError(f'{label} differs from the published result')
+def compare_csv(path,reference):
+    def read(p):
+        with p.open(newline='',encoding='utf-8') as f:return list(csv.reader(f))
+    a,b=read(path),read(reference)
+    compare(len(a),len(b),path.name)
+    for i,(r,t) in enumerate(zip(a,b)):
+        compare(len(r),len(t),path.name)
+        for x,y in zip(r,t):
+            if x==y:continue
+            if not math.isclose(float(x),float(y),abs_tol=1e-12,rel_tol=1e-12):
+                raise ValueError(f'{path.name} row {i+1}: {x} differs from {y}')
+with tempfile.TemporaryDirectory() as tmp:
+    root=Path(tmp)
+    journal=root/'journal'
+    shutil.copytree(source/'journal',journal)
+    expected=json.loads((journal/'results.json').read_text(encoding='utf-8'))
+    compare(len(expected),43,'example count')
+    for i in range(1,44):
+        fn=journal/f'{i:02}.py'
+        compare(run(fn),expected[str(i)].strip(),fn.name)
+    print('43 journal calculations match')
+    for folder,commands,tables in [
+        ('paired',['test_exact.py','exact.py'],[]),
+        ('django',['analyze.py'],[]),
+        ('retirement',['retire.py','audit.py'],['histogram.csv','summary.csv','panels.csv','audit.csv']),
+        ('acceptance',['sampling.py','contract.py','verify.py'],['plans.csv','frontier.csv','thresholds.csv','contract.csv'])]:
+        study=root/folder
+        original=source/'studies'/folder
+        shutil.copytree(original,study,ignore=shutil.ignore_patterns('raw','base','rerun','__pycache__','.venv'))
+        for command in commands: result=run(study/command)
+        if folder=='paired':compare(result,(study/'exact-results.csv').read_text().strip(),folder)
+        if folder=='django':compare(result,(study/'results.txt').read_text().strip(),folder)
+        for table in tables:compare_csv(study/table,original/table)
+        print(folder,'matches the archived results')
