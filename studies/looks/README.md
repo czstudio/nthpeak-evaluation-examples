@@ -1,0 +1,15 @@
+# What does a green light on a live evaluation dashboard cost?
+
+Nth Peak · [English](https://www.nthpeak.tech/blog/eight-of-ten-wilson-interval#first-green) · [中文](https://www.nthpeak.tech/zh/blog/eight-of-ten-wilson-interval#first-green)
+
+This is a design calculation, not measured supplier performance. One fixed system, iid Bernoulli outcomes, null p ≤ .80, no early rejection, stop on first release or exhaust the cap. All rows use a nominal upper-tail budget of .025. That is the tail relevant to comparing the lower end of an equal-tail 95% interval with .80. Wilson is approximate and neither ordinary interval corrects for repeated looks.
+
+Run `python3 stopping.py` with Python 3.10+ to rewrite three CSVs using rational arithmetic and the stated decimal z. Optionally run `python3 check.py` with SciPy installed for independent backward recursion. All files use proportions, except true_percent is a percentage and mean_trials counts attempts.
+
+* operating.csv: 3 caps × 4 schedules × 3 rules × 6 true rates. At look n with k passes, Wilson requires 5k−4n > 2z√n. Exact requires P(.80 binomial ≥ k) < .025. LR requires (9/8)^k (1/2)^(n−k) ≥ 40, testing .80 against .90. last_cutoff is the success count needed at the final look, even if unreachable as a first crossing. positive_mass_looks counts distinct possible first-release times. Unreleased paths cost the full cap.
+* calibration.csv: inspect after every result through 100. Search only constant likelihood-ratio thresholds for this particular alternative, restricting to ratios attainable by that horizon. The first two cutoffs are neighbors bracketing the 2.5% null budget. Use exact_ratio, not the printed decimal. The third has an unlimited-horizon guarantee under the model. A smaller calibrated cutoff cannot be carried to a longer horizon without checking.
+* first.csv: all reachable first-release cells under the calibrated rule at .80. A first crossing must be on a pass. Consecutive success counts at a fixed n differ by a factor of 2.25 in likelihood ratio, while one pass only multiplies by 1.125, so there is at most one first-crossing count at n.
+
+At each step the forward program extends every surviving binary string with a zero and a one. It removes released paths at scheduled looks, then weights the removed counts by their Bernoulli probabilities. Conservation of probability is checked exactly. The independent checker instead propagates success probabilities and expected time backwards from the cap. Equal-length prefixes with the same number of passes share continuation probabilities. No simulations or individual customer examples.
+
+[Wilson definition](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) · [SciPy intervals](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats._result_classes.BinomTestResult.proportion_ci.html) · [Sequential plans](https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc26.htm) · [Time-uniform bounds](https://arxiv.org/abs/1808.03204) · [Always-valid inference](https://arxiv.org/abs/1512.04922)
