@@ -12,6 +12,8 @@
 
 ## Research companions
 
+[When a better demo makes a weaker acceptance test](studies/acceptance) compares four ways to inspect the same 500-record delivery. A fixed budget can give 96% or 50% worst-case detection, depending on allocation. [Run the calculator](https://www.nthpeak.tech/blog/dataset-acceptance-sampling#coverage-cost) · [中文计算器](https://www.nthpeak.tech/zh/blog/dataset-acceptance-sampling#coverage-cost).
+
 [Three coding agents failed 80 tasks. Should we drop them?](studies/retirement) Rebuild all 2,046 pilot panels and compare four ways to audit a discard pile with 40 attempts. [Interactive comparison](https://www.nthpeak.tech/blog/rl-environment-cost#pilot-screening) · [中文试算](https://www.nthpeak.tech/zh/blog/rl-environment-cost#pilot-screening).
 
 [Eleven SWE-bench patches and the test Django added five days later](studies/django) follows one predicate from a filter to a selected column to CASE. Inspect 240 recorded probes and enumerate every subset of the 16 checks offline.

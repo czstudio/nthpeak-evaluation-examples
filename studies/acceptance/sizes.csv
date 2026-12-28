@@ -1,0 +1,13 @@
+repository,n
+astropy__astropy,22
+django__django,231
+matplotlib__matplotlib,34
+mwaskom__seaborn,2
+pallets__flask,1
+psf__requests,8
+pydata__xarray,22
+pylint-dev__pylint,10
+pytest-dev__pytest,19
+scikit-learn__scikit-learn,32
+sphinx-doc__sphinx,44
+sympy__sympy,75

@@ -1,0 +1,5 @@
+design,pooled_draws,astropy__astropy,django__django,matplotlib__matplotlib,mwaskom__seaborn,pallets__flask,psf__requests,pydata__xarray,pylint-dev__pylint,pytest-dev__pytest,scikit-learn__scikit-learn,sphinx-doc__sphinx,sympy__sympy
+flat,60,0,0,0,0,0,0,0,0,0,0,0,0
+cover,48,1,1,1,1,1,1,1,1,1,1,1,1
+weighted,0,2,28,4,1,1,1,2,1,2,4,5,9
+equal,0,6,6,6,2,1,6,6,6,6,5,5,5
