@@ -4,13 +4,17 @@
 
 ## Since v1.8.0 · 主分支新增研究
 
+**[One more decimal place made the answer wrong](studies/precision)** · [English](https://www.nthpeak.tech/blog/chart-legend-leakage#rounding) · [中文](https://www.nthpeak.tech/zh/blog/chart-legend-leakage#rounding)
+
+Try [item 21019](studies/precision/21019-plain.svg) before reading its [annotated version](studies/precision/21019-annotated.svg). On 23,436 comparisons of World Bank estimates, rounding endpoints to whole years reversed 174 strict comparisons. The article derives a two-step check for when the displayed winner is guaranteed to survive.
+
 **[Same questions, same answer counts, 170 extra hits](studies/blind)** · [English](https://www.nthpeak.tech/blog/scientific-agent-data#blind-reader) · [中文](https://www.nthpeak.tech/zh/blog/scientific-agent-data#blind-reader)
 
 A question-only lookup table scores 2,220 or 2,390 on two deliberately selected CLEVR panels of 6,644 items. See the pair manifests, eight optimization objectives and 100 random-cost comparisons. These are curation extremes for a fixed predictor.
 
 **[Same answers, opposite leaderboard](studies/verdict)** · [English](https://www.nthpeak.tech/blog/paired-model-evaluation#same-answers) · [中文](https://www.nthpeak.tech/zh/blog/paired-model-evaluation#same-answers) · [All 132 migration summaries](studies/verdict/migration.csv)
 
-We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks twelve studies. The v1.8.0 archive contains the previous ten.
+We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks thirteen studies. The v1.8.0 archive contains the previous ten.
 
 ## Three new studies in v1.8.0 · 新增三项研究
 

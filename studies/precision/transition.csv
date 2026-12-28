@@ -1,0 +1,11 @@
+whole,tenths,pairs
+flip,flip,4
+flip,same,138
+flip,shown_tie,32
+same,flip,1
+same,same,21191
+same,shown_tie,34
+shown_tie,flip,17
+shown_tie,same,1894
+shown_tie,shown_tie,124
+source_tie,source_tie,1

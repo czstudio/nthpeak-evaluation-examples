@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="sans-serif" font-size="25"><rect width="680" height="260" fill="#fafaf6"/>
+<text x="40" y="120" fill="#173d42">A</text>
+<text x="150" y="120" fill="#173d42">62.6</text>
+<text x="330" y="120" fill="#173d42">70.4</text>
+<text x="40" y="200" fill="#173d42">B</text>
+<text x="150" y="200" fill="#173d42">58.4</text>
+<text x="330" y="200" fill="#173d42">66.1</text>
+<text x="150" y="50" fill="#173d42">2000</text>
+<text x="330" y="50" fill="#173d42">2023</text>
+<text x="510" y="120" fill="#92431b">+7.7</text>
+<text x="510" y="200" fill="#92431b">+7.8</text>
+<text x="510" y="50" fill="#92431b">Change</text>
+</svg>

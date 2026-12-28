@@ -1,4 +1,4 @@
-"""Recalculate the journal examples and audit the twelve study tables offline."""
+"""Recalculate the journal examples and audit the thirteen study tables offline."""
 from pathlib import Path
 import csv, json, shutil, subprocess, sys, tempfile, math
 source=Path(__file__).resolve().parents[1]
@@ -35,15 +35,18 @@ with tempfile.TemporaryDirectory() as tmp:
         ('fork',['pairs.py'],['pairs.csv','trio.csv','compatible.csv']),
         ('looks',['stopping.py','compare.py'],['operating.csv','calibration.csv','first.csv','matched.csv']),
         ('retry',['replay.py','sensitivity.py','bootstrap.py'],['gate.csv','pairs.csv','strata.csv','summary.csv','switch.csv','profiles.csv','bounds.csv','contrasts.csv','bootstrap.csv']),
+        ('precision',['analyze.py','audit.py','render.py'],['summary.csv','transition.csv','reversals.csv','audit.csv','questions.csv','key.csv']),
         ('blind',['check.py','tie_check.py'],['panels.csv','ties.csv']),
         ('verdict',['audit.py','check.py'],['scores.csv','tasks.csv','influence.csv','migration.csv','guards.csv']),
         ('acceptance',['sampling.py','contract.py','verify.py'],['plans.csv','frontier.csv','thresholds.csv','contract.csv'])]:
         study=root/folder
         original=source/'studies'/folder
         shutil.copytree(original,study,ignore=shutil.ignore_patterns('raw','base','rerun','__pycache__','.venv'))
-        if folder in ('fork','looks','retry','verdict','blind'):
+        if folder in ('fork','looks','retry','verdict','blind','precision'):
             for name in tables:(study/name).unlink()
         for command in commands: result=run(study/command)
+        if folder=='precision':
+            for x in ['21019-plain.svg','21019-annotated.svg']:compare((study/x).read_bytes(),(original/x).read_bytes(),x)
         if folder=='paired':compare(result,(study/'exact-results.csv').read_text().strip(),folder)
         if folder=='django':compare(result,(study/'results.txt').read_text().strip(),folder)
         for table in tables:compare_csv(study/table,original/table)
