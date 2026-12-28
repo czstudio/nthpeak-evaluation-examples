@@ -3,7 +3,7 @@ script,english_title,english_url,chinese_title,chinese_url,extended_study
 02.py,How to Compare AI Data Providers When 12 Tasks Beat 100,https://www.nthpeak.tech/blog/ai-data-provider-pilot,比较 AI 数据供应商，为什么我会先要 12 道题？,https://www.nthpeak.tech/zh/blog/ai-data-provider-pilot,../studies/preview
 03.py,A Four-Case Test for an RL Environment Vendor,https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist,验收 RL 环境时，带上一份差一点就对的答案,https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist,
 04.py,Build or buy an AI evaluation set? Price the rework,https://www.nthpeak.tech/blog/build-or-buy-evaluation-data,"报价 6,000 美元的评测集，怎么比自建还贵？",https://www.nthpeak.tech/zh/blog/build-or-buy-evaluation-data,../studies/rework
-05.py,How to test expert judgment in an AI dataset pilot,https://www.nthpeak.tech/blog/buying-agent-data,怎样知道标注员真的懂那条报销规定？,https://www.nthpeak.tech/zh/blog/buying-agent-data,
+05.py,How to test expert judgment in an AI dataset pilot,https://www.nthpeak.tech/blog/buying-agent-data,怎样知道标注员真的懂那条报销规定？,https://www.nthpeak.tech/zh/blog/buying-agent-data,../studies/expert
 06.py,How to audit a CAD train/test split by part family,https://www.nthpeak.tech/blog/cad-part-family-split,CAD 测试集去重之后，怎么还见过这张图？,https://www.nthpeak.tech/zh/blog/cad-part-family-split,
 07.py,Does the chart legend give away the answer?,https://www.nthpeak.tech/blog/chart-legend-leakage,抹掉图例里的答案，模型还会读图吗？,https://www.nthpeak.tech/zh/blog/chart-legend-leakage,../studies/precision
 08.py,Why a nominally fitting heat sink can fail a clearance check,https://www.nthpeak.tech/blog/chip-cooling,散热器明明还空着 0.4 毫米，为什么装配检查没过？,https://www.nthpeak.tech/zh/blog/chip-cooling,

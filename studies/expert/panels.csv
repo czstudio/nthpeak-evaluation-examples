@@ -1,0 +1,13 @@
+grid,goal,distance,minimum,ids,responses_checked_at_distance_3
+narrow,screen,1,3,20 40 48,0
+narrow,screen,2,6,20 21 49 60 61 69,0
+narrow,screen,3,10,1 20 21 39 41 49 60 61 68 69,231
+narrow,screen,4,14,0 1 20 21 38 39 40 41 48 49 60 61 68 69,0
+wide,screen,1,3,32 64 78,0
+wide,screen,2,6,32 33 79 96 97 111,0
+wide,screen,3,10,1 32 33 63 65 79 96 97 110 111,231
+wide,screen,4,14,0 1 32 33 62 63 64 65 78 79 96 97 110 111,0
+wide,identify,1,6,0 46 64 70 77 78,0
+wide,identify,2,11,0 1 62 63 64 91 96 108 110 114 123,0
+wide,identify,3,17,0 1 31 33 62 63 64 71 79 85 96 97 102 103 111 115 117,385
+wide,identify,4,22,0 1 30 31 32 33 62 63 64 65 71 79 84 91 96 97 103 111 112 114 116 123,0

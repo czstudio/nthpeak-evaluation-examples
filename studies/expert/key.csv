@@ -1,0 +1,37 @@
+panel,case,wide_row,decision,reason
+screen-d1,1,78,H,approval at or after cutoff
+screen-d1,2,32,I,amount exempt
+screen-d1,3,64,A,timestamp absent
+screen-d3,1,79,H,approval at or after cutoff
+screen-d3,2,33,I,amount exempt
+screen-d3,3,96,A,timestamp absent
+screen-d3,4,63,I,amount exempt
+screen-d3,5,111,H,approval at or after cutoff
+screen-d3,6,65,A,timestamp absent
+screen-d3,7,32,I,amount exempt
+screen-d3,8,1,I,amount exempt
+screen-d3,9,97,A,timestamp absent
+screen-d3,10,110,H,approval at or after cutoff
+identify-d1,1,77,I,approval before cutoff
+identify-d1,2,46,I,amount exempt
+identify-d1,3,70,I,approval before cutoff
+identify-d1,4,0,I,amount exempt
+identify-d1,5,78,H,approval at or after cutoff
+identify-d1,6,64,A,timestamp absent
+identify-d3,1,31,I,amount exempt
+identify-d3,2,79,H,approval at or after cutoff
+identify-d3,3,103,I,approval before cutoff
+identify-d3,4,33,I,amount exempt
+identify-d3,5,0,I,amount exempt
+identify-d3,6,96,A,timestamp absent
+identify-d3,7,85,H,approval at or after cutoff
+identify-d3,8,63,I,amount exempt
+identify-d3,9,111,H,approval at or after cutoff
+identify-d3,10,102,I,approval before cutoff
+identify-d3,11,115,H,approval at or after cutoff
+identify-d3,12,117,H,approval at or after cutoff
+identify-d3,13,71,I,approval before cutoff
+identify-d3,14,1,I,amount exempt
+identify-d3,15,97,A,timestamp absent
+identify-d3,16,62,I,amount exempt
+identify-d3,17,64,A,timestamp absent

@@ -2,11 +2,17 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Numerical grading in v1.13.0 · 数值评测与单位换算
+## Expert data pilots in v1.14.0 · 专家数据验收
 
-[Download v1.13.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.13.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.14.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.14.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 25 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 26 studies.
+
+**[Can three cases test an expert?](studies/expert)** · [English](https://www.nthpeak.tech/blog/buying-agent-data#three-cases) · [中文](https://www.nthpeak.tech/zh/blog/buying-agent-data#three-cases)
+
+[Try the worksheet](studies/expert/exercise.csv) · [Answer key](studies/expert/key.csv) · [Minimum panel sizes](studies/expert/panels.csv)
+
+Three deliberately chosen expense cases distinguish the intended decision rule from ten named mistakes. A plausible eleventh mistake passes even our 17-case diagnostic panel. Run the exercise before opening the key. The synthetic examples say nothing about any provider’s performance.
 
 **[Changing the unit flips the winner](studies/units)** · [English](https://www.nthpeak.tech/blog/scoring-near-zero#unit-switch) · [中文](https://www.nthpeak.tech/zh/blog/scoring-near-zero#unit-switch)
 
@@ -145,7 +151,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.13.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.14.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
