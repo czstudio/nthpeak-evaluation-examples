@@ -2,11 +2,17 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Expert data pilots in v1.14.0 · 专家数据验收
+## Overnight agent evaluations in v1.15.0 · 夜间评测的延期风险
 
-[Download v1.14.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.14.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.15.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.15.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 26 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 27 studies.
+
+**[Same pairwise statistics, 45 times as many delays](studies/startup)** · [English](https://www.nthpeak.tech/blog/coding-agent-evaluation-startup-failures#same-pairs) · [中文](https://www.nthpeak.tech/zh/blog/coding-agent-evaluation-startup-failures#same-pairs)
+
+[Two synthetic logs](studies/startup/nights.csv) · [200 sharp bounds](studies/startup/bounds.csv) · [Exact certificates](studies/startup/certificates.csv)
+
+Each image fails on 50 of 625 nights. Each pair fails together four times. Count nights with at least two outages. The totals are 4 and 180. Allow one more missing result and the preferred system switches. These are mathematical examples under pairwise independence.
 
 **[Can three cases test an expert?](studies/expert)** · [English](https://www.nthpeak.tech/blog/buying-agent-data#three-cases) · [中文](https://www.nthpeak.tech/zh/blog/buying-agent-data#three-cases)
 
@@ -151,7 +157,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.14.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.15.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

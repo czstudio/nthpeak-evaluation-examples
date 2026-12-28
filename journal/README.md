@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-six longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-seven longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及二十六项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及二十七项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -19,7 +19,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [07.py](07.py) | [Does the chart legend give away the answer?](https://www.nthpeak.tech/blog/chart-legend-leakage) | [抹掉图例里的答案，模型还会读图吗？](https://www.nthpeak.tech/zh/blog/chart-legend-leakage) | [precision](../studies/precision) |
 | [08.py](08.py) | [Why a nominally fitting heat sink can fail a clearance check](https://www.nthpeak.tech/blog/chip-cooling) | [散热器明明还空着 0.4 毫米，为什么装配检查没过？](https://www.nthpeak.tech/zh/blog/chip-cooling) |  |
 | [09.py](09.py) | [How to Compare RL Environment Vendors](https://www.nthpeak.tech/blog/choosing-an-rl-environment-partner) | [买 RL 环境之前，先问失败的那一晚谁来修](https://www.nthpeak.tech/zh/blog/choosing-an-rl-environment-partner) |  |
-| [10.py](10.py) | [Which AI evaluation pipeline would you run overnight?](https://www.nthpeak.tech/blog/coding-agent-evaluation-startup-failures) | [同样有 92% 的任务能启动，你敢把哪一批留到明早？](https://www.nthpeak.tech/zh/blog/coding-agent-evaluation-startup-failures) |  |
+| [10.py](10.py) | [Which AI evaluation pipeline would you run overnight?](https://www.nthpeak.tech/blog/coding-agent-evaluation-startup-failures) | [同样有 92% 的任务能启动，你敢把哪一批留到明早？](https://www.nthpeak.tech/zh/blog/coding-agent-evaluation-startup-failures) | [startup](../studies/startup) |
 | [11.py](11.py) | [When a coding agent passes every test but counts a retry twice](https://www.nthpeak.tech/blog/coding-agent-regression-tests) | [四个测试全过，为什么多记了十块钱？](https://www.nthpeak.tech/zh/blog/coding-agent-regression-tests) | [django](../studies/django) |
 | [12.py](12.py) | [Acceptance sampling for AI datasets](https://www.nthpeak.tech/blog/dataset-acceptance-sampling) | [抽了 20 道题，一道坏题也没见到](https://www.nthpeak.tech/zh/blog/dataset-acceptance-sampling) | [acceptance](../studies/acceptance) |
 | [13.py](13.py) | [How to grade an agent that exports the right total and the wrong rows](https://www.nthpeak.tech/blog/dataset-delivery) | [三行，合计 120。三份导出文件只有一份能交](https://www.nthpeak.tech/zh/blog/dataset-delivery) |  |
