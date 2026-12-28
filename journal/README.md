@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-seven longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-eight longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及二十七项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及二十八项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -15,7 +15,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [03.py](03.py) | [A Four-Case Test for an RL Environment Vendor](https://www.nthpeak.tech/blog/ai-data-vendor-diligence-checklist) | [验收 RL 环境时，带上一份差一点就对的答案](https://www.nthpeak.tech/zh/blog/ai-data-vendor-diligence-checklist) |  |
 | [04.py](04.py) | [Build or buy an AI evaluation set? Price the rework](https://www.nthpeak.tech/blog/build-or-buy-evaluation-data) | [报价 6,000 美元的评测集，怎么比自建还贵？](https://www.nthpeak.tech/zh/blog/build-or-buy-evaluation-data) | [rework](../studies/rework) |
 | [05.py](05.py) | [How to test expert judgment in an AI dataset pilot](https://www.nthpeak.tech/blog/buying-agent-data) | [怎样知道标注员真的懂那条报销规定？](https://www.nthpeak.tech/zh/blog/buying-agent-data) | [expert](../studies/expert) |
-| [06.py](06.py) | [How to audit a CAD train/test split by part family](https://www.nthpeak.tech/blog/cad-part-family-split) | [CAD 测试集去重之后，怎么还见过这张图？](https://www.nthpeak.tech/zh/blog/cad-part-family-split) |  |
+| [06.py](06.py) | [How to audit a CAD train/test split by part family](https://www.nthpeak.tech/blog/cad-part-family-split) | [CAD 测试集去重之后，怎么还见过这张图？](https://www.nthpeak.tech/zh/blog/cad-part-family-split) | [cad](../studies/cad) |
 | [07.py](07.py) | [Does the chart legend give away the answer?](https://www.nthpeak.tech/blog/chart-legend-leakage) | [抹掉图例里的答案，模型还会读图吗？](https://www.nthpeak.tech/zh/blog/chart-legend-leakage) | [precision](../studies/precision) |
 | [08.py](08.py) | [Why a nominally fitting heat sink can fail a clearance check](https://www.nthpeak.tech/blog/chip-cooling) | [散热器明明还空着 0.4 毫米，为什么装配检查没过？](https://www.nthpeak.tech/zh/blog/chip-cooling) |  |
 | [09.py](09.py) | [How to Compare RL Environment Vendors](https://www.nthpeak.tech/blog/choosing-an-rl-environment-partner) | [买 RL 环境之前，先问失败的那一晚谁来修](https://www.nthpeak.tech/zh/blog/choosing-an-rl-environment-partner) |  |

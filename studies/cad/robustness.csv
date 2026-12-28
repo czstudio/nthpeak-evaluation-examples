@@ -1,0 +1,9 @@
+subset,rows,series,hits,abstentions,thread_pairs,field_pairs
+all,490,31,444,5,41,35
+omit_M64,479,31,434,5,40,34
+no_parentheses,344,31,312,5,27,26
+omit_three_zero_series,469,28,444,5,20,14
+s,96,4,82,0,5,5
+s_nom,167,8,154,4,3,3
+s_nom_max,83,4,79,4,0,0
+s_max,144,15,104,2,27,27

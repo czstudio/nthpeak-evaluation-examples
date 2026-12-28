@@ -2,11 +2,17 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Overnight agent evaluations in v1.15.0 · 夜间评测的延期风险
+## CAD evaluation in v1.16.0 · CAD 尺寸评测
 
-[Download v1.15.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.15.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.16.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.16.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 27 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 28 studies.
+
+**[444 of 490 dimensions without a drawing](studies/cad)** · [English](https://www.nthpeak.tech/blog/cad-part-family-split#no-drawing) · [中文](https://www.nthpeak.tech/zh/blog/cad-part-family-split#no-drawing)
+
+[Source tables](studies/cad/series.csv) · [Predictions](studies/cad/predictions.csv) · [Disjoint contrasts](studies/cad/pairs.csv)
+
+A diameter lookup can score 90.61% on held-out fastener tables. It cannot get both sides of a matched conflict right. Use these public examples for evaluation design, not engineering decisions or private tests.
 
 **[Same pairwise statistics, 45 times as many delays](studies/startup)** · [English](https://www.nthpeak.tech/blog/coding-agent-evaluation-startup-failures#same-pairs) · [中文](https://www.nthpeak.tech/zh/blog/coding-agent-evaluation-startup-failures#same-pairs)
 
@@ -157,7 +163,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.15.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.16.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
