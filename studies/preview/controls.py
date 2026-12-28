@@ -75,8 +75,14 @@ with (root/'controls.csv').open('w',newline='') as h:
  for a,b,*vals in rows:w.writerow([a,b,*map(pct,vals)])
 for idx in range(2,6):
  vals=[r[idx] for r in rows]
- print(idx,'min mean max',*[pct(fn(vals)) for fn in [min,mean,max]])
+ print(['repo','coarse','exact','observed'][idx-2],'min mean max',*[pct(fn(vals)) for fn in [min,mean,max]])
 print('leave one submission out',*[pct(mean([r[-1] for r in rows if name not in r[:2]])) for name in names])
 print('mean residual',pct(mean([r[-1]-r[-2] for r in rows])))
 
-for m in range(3):print("shuffle",m,"mean changed flags, singleton issues",*[round(float(mean([v[t][m] for v in moves])),3) for t in (0,1)])
+for m in range(3):print("shuffle",["repo","coarse","exact"][m],"mean changed flags, singleton issues",*[round(float(mean([v[t][m] for v in moves])),3) for t in (0,1)])
+
+# Labels refer to the model names in this roster, not ownership of a submission.
+def family(name):return name.split('-')[0]
+for same in (True,False):
+ subset=[d for a,b,_,_,_,d in rows if a<b and (family(a)==family(b))==same]
+ print('same prefix' if same else 'different prefix',len(subset),pct(mean(subset)))
