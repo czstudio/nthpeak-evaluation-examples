@@ -4,9 +4,13 @@
 
 ## Since v1.9.0 · 主分支新增研究
 
+**[Two files, identical floats, different correct answers](studies/variance)** · [English](https://www.nthpeak.tech/blog/scientific-replay-record#lost-bit) · [中文](https://www.nthpeak.tech/zh/blog/scientific-replay-record#lost-bit)
+
+Try the [five-row test](studies/variance/twins.csv) with your own loader. A running standard deviation matches the source in 12 of 120 orders even after two readings become indistinguishable. The archive includes all 34,800 variance outputs and a separate decimal grading check.
+
 **[When 99.55% validation accuracy is the worse search](studies/search)** · [English](https://www.nthpeak.tech/blog/research-agent-selection-bias#perfect-score) · [中文](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias#perfect-score)
 
-We scored 100 feature subsets on handwritten digits. With the same number of validation predictions, testing fewer candidates on more examples raised the selected classifier’s score on new writers from 86.87% to 88.55%. See [all eleven allocations](studies/search/grid.csv). The full-input control reached 97.66%. The main branch checks 15 studies. The v1.9.0 archive contains 14.
+We scored 100 feature subsets on handwritten digits. With the same number of validation predictions, testing fewer candidates on more examples raised the selected classifier’s score on new writers from 86.87% to 88.55%. See [all eleven allocations](studies/search/grid.csv). The full-input control reached 97.66%. The main branch checks 16 studies. The v1.9.0 archive contains 14.
 
 ## Four new studies in v1.9.0 · 新增四项研究
 
