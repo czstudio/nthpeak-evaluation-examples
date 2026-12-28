@@ -2,6 +2,12 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Since v1.8.0 · 主分支新增研究
+
+**[Same answers, opposite leaderboard](studies/verdict)** · [English](https://www.nthpeak.tech/blog/paired-model-evaluation#same-answers) · [中文](https://www.nthpeak.tech/zh/blog/paired-model-evaluation#same-answers) · [All 132 migration summaries](studies/verdict/migration.csv)
+
+We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks eleven studies. The v1.8.0 archive contains the previous ten.
+
 ## Three new studies in v1.8.0 · 新增三项研究
 
 **[Would you hire the last-place agent as your backup?](studies/retry)** · [English](https://www.nthpeak.tech/blog/pass-at-k-agent-reliability#second-agent) · [中文](https://www.nthpeak.tech/zh/blog/pass-at-k-agent-reliability#second-agent) · [Gate sensitivity](studies/retry/bounds.csv)
@@ -36,7 +42,7 @@ The four earlier studies remain available in the [v1.6.0 archive](https://github
 
 [43 calculations with English and Chinese articles](journal) · [BibTeX](journal/notes.bib) · [Zotero / CSL JSON](journal/notes.json)
 
-Run `python3 journal/check.py` offline to verify the short examples and selected results from the ten companion studies. For the original nine controls, use the separate command below. The public examples are unsuitable for private holdout evaluation.
+In the v1.8.0 archive, run `python3 journal/check.py` offline to verify the short examples and selected results from its ten companion studies. For the original nine controls, use the separate command below. The public examples are unsuitable for private holdout evaluation.
 
 ## How many AI evaluation tasks should you sample?
 

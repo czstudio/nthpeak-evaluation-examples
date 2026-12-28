@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Ten longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Eleven longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及十项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及十一项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -33,7 +33,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [21.py](21.py) | [A citation can be accurate and still support the wrong answer](https://www.nthpeak.tech/blog/long-context-citation-audit) | [故意引错页码，为什么 24 次引用检查全过了？](https://www.nthpeak.tech/zh/blog/long-context-citation-audit) |  |
 | [22.py](22.py) | [Long-Context AI Can Find the Right Sentence and Still Be Wrong](https://www.nthpeak.tech/blog/long-context-retrieval-evidence) | [买更长的上下文之前，先给模型加一页纸](https://www.nthpeak.tech/zh/blog/long-context-retrieval-evidence) |  |
 | [23.py](23.py) | [Why Coding Agents Fail on Long Tasks Even When the Tests Pass](https://www.nthpeak.tech/blog/long-running-coding-agents) | [多给编程智能体一小时，它能看见弹窗吗？](https://www.nthpeak.tech/zh/blog/long-running-coding-agents) |  |
-| [24.py](24.py) | [Paired evaluation of model accuracy](https://www.nthpeak.tech/blog/paired-model-evaluation) | [模型升级后准确率没变，四成题的判决却换了](https://www.nthpeak.tech/zh/blog/paired-model-evaluation) |  |
+| [24.py](24.py) | [Paired evaluation of model accuracy](https://www.nthpeak.tech/blog/paired-model-evaluation) | [模型升级后准确率没变，四成题的判决却换了](https://www.nthpeak.tech/zh/blog/paired-model-evaluation) | [verdict](../studies/verdict) |
 | [25.py](25.py) | [Pass@k for AI agents with the same 25% success rate](https://www.nthpeak.tech/blog/pass-at-k-agent-reliability) | [同样 25% 的成功率，重试四次能救回多少任务？](https://www.nthpeak.tech/zh/blog/pass-at-k-agent-reliability) | [retry](../studies/retry) |
 | [26.py](26.py) | [A fourfold area error can start with one diagram label](https://www.nthpeak.tech/blog/radius-diameter) | [都标着 12 厘米，两块扇形的面积差了四倍](https://www.nthpeak.tech/zh/blog/radius-diameter) |  |
 | [27.py](27.py) | [When a physics answer is right but its time unit is wrong](https://www.nthpeak.tech/blog/replaying-experiments) | [半衰期是 3。请问是三秒，还是三分钟？](https://www.nthpeak.tech/zh/blog/replaying-experiments) |  |
