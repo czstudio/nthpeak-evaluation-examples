@@ -1,0 +1,21 @@
+2 3 0.396694 0.25
+2 5 0.495868 0.0
+4 3 0.714705 0.504587
+4 5 0.868793 0.0
+8 3 0.921702 0.790659
+8 5 0.990342 0.0
+1200 panel checks passed
+None 3 164 155 1/4
+None 5 165 0 0
+claude-4-5-sonnet-high 3 164 163 3/8
+claude-4-5-sonnet-high 5 165 120 1/6
+deepseek-3-2-high 3 164 163 3/8
+deepseek-3-2-high 5 165 120 1/6
+gemini-3-flash-high 3 164 163 3/8
+gemini-3-flash-high 5 165 120 1/6
+gpt-5-2-high 3 164 163 3/8
+gpt-5-2-high 5 165 120 1/6
+gpt-5-mini 3 164 163 3/8
+gpt-5-mini 5 165 120 1/6
+kimi-k2-5-high 3 164 163 3/8
+kimi-k2-5-high 5 165 120 1/6
