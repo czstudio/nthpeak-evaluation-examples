@@ -2,11 +2,15 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Three new studies in v1.11.0 · 新增三项研究
+## Coding agent handoffs in v1.12.0 · 交接报告与抽查
 
-[Download v1.11.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.11.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.12.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.12.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 23 studies. The three newest studies focus on decisions after outputs have been generated.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 24 studies.
+
+**[Does a coding agent’s to-do list beat random review?](studies/handoff)** · [English](https://www.nthpeak.tech/blog/the-unfinished-handoff#review-queue) · [中文](https://www.nthpeak.tech/zh/blog/the-unfinished-handoff#review-queue)
+
+Across all 60 tables compatible with SWE-CoWork Figure 8a under nearest-percent rounding, reviewing 100 open items finds just 0.32 to 1.11 more failures in expectation than reviewing 100 uniformly sampled requirements. Try the exact sampling distributions and test how much a missing register changes the answer.
 
 **[Which of three desktop outputs would you ship?](studies/pick)** · [English](https://www.nthpeak.tech/blog/the-last-save#pick-one) · [中文](https://www.nthpeak.tech/zh/blog/the-last-save#pick-one)
 
@@ -135,7 +139,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.11.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.12.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
