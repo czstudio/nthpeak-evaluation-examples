@@ -2,7 +2,15 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Since v1.10.0 · 主分支新增研究
+## Three new studies in v1.11.0 · 新增三项研究
+
+[Download v1.11.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.11.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+
+Run `python3 -B journal/check.py` for 43 examples and selected results across 23 studies. The three newest studies focus on decisions after outputs have been generated.
+
+**[Which of three desktop outputs would you ship?](studies/pick)** · [English](https://www.nthpeak.tech/blog/the-last-save#pick-one) · [中文](https://www.nthpeak.tech/zh/blog/the-last-save#pick-one)
+
+Two Workflow-GYM systems are separated by one task on pass@3. With independent 90% sensitive and 90% specific flags, the compatible Kimi minus Gemini range is −4.24 to +4.72 expected successful handoffs. Inspect [constructive examples](studies/pick/witness.csv) and [correlated errors](studies/pick/dependence.csv). These are bounds from a published table, not observed triplets.
 
 **[The last three features](studies/map)** · [English](https://www.nthpeak.tech/blog/from-mmmu-to-swe-cowork#last-three) · [中文](https://www.nthpeak.tech/zh/blog/from-mmmu-to-swe-cowork#last-three)
 
@@ -10,7 +18,7 @@ In a random-order replay of NL2Repo-Pro feature counts, screening up to 55 featu
 
 **[Stop at the first pass](studies/stop)** · [English](https://www.nthpeak.tech/blog/adjudicating-scientific-evaluations#stop-at-one) · [中文](https://www.nthpeak.tech/zh/blog/adjudicating-scientific-evaluations#stop-at-one)
 
-Replay 278 historical τ²-bench tasks. One agent passes 61.51% of the full four-trial panel. Stop on the first success in trial index order and only 41.43% of retained rows pass, while 79.14% of tasks finish successfully. Compare [all trial orders](studies/stop/orders.csv) and [581 fixed audit budgets](studies/stop/audit.csv). The main branch checks 22 studies. The v1.10.0 archive checks 20.
+Replay 278 historical τ²-bench tasks. One agent passes 61.51% of the full four-trial panel. Stop on the first success in trial index order and only 41.43% of retained rows pass, while 79.14% of tasks finish successfully. Compare [all trial orders](studies/stop/orders.csv) and [581 fixed audit budgets](studies/stop/audit.csv).
 
 ## Six new studies in v1.10.0 · 新增六项研究
 
@@ -127,7 +135,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.10.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.11.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

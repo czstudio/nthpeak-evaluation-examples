@@ -3,11 +3,11 @@ message: "Cite the version and exercise used, and disclose any changes to the co
 title: "Nth Peak evaluation examples and research companions"
 authors:
   - name: "Nth Peak"
-version: "1.10.0"
+version: "1.11.0"
 date-released: 2026-12-29
 repository-code: "https://github.com/czstudio/nthpeak-evaluation-examples"
 url: "https://www.nthpeak.tech/evaluation-examples"
-abstract: "Nine synthetic verification controls for Harbor CAD DXF wall-clearance DRC, repository code regression testing, numerical scoring, workbook formula integrity, chart annotation sensitivity, citation applicability, retry coverage and selection bias. Includes 43 journal calculations, paired SWE-bench analysis, a Django regression replay, pilot screening, dataset acceptance sampling, an RLVR label sensitivity analysis, 900 spreadsheet observations and studies of pilot selection, three-way overlap, sequential testing and agent retries. Four additional studies cover historical grading changes, CLEVR question selection, chart rounding and the sensitivity of SuperGPQA rankings to subject weights. Six studies examine search budgets, floating-point variance, citation selection, FFT peaks, data rework costs and retrieval cutoffs."
+abstract: "Nine synthetic verification controls for Harbor CAD DXF wall-clearance DRC, repository code regression testing, numerical scoring, workbook formula integrity, chart annotation sensitivity, citation applicability, retry coverage and selection bias. Includes 43 journal calculations, paired SWE-bench analysis, a Django regression replay, pilot screening, dataset acceptance sampling, an RLVR label sensitivity analysis, 900 spreadsheet observations and studies of pilot selection, three-way overlap, sequential testing and agent retries. Four additional studies cover historical grading changes, CLEVR question selection, chart rounding and the sensitivity of SuperGPQA rankings to subject weights. Six studies examine search budgets, floating-point variance, citation selection, FFT peaks, data rework costs and retrieval cutoffs. Three studies analyze stop-on-success logs, library acceptance and choosing among desktop agent outputs."
 keywords:
   - rl environments
   - harbor

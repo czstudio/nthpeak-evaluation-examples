@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-two longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Twenty-three longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及二十二项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及二十三项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -50,6 +50,6 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [38.py](38.py) | [Two Issues Can Flip a SWE-bench Verified Ranking](https://www.nthpeak.tech/blog/swe-bench-verified-repository-weighting) | [两份 SWE-bench 提交同得 379 分，两道绘图题如何改变排名？](https://www.nthpeak.tech/zh/blog/swe-bench-verified-repository-weighting) | [paired](../studies/paired) |
 | [39.py](39.py) | [How Many Synthetic Examples Is One Expert Worth?](https://www.nthpeak.tech/blog/synthetic-data-expert-review) | [一个三事件漏洞，为什么十二条随机测试能抓住，换个生成器却抓不到？](https://www.nthpeak.tech/zh/blog/synthetic-data-expert-review) |  |
 | [40.py](40.py) | [How to test a scientific agent’s FFT frequency estimate](https://www.nthpeak.tech/blog/terminal-spectrum) | [FFT 程序把编号当赫兹，居然过了九道题](https://www.nthpeak.tech/zh/blog/terminal-spectrum) | [tone](../studies/tone) |
-| [41.py](41.py) | [A File Can Look Finished and Still Fail Handoff](https://www.nthpeak.tech/blog/the-last-save) | [桌面智能体跑三遍，谁来挑出能交的那份？](https://www.nthpeak.tech/zh/blog/the-last-save) |  |
+| [41.py](41.py) | [A File Can Look Finished and Still Fail Handoff](https://www.nthpeak.tech/blog/the-last-save) | [桌面智能体跑三遍，谁来挑出能交的那份？](https://www.nthpeak.tech/zh/blog/the-last-save) | [pick](../studies/pick) |
 | [42.py](42.py) | [The question that went missing at handoff](https://www.nthpeak.tech/blog/the-unfinished-handoff) | [代码写完了，那 153 条对话谁去接？](https://www.nthpeak.tech/zh/blog/the-unfinished-handoff) |  |
 | [43.py](43.py) | [Whose Expertise Counts in a Benchmark Average?](https://www.nthpeak.tech/blog/whose-average) | [总分赢了五分，农业部为什么不同意采购？](https://www.nthpeak.tech/zh/blog/whose-average) | [mix](../studies/mix) |

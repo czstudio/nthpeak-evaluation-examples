@@ -1,0 +1,7 @@
+model,trial_passes,tasks_covered,easy,medium,hard,difficulty_check
+Gemini-3.1-pro,311,139,152,127,32,match
+Kimi-k2.6,301,140,134,129,38,match
+GPT-5.4,181,89,84,77,20,match
+Seed-2.0-lite,185,96,,72,17,check
+GPT-5.4-mini,162,92,70,74,18,match
+Gemini-3-flash,80,54,47,29,4,match
