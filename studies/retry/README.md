@@ -25,3 +25,7 @@ These are compatibility bounds for arbitrary slot-level propensities, including 
 Optional cross-check: after downloading the nine JSONs, run `python3 check.py /path/to/cache` with NumPy and SciPy. It constructs trial matrices directly, checks all 396 paired rows and solves 180 linear programs for the two endpoints of the 90 scenarios. No masks or histogram code are used by this checker.
 
 [Original paper](https://arxiv.org/abs/2506.07982) · [Original τ-bench](https://arxiv.org/abs/2406.12045) · [Pass@k definition](https://arxiv.org/abs/2107.03374)
+
+## Paired task resampling
+
+Run `python3 bootstrap.py` to reproduce bootstrap.csv. With a perfect detector, each task contributes an integer difference in rescued outcomes over 12 ordered pairs. Its entire triple of four-run records stays together. For N tasks, convolve the empirical histogram with itself N times, counting all N^N ordered resamples with replacement, and divide sums by 12. Percentiles are the smallest values with cumulative mass at least 0.025 and 0.975. This is exact computation of a bootstrap distribution, not exact population coverage. It treats tasks as exchangeable independent draws and fixes the observed trials. It cannot account for shared templates, common trial effects, benchmark revisions or selection of this example. Nonpositive mass is not a p-value.
