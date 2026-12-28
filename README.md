@@ -4,9 +4,13 @@
 
 ## Since v1.8.0 · 主分支新增研究
 
+**[Same questions, same answer counts, 170 extra hits](studies/blind)** · [English](https://www.nthpeak.tech/blog/scientific-agent-data#blind-reader) · [中文](https://www.nthpeak.tech/zh/blog/scientific-agent-data#blind-reader)
+
+A question-only lookup table scores 2,220 or 2,390 on two deliberately selected CLEVR panels of 6,644 items. See the pair manifests, eight optimization objectives and 100 random-cost comparisons. These are curation extremes for a fixed predictor.
+
 **[Same answers, opposite leaderboard](studies/verdict)** · [English](https://www.nthpeak.tech/blog/paired-model-evaluation#same-answers) · [中文](https://www.nthpeak.tech/zh/blog/paired-model-evaluation#same-answers) · [All 132 migration summaries](studies/verdict/migration.csv)
 
-We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks eleven studies. The v1.8.0 archive contains the previous ten.
+We rescored 516 archived airline conversations using a hypothetical action checklist. Three agents reversed order. Only 28 of the 12,341 possible three-task changes put Sonnet ahead of o4-mini. The study includes all seven empty-checklist tasks in a separate sensitivity analysis. This is a historical grading comparison, with no new model runs. The main branch now checks twelve studies. The v1.8.0 archive contains the previous ten.
 
 ## Three new studies in v1.8.0 · 新增三项研究
 
