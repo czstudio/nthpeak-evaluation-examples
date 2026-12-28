@@ -4,6 +4,10 @@
 
 ## Since v1.9.0 · 主分支新增研究
 
+**[The FFT peak moved. The 8 Hz tone did not.](studies/tone)** · [English](https://www.nthpeak.tech/blog/terminal-spectrum#eight-hertz) · [中文](https://www.nthpeak.tech/zh/blog/terminal-spectrum#eight-hertz)
+
+Padding 64 real samples to 8,192 points moved the largest positive bin from 8 to 8.015625 Hz for a zero-phase cosine. Inspect the [nearby bins](studies/tone/trace.csv), [paired changes](studies/tone/changes.csv) and [offset control](studies/tone/offset.csv). We checked the winning bins independently with NumPy.
+
 **[What can a citation selector score without the question?](studies/cite)** · [English](https://www.nthpeak.tech/blog/long-context-citation-audit#first-sentence) · [中文](https://www.nthpeak.tech/zh/blog/long-context-citation-audit#first-sentence)
 
 Given both annotated paragraphs, citing their first sentences scores 84.04 supporting-fact F1 on HotpotQA comparison questions and 57.79 on bridge questions. See the [12 citation budgets](studies/cite/budgets.csv) and [effect of changing the question mix](studies/cite/mix.csv). This is a conditional sentence-selection test, with no retrieval or answer generation.
@@ -14,7 +18,7 @@ Try the [five-row test](studies/variance/twins.csv) with your own loader. A runn
 
 **[When 99.55% validation accuracy is the worse search](studies/search)** · [English](https://www.nthpeak.tech/blog/research-agent-selection-bias#perfect-score) · [中文](https://www.nthpeak.tech/zh/blog/research-agent-selection-bias#perfect-score)
 
-We scored 100 feature subsets on handwritten digits. With the same number of validation predictions, testing fewer candidates on more examples raised the selected classifier’s score on new writers from 86.87% to 88.55%. See [all eleven allocations](studies/search/grid.csv). The full-input control reached 97.66%. The main branch checks 17 studies. The v1.9.0 archive contains 14.
+We scored 100 feature subsets on handwritten digits. With the same number of validation predictions, testing fewer candidates on more examples raised the selected classifier’s score on new writers from 86.87% to 88.55%. See [all eleven allocations](studies/search/grid.csv). The full-input control reached 97.66%. The main branch checks 18 studies. The v1.9.0 archive contains 14.
 
 ## Four new studies in v1.9.0 · 新增四项研究
 
