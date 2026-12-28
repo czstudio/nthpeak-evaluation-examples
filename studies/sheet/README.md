@@ -1,4 +1,4 @@
-# Four spreadsheet tests that separate fifteen planted arithmetic faults
+# Four orders on the original grid, three after adding one price
 
 [Nth Peak article](https://www.nthpeak.tech/blog/spreadsheet-agent-side-effects#grid-audit) · [中文](https://www.nthpeak.tech/zh/blog/spreadsheet-agent-side-effects#grid-audit) · [Design references](sources.md)
 
@@ -17,7 +17,7 @@ From this directory, Python 3.10+ with assertions enabled.
 
 ## Repeat the engine run
 
-Use a disposable copy of this repository, including [the four-sheet fixture](../../agents/workbook-audit.zip). Install LibreOffice and uv. From this directory run the following commands. The first replaces readings.csv in that copy only.
+Use a disposable copy of this repository, including [the four-sheet fixture](../../agents/workbook-audit.zip). Install LibreOffice and uv. From this directory run the following commands. The engine run replaces readings.csv in that copy only. Quantities are nonnegative integers. The four-order lower bound applies only to the original grid.
 
     uv run run.py
     python3 analyze.py | diff -u results.txt -
