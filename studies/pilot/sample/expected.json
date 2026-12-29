@@ -1,0 +1,44 @@
+{
+  "manifest_sha256": "3402b7fd6d21946206786c225eb9b4e311545e011f2aba46a0f8a50bab2ba038",
+  "seed": 17,
+  "population": 20,
+  "budget": 6,
+  "repositories": [
+    {
+      "repository": "core",
+      "population": 16,
+      "sampled": 4,
+      "ids": [
+        "core05",
+        "core06",
+        "core13",
+        "core14"
+      ],
+      "defects": 0
+    },
+    {
+      "repository": "docs",
+      "population": 1,
+      "sampled": 1,
+      "ids": [
+        "docs01"
+      ],
+      "defects": 1
+    },
+    {
+      "repository": "ui",
+      "population": 3,
+      "sampled": 1,
+      "ids": [
+        "ui01"
+      ],
+      "defects": 0
+    }
+  ],
+  "unweighted_sample_fraction": "1/6",
+  "possible_total_defects": [
+    1,
+    15
+  ],
+  "estimated_population_fraction": "1/20"
+}

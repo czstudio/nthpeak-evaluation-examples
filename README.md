@@ -1,5 +1,7 @@
 # Nth Peak AI Evaluation Examples
 
+[Draw and score a stratified audit sample](studies/pilot/sample/) · [中文指南](studies/pilot/sample/README.zh.md)
+
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
 [Run the nine examples](https://www.nthpeak.tech/evaluation-examples) · [Browse all 43 studies](journal/README.md) · [Download synthetic evaluation data](studies/synthetic-data.md) · [中文数据说明](studies/synthetic-data.zh.md)

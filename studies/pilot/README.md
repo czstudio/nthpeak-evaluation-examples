@@ -1,5 +1,7 @@
 # Why 12 tasks can cover more ground than 100
 
+[Draw and score a stratified audit sample](sample/) · [中文指南](sample/README.zh.md)
+
 A sampling note from [Nth Peak](https://www.nthpeak.tech/blog/ai-data-provider-pilot) for engineers comparing AI evaluation data providers.
 
 Try an experiment before looking at a single model score. Draw 100 distinct issues uniformly from the 500 in SWE-bench Verified. How often will you get something from all twelve repositories?
