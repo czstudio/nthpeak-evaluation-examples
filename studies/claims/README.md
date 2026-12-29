@@ -29,3 +29,5 @@ mixture.csv partitions the deletion fraction into intervals where the best pair 
 regret.csv reports the largest gap from the same-budget optimum across 16 scenarios. The independent set simulation checks end, at_2_5 and best against stress.csv. It also enumerates all 255 choices. Its worst_gap column is an exact fraction of the scenarios’ respective case counts, never an estimate of player risk.
 
 weighting.csv gives two-read policies on open intervals for mixtures of two substitution distances. The weight is the probability of the second distance, uniform over pairs within each distance. Ties at interior boundaries include both adjacent winners.
+
+[Open the bilingual notebook](https://github.com/czstudio/nthpeak-evaluation-examples/blob/v1.20.0/studies/claims/save-replay.ipynb) to reproduce both examples with five standard-library cells, offline or in Jupyter.

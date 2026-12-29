@@ -26,3 +26,5 @@ The original example actually inserts a new destination. The expanded stress tes
 batches.py runs an additional synthetic eight-slot loader in eight subprocesses. Each process receives one panel across 49 move tables, nine insertion positions including a harmless append, a nonadjacent exchange and a clean table. For each selected slot, runner.py converts the old object and reads the resulting object a second time after JSON serialization. batches.csv contains the expected and observed IDs. The loader is deliberately minimal. Only valid test records are supplied.
 
 twice.csv reports coverage after one or two single-item moves, excluding the correct table. independent.py inverts subset counts and checks all 441 rows of sampling.csv. The original replay.py supports Python 3.9, while the full study requires 3.10 or newer.
+
+[Open the bilingual notebook](https://github.com/czstudio/nthpeak-evaluation-examples/blob/v1.20.0/studies/claims/save-replay.ipynb) to reproduce both examples with five standard-library cells, offline or in Jupyter.
