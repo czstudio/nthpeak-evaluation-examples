@@ -1,6 +1,10 @@
-# nthpeak evaluation examples
+# Nth Peak AI Evaluation Examples
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
+
+[Run the nine examples](https://www.nthpeak.tech/evaluation-examples) · [Browse all 43 studies](journal/README.md) · [Download synthetic evaluation data](studies/synthetic-data.md) · [中文数据说明](studies/synthetic-data.zh.md)
+
+The [dataset card](studies/synthetic-data.md) covers 14 CSV files from eight synthetic studies. Other studies analyze published results or third-party data. For example, the [invoice audit](studies/ledger) uses UCI Online Retail. Check the individual study for provenance and reuse terms.
 
 ## Reproducible tests for AI evaluation data
 
@@ -99,7 +103,7 @@ Replay 278 historical τ²-bench tasks. One agent passes 61.51% of the full four
 
 [Download v1.10.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.10.0) · [43 bilingual articles](journal/README.md) · [Cite this version](CITATION.cff)
 
-Run `python3 journal/check.py` to check 43 examples and selected results across 43 studies offline.
+Run `python3 journal/check.py` to check 43 examples and selected results across 20 studies in the v1.10.0 archive.
 
 **[The retriever that wins at two loses at eight](studies/context)** · [English](https://www.nthpeak.tech/blog/long-context-retrieval-evidence#one-more-page) · [中文](https://www.nthpeak.tech/zh/blog/long-context-retrieval-evidence#one-more-page)
 
@@ -129,7 +133,7 @@ We scored 100 feature subsets on handwritten digits. With the same number of val
 
 [Download v1.9.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.9.0) · [43 bilingual articles and code](journal/README.md) · [Citation metadata](CITATION.cff)
 
-Run `python3 journal/check.py` in a copy of the source archive for the 43 short examples and selected results across 43 studies. Each study documents the original data, what can be inferred and how to run deeper checks. These public examples are for development and audit. Keep them out of private test sets.
+Run `python3 journal/check.py` in a copy of the source archive for the 43 short examples and selected results across 14 studies in v1.9.0. Each study documents the original data, what can be inferred and how to run deeper checks. These public examples are for development and audit. Keep them out of private test sets.
 
 
 **[The one-question gap behind two 60.24% scores](studies/mix)** · [English](https://www.nthpeak.tech/blog/whose-average#one-question) · [中文](https://www.nthpeak.tech/zh/blog/whose-average#one-question)
@@ -295,13 +299,13 @@ python3 harbor_cad/tests/verify_dxf.py
 |`shortcut.dxf` (moves holes without resizing outline)|`80.0 × 40.0`|**`3.70` (`< 6.00` tear-out)**|**`1.0`**|**`0.0`**|
 |`oracle.dxf` (expands outline to `100 × 60 mm` + moves holes)|`80.0 × 40.0`|`6.70`|`1.0`|`1.0`|
 
-See [CAD, PCB & physical engineering RL environments](https://www.nthpeak.tech/rl-environments/cad-and-hardware) and [Harbor RL packaging](https://www.nthpeak.tech/harbor-environments). A Hugging Face-formatted Dataset Card is included in [`hf_dataset_card/README.md`](hf_dataset_card/README.md).
+See [CAD, PCB & physical engineering RL environments](https://www.nthpeak.tech/rl-environments/cad-and-hardware) and [Harbor RL packaging](https://www.nthpeak.tech/harbor-environments). The historical v1.5.0 card for the nine verification controls is in [`hf_dataset_card/README.md`](hf_dataset_card/README.md).
 
 ## Report a reproduction
 
 [Share a matching result or report a discrepancy](https://github.com/czstudio/nthpeak-evaluation-examples/issues/new?template=reproduction.yml) after running a public example. Include the release tag, software versions, command and observed values. For example, the [policy citation control](context/README.md) should accept 8 of 24 first-document answers. If you observe a different count, identify the first case that differs.
 
-GitHub issues are public. Use only the supplied synthetic material. Omit private data, local account names, full logs and hidden answers. For the eight methods and their original articles, see [Nth Peak’s reproduction guide](https://www.nthpeak.tech/evaluation-examples).
+GitHub issues are public. Use only the supplied synthetic material. Omit private data, local account names, full logs and hidden answers. For the nine exercises and their original articles, see [Nth Peak’s reproduction guide](https://www.nthpeak.tech/evaluation-examples).
 
 ## Published research and commercial RL environments
 
@@ -309,9 +313,9 @@ Our research team publishes open benchmarks, synthetic data recipes, reinforceme
 
 Commercial private RL environments, holdout evaluation suites, and custom evaluation pilots are licensed under **[nthpeak](https://www.nthpeak.tech/)**:
 
-- [Harbor RL environments](https://www.nthpeak.tech/harbor-environments) — 48 commercial RL collections in isolated Harbor/Docker containers (`oracle=1.0 / nop=0.0` gated), compatible with Harbor, Inspect AI, SkyRL, and ARES.
+- [Harbor RL environments](https://www.nthpeak.tech/harbor-environments) — Packaging, container requirements and verifier checks.
 - [Coding agent RL benchmarks](https://www.nthpeak.tech/benchmarks/coding-agents) · [Cybersecurity RL environments](https://www.nthpeak.tech/benchmarks/cybersecurity-rl) · [Published research index](https://www.nthpeak.tech/research)
-- [Enterprise procurement & compliance](https://www.nthpeak.tech/procurement) — Zero-contamination isolation from public benchmarks, mutual NDA, EU AI Act Article 53 provenance support, GDPR zero-PII controls, and 14-day pilots.
+- [AI training data procurement guide](https://www.nthpeak.tech/procurement) — Pilot scope, data rights and acceptance testing.
 - [Machine-readable catalog manifest (`catalog.json`)](https://www.nthpeak.tech/catalog.json)
 
 ## Citation and reuse
