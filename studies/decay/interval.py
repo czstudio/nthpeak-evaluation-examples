@@ -1,8 +1,8 @@
 from decimal import Decimal as D,localcontext
 import csv
-with localcontext() as ctx,open('intervals.csv','w') as f:
+with localcontext() as ctx,open('intervals.csv','w',newline='',encoding='utf-8') as f:
     ctx.prec=50
-    w=csv.writer(f)
+    w=csv.writer(f,lineterminator="\n")
     w.writerow(['display_step','inf_seconds','sup_seconds','width_seconds','integer_min','integer_max'])
     for step in map(D,['0.01','0.1','0.5','1','2','5','10']):
         half=step/2

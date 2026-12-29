@@ -1,6 +1,6 @@
 import csv,math
 from fractions import Fraction as F
-rows=list(csv.reader(open('intervals.csv')))[1:]
+rows=list(csv.reader(open('intervals.csv',encoding='utf-8',newline='')))[1:]
 assert len(rows)==7
 for step,lo,hi,width,a,b in rows:
     h=F(step)/2

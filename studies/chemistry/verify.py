@@ -3,7 +3,7 @@ from fractions import Fraction as F
 from collections import Counter
 counts=Counter()
 seen=set()
-for t,u,*flags in list(csv.reader(open('answers.csv')))[1:]:
+for t,u,*flags in list(csv.reader(open('answers.csv',encoding='utf-8',newline='')))[1:]:
     n=F(t)*{'mol/L':10**9,'mmol/L':10**6,'µmol/L':1000,'μmol/L':1000}[u]
     assert n.denominator==1 and n in range(247000,253001,25)
     seen.add((u,n))
@@ -15,5 +15,5 @@ for t,u,*flags in list(csv.reader(open('answers.csv')))[1:]:
     for j,r in enumerate(['ignore_unit','round_first','float_difference'],1):
         counts[u,r,int(flags[j])-truth]+=1
 assert len(seen)==964
-for u,r,a,b,n in list(csv.reader(open('grading.csv')))[1:]:
+for u,r,a,b,n in list(csv.reader(open('grading.csv',encoding='utf-8',newline='')))[1:]:
     assert (int(a),int(b),int(n))==(counts[u,r,1],counts[u,r,-1],241)

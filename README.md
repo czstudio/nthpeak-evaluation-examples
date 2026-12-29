@@ -23,7 +23,7 @@ These synthetic examples test what can be inferred from aggregate results, annot
 
 [Auditing AI Agent Evaluation Samples and Grading Logic · 采购验收记录](studies/buyer-guide.md)
 
-[Download v1.22.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.22.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.22.1](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.22.1) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
 Run `python3 -B journal/check.py` for 43 examples and selected results across 43 studies.
 
@@ -210,7 +210,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.22.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.22.1.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

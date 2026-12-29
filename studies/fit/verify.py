@@ -1,7 +1,7 @@
 from collections import Counter
 from math import factorial
 import csv
-rows=list(csv.reader(open('clearance.csv')))[1:]
+rows=list(csv.reader(open('clearance.csv',encoding='utf-8',newline='')))[1:]
 assert [int(row[0]) for row in rows]==list(range(150,451,50))
 for row in rows:
     t,a,b,clean,total,*hist=map(int,row)

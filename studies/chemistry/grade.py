@@ -1,7 +1,7 @@
 import csv
 from decimal import Decimal as D
-with open('answers.csv','w') as f,open('grading.csv','w') as g:
-    w=csv.writer(f); v=csv.writer(g)
+with open('answers.csv','w',newline='',encoding='utf-8') as f,open('grading.csv','w',newline='',encoding='utf-8') as g:
+    w=csv.writer(f,lineterminator="\n"); v=csv.writer(g,lineterminator="\n")
     w.writerow(['token','unit','gold','ignore_unit','round_first','float_difference'])
     v.writerow(['unit','rule','false_accept','false_reject','total'])
     for u,m in [('mol/L',1000),('mmol/L',1),('µmol/L',D('.001')),('μmol/L',D('.001'))]:

@@ -1,8 +1,8 @@
 import csv,itertools
 rules={'read':(0,1),'invert':(1,0),'first':(0,0),'second':(1,1)}
 inputs=[(0,0),(1,0),(1,1),(0,1)]
-with open('rules.csv','w') as f,open('probes.csv','w') as g:
-    w=csv.writer(f);v=csv.writer(g)
+with open('rules.csv','w',newline='',encoding='utf-8') as f,open('probes.csv','w',newline='',encoding='utf-8') as g:
+    w=csv.writer(f,lineterminator="\n");v=csv.writer(g,lineterminator="\n")
     w.writerow(['segment','angle','A','B','C','D'])
     v.writerow(['cards','numeric_signatures','pass_fail_signatures','perfect_rules'])
     rows=[]
