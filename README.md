@@ -6,6 +6,8 @@
 
 The [dataset card](studies/synthetic-data.md) covers 14 CSV files from eight synthetic studies. Other studies analyze published results or third-party data. For example, the [invoice audit](studies/ledger) uses UCI Online Retail. Check the individual study for provenance and reuse terms.
 
+[Run the coding-agent regression test](coding/README.md) · [中文复现指南](coding/README.zh.md) · [Case-level results](coding/expected.json)
+
 ## Reproducible tests for AI evaluation data
 
 These synthetic examples test what can be inferred from aggregate results, annotations and acceptance rules. They do not rank providers.

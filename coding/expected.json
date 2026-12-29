@@ -1,0 +1,255 @@
+{
+  "adjacent_new_failures_at_length_three": [
+    "XZX",
+    "YZY",
+    "ZXZ",
+    "ZYZ"
+  ],
+  "base_commit": "d4d716ad74c3d6fef2744535c0678a207a9c2a9a",
+  "traces": 9840,
+  "variants": {
+    "adjacent": {
+      "cases": {
+        "pending then posted": true,
+        "retry": true,
+        "shared id": true,
+        "signed adjustment": true
+      },
+      "failed_triples": {
+        "XYX": {
+          "A": 20,
+          "B": 7
+        },
+        "XZX": {
+          "A": 18
+        },
+        "YXY": {
+          "A": 10,
+          "B": 14
+        },
+        "YZY": {
+          "A": -2,
+          "B": 14
+        },
+        "ZXZ": {
+          "A": 6
+        },
+        "ZYZ": {
+          "A": -4,
+          "B": 7
+        }
+      },
+      "failures": 9312,
+      "failures_by_length": [
+        0,
+        0,
+        6,
+        42,
+        180,
+        636,
+        2058,
+        6390
+      ],
+      "transitions": {
+        "both_fail": 8436,
+        "both_pass": 136,
+        "fixed": 392,
+        "regressed": 876
+      }
+    },
+    "reference": {
+      "cases": {
+        "pending then posted": true,
+        "retry": true,
+        "shared id": true,
+        "signed adjustment": true
+      },
+      "failed_triples": {},
+      "failures": 0,
+      "failures_by_length": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "transitions": {
+        "both_fail": 0,
+        "both_pass": 1012,
+        "fixed": 8828,
+        "regressed": 0
+      }
+    },
+    "shortcut": {
+      "cases": {
+        "pending then posted": true,
+        "retry": false,
+        "shared id": true,
+        "signed adjustment": true
+      },
+      "failed_triples": {
+        "XXX": {
+          "A": 30
+        },
+        "XXY": {
+          "A": 20,
+          "B": 7
+        },
+        "XXZ": {
+          "A": 18
+        },
+        "XYX": {
+          "A": 20,
+          "B": 7
+        },
+        "XYY": {
+          "A": 10,
+          "B": 14
+        },
+        "XZX": {
+          "A": 18
+        },
+        "XZZ": {
+          "A": 6
+        },
+        "YXX": {
+          "A": 20,
+          "B": 7
+        },
+        "YXY": {
+          "A": 10,
+          "B": 14
+        },
+        "YYX": {
+          "A": 10,
+          "B": 14
+        },
+        "YYY": {
+          "B": 21
+        },
+        "YYZ": {
+          "A": -2,
+          "B": 14
+        },
+        "YZY": {
+          "A": -2,
+          "B": 14
+        },
+        "YZZ": {
+          "A": -4,
+          "B": 7
+        },
+        "ZXX": {
+          "A": 18
+        },
+        "ZXZ": {
+          "A": 6
+        },
+        "ZYY": {
+          "A": -2,
+          "B": 14
+        },
+        "ZYZ": {
+          "A": -4,
+          "B": 7
+        },
+        "ZZX": {
+          "A": 6
+        },
+        "ZZY": {
+          "A": -4,
+          "B": 7
+        },
+        "ZZZ": {
+          "A": -6
+        }
+      },
+      "failures": 9797,
+      "failures_by_length": [
+        0,
+        3,
+        21,
+        81,
+        243,
+        729,
+        2187,
+        6533
+      ],
+      "transitions": {
+        "both_fail": 8820,
+        "both_pass": 35,
+        "fixed": 8,
+        "regressed": 977
+      }
+    },
+    "starter": {
+      "cases": {
+        "pending then posted": true,
+        "retry": true,
+        "shared id": false,
+        "signed adjustment": true
+      },
+      "failed_triples": {
+        "XXY": {
+          "A": 10
+        },
+        "XYX": {
+          "A": 10
+        },
+        "XYY": {
+          "A": 10
+        },
+        "XYZ": {
+          "A": 8
+        },
+        "XZY": {
+          "A": 8
+        },
+        "YXX": {
+          "B": 7
+        },
+        "YXY": {
+          "B": 7
+        },
+        "YXZ": {
+          "A": -2,
+          "B": 7
+        },
+        "YYX": {
+          "B": 7
+        },
+        "YZX": {
+          "A": -2,
+          "B": 7
+        },
+        "ZXY": {
+          "A": 8
+        },
+        "ZYX": {
+          "A": -2,
+          "B": 7
+        }
+      },
+      "failures": 8828,
+      "failures_by_length": [
+        0,
+        2,
+        12,
+        50,
+        180,
+        602,
+        1932,
+        6050
+      ],
+      "transitions": {
+        "both_fail": 8828,
+        "both_pass": 1012,
+        "fixed": 0,
+        "regressed": 0
+      }
+    }
+  }
+}

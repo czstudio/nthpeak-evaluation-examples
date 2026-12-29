@@ -1,0 +1,7 @@
+--- a/ledger.py
++++ b/ledger.py
+@@ -6,3 +6,3 @@
+     for account, event, amount, posted in rows:
+-        key = event  # Starter defect: event identifiers are local to an account.
++        key = (account, event)
+         if not posted or key in seen:

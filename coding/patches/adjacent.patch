@@ -1,0 +1,16 @@
+--- a/ledger.py
++++ b/ledger.py
+@@ -3,9 +3,9 @@
+ def totals(rows):
+-    seen = set()
++    last = None
+     balances = {}
+     for account, event, amount, posted in rows:
+-        key = event  # Starter defect: event identifiers are local to an account.
+-        if not posted or key in seen:
++        key = (account, event)
++        if not posted or key == last:
+             continue
+-        seen.add(key)
++        last = key
+         balances[account] = balances.get(account, 0) + amount
