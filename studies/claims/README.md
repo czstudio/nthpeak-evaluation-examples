@@ -1,4 +1,4 @@
-# A full tour of eight equal rewards hides every equal-count substitution in the final balance
+# Why End-State Checks Miss Self-Canceling Save-Game Bugs
 
 [English](https://www.nthpeak.tech/blog/save-game-regression#last-chest) · [中文](https://www.nthpeak.tech/zh/blog/save-game-regression#last-chest) · [Sources](reading.md)
 

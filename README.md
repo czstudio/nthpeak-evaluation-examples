@@ -4,19 +4,21 @@
 
 ## Save-game evaluation in v1.20.0 · 存档回放与迁移
 
+[Auditing AI Agent Evaluation Samples and Grading Logic · 采购验收记录](studies/buyer-guide.md)
+
 [Download v1.20.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.20.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
 Run `python3 -B journal/check.py` for 43 examples and selected results across 34 studies.
 
-**[When a full tour hides a swapped reward](studies/claims)** · [English](https://www.nthpeak.tech/blog/save-game-regression#last-chest) · [中文](https://www.nthpeak.tech/zh/blog/save-game-regression#last-chest)
+**[Why End-State Checks Miss Self-Canceling Save-Game Bugs](studies/claims)** · [English](https://www.nthpeak.tech/blog/save-game-regression#last-chest) · [中文](https://www.nthpeak.tech/zh/blog/save-game-regression#last-chest)
 
 Compare [255 reading schedules](studies/claims/schedules.csv) on 4,830 ordered substitutions. A final balance can be perfect even if the replay paid the wrong chest. The [fault mixture](studies/claims/mixture.csv) changes which two readings work best.
 
-**[Four old saves for 49 single moves](studies/migration)** · [English](https://www.nthpeak.tech/blog/game-patch-migration-kit#four-saves) · [中文](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit#four-saves)
+**[Data Migration Testing Strategy: Catching Silent Index Drift Before Production](studies/migration)** · [English](https://www.nthpeak.tech/blog/game-patch-migration-kit#four-saves) · [中文](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit#four-saves)
 
 Try the [lookup tables](studies/migration/batches.csv) and [historical loader](studies/migration/replay.py). A one-entry overwrite requires a different test panel. These experiments use synthetic Python records, with no game engine or player data.
 
-**[How £2.53m could move across invoices with 11,958 subtotals unchanged](studies/ledger)** · [English](https://www.nthpeak.tech/blog/dataset-delivery#invoice-swap) · [中文](https://www.nthpeak.tech/zh/blog/dataset-delivery#invoice-swap)
+**[Data Validation Testing When an AI Agent Exports the Right Total but Wrong Rows](studies/ledger)** · [English](https://www.nthpeak.tech/blog/dataset-delivery#invoice-swap) · [中文](https://www.nthpeak.tech/zh/blog/dataset-delivery#invoice-swap)
 
 [Paired invoice amounts](studies/ledger/paired.csv) · [SQLite comparison](studies/ledger/reconcile.sql) · [Five audit levels](studies/ledger/bounds.csv)
 

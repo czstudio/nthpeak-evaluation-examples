@@ -1,4 +1,4 @@
-# Four saves can catch 49 lookup errors from one move. Which four?
+# Data Migration Testing Strategy: Catching Silent Index Drift Before Production
 
 [English](https://www.nthpeak.tech/blog/game-patch-migration-kit#four-saves) · [中文](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit#four-saves) · [Sources](reading.md)
 

@@ -2,7 +2,7 @@
   {
     "id": "nthpeak-adjudicating-scientific-evaluations",
     "type": "post-weblog",
-    "title": "When two scientific reviewers disagree, check the denominator",
+    "title": "Why Do Scientific Evaluation Reviewers Disagree? Checking Stopping Rules and Denominators",
     "author": [
       {
         "literal": "Nth Peak"
@@ -24,7 +24,7 @@
   {
     "id": "nthpeak-adjudicating-scientific-evaluations-zh",
     "type": "post-weblog",
-    "title": "70% 和 83.3%，哪位评审算错了？",
+    "title": "科学评测评审员为何意见分歧？核查停止规则与统计分母",
     "author": [
       {
         "literal": "Nth Peak"
@@ -46,7 +46,7 @@
   {
     "id": "nthpeak-ai-data-provider-pilot",
     "type": "post-weblog",
-    "title": "How to Compare AI Data Providers When 12 Tasks Beat 100",
+    "title": "How to Design a Small Pilot to Compare AI Coding Data Providers",
     "author": [
       {
         "literal": "Nth Peak"
@@ -68,7 +68,7 @@
   {
     "id": "nthpeak-ai-data-provider-pilot-zh",
     "type": "post-weblog",
-    "title": "比较 AI 数据供应商，为什么我会先要 12 道题？",
+    "title": "如何设计小规模试点来对比 AI 编程数据供应商？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -90,7 +90,7 @@
   {
     "id": "nthpeak-ai-data-vendor-diligence-checklist",
     "type": "post-weblog",
-    "title": "A Four-Case Test for an RL Environment Vendor",
+    "title": "How Targeted Test Cases Expose Missing Grader Checks in Vendor RL Environments",
     "author": [
       {
         "literal": "Nth Peak"
@@ -112,7 +112,7 @@
   {
     "id": "nthpeak-ai-data-vendor-diligence-checklist-zh",
     "type": "post-weblog",
-    "title": "验收 RL 环境时，带上一份差一点就对的答案",
+    "title": "定向测试用例如何发现供应商强化学习环境中缺失的评分检查？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -134,7 +134,7 @@
   {
     "id": "nthpeak-build-or-buy-evaluation-data",
     "type": "post-weblog",
-    "title": "Build or buy an AI evaluation set? Price the rework",
+    "title": "Build or Buy an AI Evaluation Dataset? How to Price Rework Costs",
     "author": [
       {
         "literal": "Nth Peak"
@@ -156,7 +156,7 @@
   {
     "id": "nthpeak-build-or-buy-evaluation-data-zh",
     "type": "post-weblog",
-    "title": "报价 6,000 美元的评测集，怎么比自建还贵？",
+    "title": "AI 评测数据集该自建还是采购？如何估算返工成本",
     "author": [
       {
         "literal": "Nth Peak"
@@ -178,7 +178,7 @@
   {
     "id": "nthpeak-buying-agent-data",
     "type": "post-weblog",
-    "title": "How to test expert judgment in an AI dataset pilot",
+    "title": "How Do You Test Expert Judgment in an AI Dataset Pilot?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -200,7 +200,7 @@
   {
     "id": "nthpeak-buying-agent-data-zh",
     "type": "post-weblog",
-    "title": "怎样知道标注员真的懂那条报销规定？",
+    "title": "如何在 AI 数据集采购试点中检验专家判断力？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -222,7 +222,7 @@
   {
     "id": "nthpeak-cad-part-family-split",
     "type": "post-weblog",
-    "title": "How to audit a CAD train/test split by part family",
+    "title": "How Do You Audit a CAD Train-Test Split for Part-Family Leakage?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -244,7 +244,7 @@
   {
     "id": "nthpeak-cad-part-family-split-zh",
     "type": "post-weblog",
-    "title": "CAD 测试集去重之后，怎么还见过这张图？",
+    "title": "如何按零件族审计 CAD 训练集与测试集的数据泄露？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -266,7 +266,7 @@
   {
     "id": "nthpeak-chart-legend-leakage",
     "type": "post-weblog",
-    "title": "Does the chart legend give away the answer?",
+    "title": "Do Redundant Chart Legends and Rounded Labels Leak Benchmark Answers?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -288,7 +288,7 @@
   {
     "id": "nthpeak-chart-legend-leakage-zh",
     "type": "post-weblog",
-    "title": "抹掉图例里的答案，模型还会读图吗？",
+    "title": "冗余图例与四舍五入标签会泄露图表基准答案吗？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -310,7 +310,7 @@
   {
     "id": "nthpeak-chip-cooling",
     "type": "post-weblog",
-    "title": "Why a nominally fitting heat sink can fail a clearance check",
+    "title": "Why Can a Heat Sink Fit a Nominal CAD Model and Fail Tolerance Checks?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -332,7 +332,7 @@
   {
     "id": "nthpeak-chip-cooling-zh",
     "type": "post-weblog",
-    "title": "散热器明明还空着 0.4 毫米，为什么装配检查没过？",
+    "title": "散热器为何在标称 CAD 模型中契合却无法通过公差检查？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -354,7 +354,7 @@
   {
     "id": "nthpeak-choosing-an-rl-environment-partner",
     "type": "post-weblog",
-    "title": "How to Compare RL Environment Vendors",
+    "title": "How to Compare RL Environment Vendors Across Technical and Legal Checks",
     "author": [
       {
         "literal": "Nth Peak"
@@ -376,7 +376,7 @@
   {
     "id": "nthpeak-choosing-an-rl-environment-partner-zh",
     "type": "post-weblog",
-    "title": "买 RL 环境之前，先问失败的那一晚谁来修",
+    "title": "如何从技术与合规维度对比强化学习环境供应商？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -398,7 +398,7 @@
   {
     "id": "nthpeak-coding-agent-evaluation-startup-failures",
     "type": "post-weblog",
-    "title": "Which AI evaluation pipeline would you run overnight?",
+    "title": "How Do Correlated Container Outages Delay Overnight Coding Agent Evaluations?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -420,7 +420,7 @@
   {
     "id": "nthpeak-coding-agent-evaluation-startup-failures-zh",
     "type": "post-weblog",
-    "title": "同样有 92% 的任务能启动，你敢把哪一批留到明早？",
+    "title": "容器关联故障如何拖延夜间代码智能体评测？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -442,7 +442,7 @@
   {
     "id": "nthpeak-coding-agent-regression-tests",
     "type": "post-weblog",
-    "title": "When a coding agent passes every test but counts a retry twice",
+    "title": "Why Can a Coding Agent Pass Unit Tests and Still Miss Duplicate Retries?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -464,7 +464,7 @@
   {
     "id": "nthpeak-coding-agent-regression-tests-zh",
     "type": "post-weblog",
-    "title": "四个测试全过，为什么多记了十块钱？",
+    "title": "代码智能体为何能通过单元测试却仍漏判重复重试？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -486,7 +486,7 @@
   {
     "id": "nthpeak-dataset-acceptance-sampling",
     "type": "post-weblog",
-    "title": "Acceptance sampling for AI datasets",
+    "title": "How Large a Sample Do You Need for AI Dataset Acceptance Testing?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -508,7 +508,7 @@
   {
     "id": "nthpeak-dataset-acceptance-sampling-zh",
     "type": "post-weblog",
-    "title": "抽了 20 道题，一道坏题也没见到",
+    "title": "AI 数据集抽样验收需要多大的样本量？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -530,7 +530,7 @@
   {
     "id": "nthpeak-dataset-delivery",
     "type": "post-weblog",
-    "title": "How to grade an agent that exports the right total and the wrong rows",
+    "title": "Data Validation Testing When an AI Agent Exports the Right Total but Wrong Rows",
     "author": [
       {
         "literal": "Nth Peak"
@@ -552,7 +552,7 @@
   {
     "id": "nthpeak-dataset-delivery-zh",
     "type": "post-weblog",
-    "title": "三行，合计 120。三份导出文件只有一份能交",
+    "title": "数据验证测试：如何揪出 AI 智能体汇总正确但明细出错的导出文件？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -574,7 +574,7 @@
   {
     "id": "nthpeak-eight-of-ten-wilson-interval",
     "type": "post-weblog",
-    "title": "Eight correct out of ten. How precise is an 80% score?",
+    "title": "How Precise Is a Small-Sample Benchmark Pass Rate With Wilson Intervals?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -596,7 +596,7 @@
   {
     "id": "nthpeak-eight-of-ten-wilson-interval-zh",
     "type": "post-weblog",
-    "title": "十次全过，能证明成功率超过八成吗？",
+    "title": "小样本基准通过率有多精确？用威尔逊区间衡量置信范围",
     "author": [
       {
         "literal": "Nth Peak"
@@ -618,7 +618,7 @@
   {
     "id": "nthpeak-from-mmmu-to-swe-cowork",
     "type": "post-weblog",
-    "title": "The library passed 87% of its tests. Can you install it?",
+    "title": "How Should an AI Agent Evaluation Framework Test Generated Libraries?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -640,7 +640,7 @@
   {
     "id": "nthpeak-from-mmmu-to-swe-cowork-zh",
     "type": "post-weblog",
-    "title": "单测平均通过率 87.2%，150 个库里只有 7 个完整过关",
+    "title": "AI 智能体评测框架该如何检验生成的软件库？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -662,7 +662,7 @@
   {
     "id": "nthpeak-game-asset-rights-matrix",
     "type": "post-weblog",
-    "title": "A four-column rights matrix for game repository purchases",
+    "title": "How to Review Asset Licensing Rights When Buying Game Repositories for AI",
     "author": [
       {
         "literal": "Nth Peak"
@@ -684,7 +684,7 @@
   {
     "id": "nthpeak-game-asset-rights-matrix-zh",
     "type": "post-weblog",
-    "title": "游戏能随包运行，音乐文件能交给外包吗？",
+    "title": "采购用于 AI 的游戏代码库时如何核查内置资产授权？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -706,7 +706,7 @@
   {
     "id": "nthpeak-game-patch-migration-kit",
     "type": "post-weblog",
-    "title": "What to request with a game patch that migrates old saves",
+    "title": "Data Migration Testing Strategy: Catching Silent Index Drift Before Production",
     "author": [
       {
         "literal": "Nth Peak"
@@ -728,7 +728,7 @@
   {
     "id": "nthpeak-game-patch-migration-kit-zh",
     "type": "post-weblog",
-    "title": "老玩家一觉醒来，矿场怎么变成了集市？",
+    "title": "数据迁移测试策略：在上线前拦截静默索引偏移",
     "author": [
       {
         "literal": "Nth Peak"
@@ -750,7 +750,7 @@
   {
     "id": "nthpeak-grader-calibration",
     "type": "post-weblog",
-    "title": "A unit-aware grader for chemistry answers",
+    "title": "Why Do Chemistry Graders Fail When They Strip Units Before Scoring?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -772,7 +772,7 @@
   {
     "id": "nthpeak-grader-calibration-zh",
     "type": "post-weblog",
-    "title": "删掉单位，判分器放过了一个千倍误差",
+    "title": "化学评分器在评分前剥离单位为何会导致误判？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -794,7 +794,7 @@
   {
     "id": "nthpeak-harbor-cad-dxf-clearance-verifier",
     "type": "post-weblog",
-    "title": "Why an 80 mm CAD Edit Passes Pitch Checks and Fails DRC",
+    "title": "Why Can a CAD DXF Edit Pass Dimension Checks and Still Fail Clearance Rules?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -816,7 +816,7 @@
   {
     "id": "nthpeak-harbor-cad-dxf-clearance-verifier-zh",
     "type": "post-weblog",
-    "title": "孔距改到 80 毫米，为什么板边又薄了一毫米？",
+    "title": "CAD DXF 修改为何能通过尺寸检查却违反间距规则？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -838,7 +838,7 @@
   {
     "id": "nthpeak-harbor-format-rl-environments-guide",
     "type": "post-weblog",
-    "title": "Harbor-Format RL Environments: Spec, Oracle Gates, and Portability",
+    "title": "What Should You Verify in a Harbor-Format RL Environment Before Training?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -860,7 +860,7 @@
   {
     "id": "nthpeak-harbor-format-rl-environments-guide-zh",
     "type": "post-weblog",
-    "title": "Harbor 环境能跑，拔掉网线再试一次",
+    "title": "训练前应对 Harbor 格式强化学习环境验证哪些关键项？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -882,7 +882,7 @@
   {
     "id": "nthpeak-long-context-citation-audit",
     "type": "post-weblog",
-    "title": "A citation can be accurate and still support the wrong answer",
+    "title": "Why Can an Accurate Citation Still Support the Wrong Long-Context Answer?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -904,7 +904,7 @@
   {
     "id": "nthpeak-long-context-citation-audit-zh",
     "type": "post-weblog",
-    "title": "故意引错页码，为什么 24 次引用检查全过了？",
+    "title": "准确的引用为何仍可能支撑错误的长上下文回答？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -926,7 +926,7 @@
   {
     "id": "nthpeak-long-context-retrieval-evidence",
     "type": "post-weblog",
-    "title": "Long-Context AI Can Find the Right Sentence and Still Be Wrong",
+    "title": "Why Can a Long-Context Retriever Find the Right Passage and Still Fail?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -948,7 +948,7 @@
   {
     "id": "nthpeak-long-context-retrieval-evidence-zh",
     "type": "post-weblog",
-    "title": "买更长的上下文之前，先给模型加一页纸",
+    "title": "长上下文检索器为何能找到正确段落却依然答错？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -970,7 +970,7 @@
   {
     "id": "nthpeak-long-running-coding-agents",
     "type": "post-weblog",
-    "title": "Why Coding Agents Fail on Long Tasks Even When the Tests Pass",
+    "title": "Why Do Long-Running Coding Agents Keep Failing When Their Tests Pass?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -992,7 +992,7 @@
   {
     "id": "nthpeak-long-running-coding-agents-zh",
     "type": "post-weblog",
-    "title": "多给编程智能体一小时，它能看见弹窗吗？",
+    "title": "长程代码智能体为何在测试通过的情况下依然失败？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1014,7 +1014,7 @@
   {
     "id": "nthpeak-paired-model-evaluation",
     "type": "post-weblog",
-    "title": "Paired evaluation of model accuracy",
+    "title": "How Paired LLM Evaluation Methods Reveal Task Regressions and Grader Shifts",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1036,7 +1036,7 @@
   {
     "id": "nthpeak-paired-model-evaluation-zh",
     "type": "post-weblog",
-    "title": "模型升级后准确率没变，四成题的判决却换了",
+    "title": "配对大模型评测方法如何揭示任务退化与评分器偏移？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1058,7 +1058,7 @@
   {
     "id": "nthpeak-pass-at-k-agent-reliability",
     "type": "post-weblog",
-    "title": "Pass@k for AI agents with the same 25% success rate",
+    "title": "Pass@k and AI Agent Evaluation Metrics: When to Retry or Switch Agents",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1080,7 +1080,7 @@
   {
     "id": "nthpeak-pass-at-k-agent-reliability-zh",
     "type": "post-weblog",
-    "title": "同样 25% 的成功率，重试四次能救回多少任务？",
+    "title": "Pass@k 与 AI 智能体评测指标：何时重试，何时切换智能体？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1102,7 +1102,7 @@
   {
     "id": "nthpeak-radius-diameter",
     "type": "post-weblog",
-    "title": "A fourfold area error can start with one diagram label",
+    "title": "How to Separate Diagram Label Misreads From Geometry Errors in Math Benchmarks",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1124,7 +1124,7 @@
   {
     "id": "nthpeak-radius-diameter-zh",
     "type": "post-weblog",
-    "title": "都标着 12 厘米，两块扇形的面积差了四倍",
+    "title": "如何在数学基准评测中区分图形标注误读与几何计算错误？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1146,7 +1146,7 @@
   {
     "id": "nthpeak-replaying-experiments",
     "type": "post-weblog",
-    "title": "When a physics answer is right but its time unit is wrong",
+    "title": "How Do Physics Graders Miss Time-Unit Errors on Correct Numbers?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1168,7 +1168,7 @@
   {
     "id": "nthpeak-replaying-experiments-zh",
     "type": "post-weblog",
-    "title": "半衰期是 3。请问是三秒，还是三分钟？",
+    "title": "物理评分器为何会漏判数值正确但时间单位错误的答案？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1190,7 +1190,7 @@
   {
     "id": "nthpeak-research-agent-selection-bias",
     "type": "post-weblog",
-    "title": "How search budget inflates a research agent’s best score",
+    "title": "How Does Search Budget Inflate a Research Agent's Best Validation Score?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1212,7 +1212,7 @@
   {
     "id": "nthpeak-research-agent-selection-bias-zh",
     "type": "post-weblog",
-    "title": "研究智能体试了 50 次，最好的那次值多少分？",
+    "title": "搜索预算如何虚增科研智能体的最高验证集得分？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1234,7 +1234,7 @@
   {
     "id": "nthpeak-rl-environment-cost",
     "type": "post-weblog",
-    "title": "The Economics of RL Environments After the First Run",
+    "title": "What Does It Cost to Maintain an RL Environment Across Training Runs?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1256,7 +1256,7 @@
   {
     "id": "nthpeak-rl-environment-cost-zh",
     "type": "post-weblog",
-    "title": "第九轮才回本的 RL 环境，第六轮就得重建",
+    "title": "在多轮训练中维护强化学习环境需要多少成本？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1278,7 +1278,7 @@
   {
     "id": "nthpeak-rlvr-verifier-errors",
     "type": "post-weblog",
-    "title": "When a Better RLVR Training Signal Means a Worse Verifier",
+    "title": "How Do False-Positive Verifiers Distort RLVR Training Signals?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1300,7 +1300,7 @@
   {
     "id": "nthpeak-rlvr-verifier-errors-zh",
     "type": "post-weblog",
-    "title": "判分器放错了 2%，混合组却涨到近三倍",
+    "title": "假阳性验证器如何扭曲 RLVR 训练信号？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1322,7 +1322,7 @@
   {
     "id": "nthpeak-robot-detours",
     "type": "post-weblog",
-    "title": "How many independent recoveries are in a robot dataset?",
+    "title": "How Can You Count Independent Recovery Episodes in a Robot Dataset?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1344,7 +1344,7 @@
   {
     "id": "nthpeak-robot-detours-zh",
     "type": "post-weblog",
-    "title": "一千条机器人动作里，有几次真的在救场？",
+    "title": "如何统计机器人数据集中独立的纠偏样本数？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1366,7 +1366,7 @@
   {
     "id": "nthpeak-save-game-regression",
     "type": "post-weblog",
-    "title": "A save-game regression that a round-trip test misses",
+    "title": "Why End-State Checks Miss Self-Canceling Save-Game Bugs",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1388,7 +1388,7 @@
   {
     "id": "nthpeak-save-game-regression-zh",
     "type": "post-weblog",
-    "title": "存档读回来还是七枚金币。再开一次宝箱试试",
+    "title": "为什么终态检查会漏掉自抵消的存档错误",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1410,7 +1410,7 @@
   {
     "id": "nthpeak-scientific-agent-data",
     "type": "post-weblog",
-    "title": "Does a multimodal STEM question actually need its figure?",
+    "title": "Does a Multimodal STEM Benchmark Question Actually Need Its Figure?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1432,7 +1432,7 @@
   {
     "id": "nthpeak-scientific-agent-data-zh",
     "type": "post-weblog",
-    "title": "这道读图题，拿走图还能答吗？",
+    "title": "多模态 STEM 基准测试题真的需要看图作答吗？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1454,7 +1454,7 @@
   {
     "id": "nthpeak-scientific-replay-record",
     "type": "post-weblog",
-    "title": "A replay record for scientific AI evaluations",
+    "title": "What Belongs in a Replay Record for Scientific AI Evaluations?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1476,7 +1476,7 @@
   {
     "id": "nthpeak-scientific-replay-record-zh",
     "type": "post-weblog",
-    "title": "同一份数据，两台机器算出两个标准差",
+    "title": "科学 AI 评测的重放记录应该包含哪些信息？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1498,7 +1498,7 @@
   {
     "id": "nthpeak-scoring-near-zero",
     "type": "post-weblog",
-    "title": "How to score numerical answers near zero",
+    "title": "How Should Automated Graders Score Very Small Numerical Answers?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1520,7 +1520,7 @@
   {
     "id": "nthpeak-scoring-near-zero-zh",
     "type": "post-weblog",
-    "title": "从正一变成负一，判分器为什么还给满分？",
+    "title": "自动化评分器该如何评判极小量级的数值答案？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1542,7 +1542,7 @@
   {
     "id": "nthpeak-sft-rl-on-policy-distillation",
     "type": "post-weblog",
-    "title": "Does Reinforcement Learning Forget Less Than SFT?",
+    "title": "Does Distillation Narrow Edit-Size Gaps Between RL and SFT Coding Models?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1564,7 +1564,7 @@
   {
     "id": "nthpeak-sft-rl-on-policy-distillation-zh",
     "type": "post-weblog",
-    "title": "老师改代码差了七倍，学生怎么学得差不多？",
+    "title": "蒸馏会缩小强化学习与 SFT 代码模型的修改幅度差异吗？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1586,7 +1586,7 @@
   {
     "id": "nthpeak-spreadsheet-agent-side-effects",
     "type": "post-weblog",
-    "title": "How to test a spreadsheet agent for unintended edits",
+    "title": "How Do You Test a Spreadsheet Agent for Overwritten Formulas and Side Effects?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1608,7 +1608,7 @@
   {
     "id": "nthpeak-spreadsheet-agent-side-effects-zh",
     "type": "post-weblog",
-    "title": "两份 Excel 都算出 60，把 5 改成 6 试试",
+    "title": "如何测试表格智能体是否覆盖公式或产生副作用？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1630,7 +1630,7 @@
   {
     "id": "nthpeak-swe-bench-verified-repository-weighting",
     "type": "post-weblog",
-    "title": "Two Issues Can Flip a SWE-bench Verified Ranking",
+    "title": "How Does Repository Weighting Affect SWE-bench Verified Rankings?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1652,7 +1652,7 @@
   {
     "id": "nthpeak-swe-bench-verified-repository-weighting-zh",
     "type": "post-weblog",
-    "title": "两份 SWE-bench 提交同得 379 分，两道绘图题如何改变排名？",
+    "title": "代码库权重如何影响 SWE-bench Verified 排名？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1674,7 +1674,7 @@
   {
     "id": "nthpeak-synthetic-data-expert-review",
     "type": "post-weblog",
-    "title": "How Many Synthetic Examples Is One Expert Worth?",
+    "title": "When Can Synthetic Test Data Replace Expert-Written Examples?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1696,7 +1696,7 @@
   {
     "id": "nthpeak-synthetic-data-expert-review-zh",
     "type": "post-weblog",
-    "title": "一个三事件漏洞，为什么十二条随机测试能抓住，换个生成器却抓不到？",
+    "title": "合成测试数据何时能替代专家编写的样本？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1718,7 +1718,7 @@
   {
     "id": "nthpeak-terminal-spectrum",
     "type": "post-weblog",
-    "title": "How to test a scientific agent’s FFT frequency estimate",
+    "title": "How Should You Test a Scientific Agent's FFT Frequency Estimate?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1740,7 +1740,7 @@
   {
     "id": "nthpeak-terminal-spectrum-zh",
     "type": "post-weblog",
-    "title": "FFT 程序把编号当赫兹，居然过了九道题",
+    "title": "如何检验科学计算智能体的 FFT 频率估计？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1762,7 +1762,7 @@
   {
     "id": "nthpeak-the-last-save",
     "type": "post-weblog",
-    "title": "A File Can Look Finished and Still Fail Handoff",
+    "title": "Why Do Final-Screen Checks Miss Broken Files in Computer-Use Agent Benchmarks?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1784,7 +1784,7 @@
   {
     "id": "nthpeak-the-last-save-zh",
     "type": "post-weblog",
-    "title": "桌面智能体跑三遍，谁来挑出能交的那份？",
+    "title": "为何最终截图检查会漏掉电脑操作智能体评测中的损坏文件？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1806,7 +1806,7 @@
   {
     "id": "nthpeak-the-unfinished-handoff",
     "type": "post-weblog",
-    "title": "The question that went missing at handoff",
+    "title": "Does a Coding Agent's Open Issue List Catch Handoff Omissions?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1828,7 +1828,7 @@
   {
     "id": "nthpeak-the-unfinished-handoff-zh",
     "type": "post-weblog",
-    "title": "代码写完了，那 153 条对话谁去接？",
+    "title": "代码智能体的待办清单能发现交付遗漏吗？",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1850,7 +1850,7 @@
   {
     "id": "nthpeak-whose-average",
     "type": "post-weblog",
-    "title": "Whose Expertise Counts in a Benchmark Average?",
+    "title": "How Can Subfield Weights Change a SuperGPQA Benchmark Ranking?",
     "author": [
       {
         "literal": "Nth Peak"
@@ -1872,7 +1872,7 @@
   {
     "id": "nthpeak-whose-average-zh",
     "type": "post-weblog",
-    "title": "总分赢了五分，农业部为什么不同意采购？",
+    "title": "学科权重变化如何改变 SuperGPQA 基准排名？",
     "author": [
       {
         "literal": "Nth Peak"
