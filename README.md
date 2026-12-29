@@ -2,13 +2,17 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Save-game evaluation in v1.20.0 · 存档回放与迁移
+## Why Flat Pass Rates Can Hide Joint Upgrade Failures in RL Environment Pilots
+
+[English](https://www.nthpeak.tech/blog/choosing-an-rl-environment-partner#joint-upgrades) · [中文](https://www.nthpeak.tech/zh/blog/choosing-an-rl-environment-partner#joint-upgrades) · [Synthetic outcomes](studies/crossover/replays.csv) · [Exact counts and independent checks](studies/crossover)
+
+## Save-game evaluation · 存档回放与迁移
 
 [Auditing AI Agent Evaluation Samples and Grading Logic · 采购验收记录](studies/buyer-guide.md)
 
-[Download v1.20.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.20.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.21.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.21.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 34 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 35 studies.
 
 **[Why End-State Checks Miss Self-Canceling Save-Game Bugs](studies/claims)** · [English](https://www.nthpeak.tech/blog/save-game-regression#last-chest) · [中文](https://www.nthpeak.tech/zh/blog/save-game-regression#last-chest)
 
@@ -193,7 +197,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.20.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.21.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

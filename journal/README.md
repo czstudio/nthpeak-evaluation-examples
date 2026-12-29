@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Thirty-four longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Thirty-five longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及三十四项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及三十五项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -18,7 +18,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [06.py](06.py) | [How Do You Audit a CAD Train-Test Split for Part-Family Leakage?](https://www.nthpeak.tech/blog/cad-part-family-split) | [如何按零件族审计 CAD 训练集与测试集的数据泄露？](https://www.nthpeak.tech/zh/blog/cad-part-family-split) | [cad](../studies/cad) |
 | [07.py](07.py) | [Do Redundant Chart Legends and Rounded Labels Leak Benchmark Answers?](https://www.nthpeak.tech/blog/chart-legend-leakage) | [冗余图例与四舍五入标签会泄露图表基准答案吗？](https://www.nthpeak.tech/zh/blog/chart-legend-leakage) | [precision](../studies/precision) |
 | [08.py](08.py) | [Why Can a Heat Sink Fit a Nominal CAD Model and Fail Tolerance Checks?](https://www.nthpeak.tech/blog/chip-cooling) | [散热器为何在标称 CAD 模型中契合却无法通过公差检查？](https://www.nthpeak.tech/zh/blog/chip-cooling) |  |
-| [09.py](09.py) | [How to Compare RL Environment Vendors Across Technical and Legal Checks](https://www.nthpeak.tech/blog/choosing-an-rl-environment-partner) | [如何从技术与合规维度对比强化学习环境供应商？](https://www.nthpeak.tech/zh/blog/choosing-an-rl-environment-partner) |  |
+| [09.py](09.py) | [How to Compare RL Environment Vendors Across Technical and Legal Checks](https://www.nthpeak.tech/blog/choosing-an-rl-environment-partner) | [如何从技术与合规维度对比强化学习环境供应商？](https://www.nthpeak.tech/zh/blog/choosing-an-rl-environment-partner) | [crossover](../studies/crossover) |
 | [10.py](10.py) | [How Do Correlated Container Outages Delay Overnight Coding Agent Evaluations?](https://www.nthpeak.tech/blog/coding-agent-evaluation-startup-failures) | [容器关联故障如何拖延夜间代码智能体评测？](https://www.nthpeak.tech/zh/blog/coding-agent-evaluation-startup-failures) | [startup](../studies/startup) |
 | [11.py](11.py) | [Why Can a Coding Agent Pass Unit Tests and Still Miss Duplicate Retries?](https://www.nthpeak.tech/blog/coding-agent-regression-tests) | [代码智能体为何能通过单元测试却仍漏判重复重试？](https://www.nthpeak.tech/zh/blog/coding-agent-regression-tests) | [django](../studies/django) |
 | [12.py](12.py) | [How Large a Sample Do You Need for AI Dataset Acceptance Testing?](https://www.nthpeak.tech/blog/dataset-acceptance-sampling) | [AI 数据集抽样验收需要多大的样本量？](https://www.nthpeak.tech/zh/blog/dataset-acceptance-sampling) | [acceptance](../studies/acceptance) |

@@ -1,4 +1,4 @@
-"""Recalculate the journal examples and audit the thirty-four study tables offline."""
+"""Recalculate the journal examples and audit the thirty-five study tables offline."""
 from pathlib import Path
 import csv, json, shutil, subprocess, sys, tempfile, math
 source=Path(__file__).resolve().parents[1]
@@ -29,6 +29,7 @@ with tempfile.TemporaryDirectory() as tmp:
         compare(run(fn),expected[str(i)].strip(),fn.name)
     print('43 journal calculations match')
     for folder,commands,tables in [
+        ('crossover',['replay.py','verify.py'],['replays.csv','alignments.csv','bounds.csv']),
         ('paired',['test_exact.py','exact.py'],[]),
         ('django',['analyze.py'],[]),
         ('retirement',['retire.py','audit.py'],['histogram.csv','summary.csv','panels.csv','audit.csv']),
@@ -63,7 +64,7 @@ with tempfile.TemporaryDirectory() as tmp:
         study=root/folder
         original=source/'studies'/folder
         shutil.copytree(original,study,ignore=shutil.ignore_patterns('raw','base','rerun','__pycache__','.venv'))
-        if folder in ('fork','looks','retry','verdict','blind','precision','mix','search','variance','cite','tone','rework','context','stop','map','pick','handoff','units','expert','startup','cad','robot','vendor','tolerance','ledger','claims','migration'):
+        if folder in ('crossover','fork','looks','retry','verdict','blind','precision','mix','search','variance','cite','tone','rework','context','stop','map','pick','handoff','units','expert','startup','cad','robot','vendor','tolerance','ledger','claims','migration'):
             for name in tables:(study/name).unlink()
         for command in commands: result=run(study/command)
         if folder=='precision':
