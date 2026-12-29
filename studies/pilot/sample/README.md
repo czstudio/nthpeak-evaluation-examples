@@ -30,3 +30,17 @@ Freeze the manifest, budget, and defect rules before choosing a random seed. Nev
 Define launch-failure rules upfront. Keep the original task and log failures. Score `1` if classified as a defect, or resolve and rerun. If unresolved, report an incomplete audit.
 
 Unsampled outcomes remain unknown (`0/4` does not prove `core` is defect-free). Six tasks yield no precise confidence interval, and one draw from `ui`'s three tasks cannot estimate within-repository variance. These synthetic fixtures assume accurate binary labels, apply only to the listed manifest (which may carry selection bias), and support no inference about any supplier. See the [AI data provider pilot](https://www.nthpeak.tech/blog/ai-data-provider-pilot).
+
+## What if a different task failed?
+
+Keep the six inspected IDs fixed. Move the defect from `docs01` to `core05`. One task still fails, but a sampled core task represents four of the 20 tasks in the manifest. The weighted estimate rises from 5% to 20%.
+
+| Failed task | Raw fraction | Weighted estimate | Draws including this task |
+|---|---:|---:|---:|
+| docs01 | 1/6 | 5% | 5,460 of 5,460 |
+| ui01 | 1/6 | 15% | 1,820 of 5,460 |
+| core05 | 1/6 | 20% | 1,365 of 5,460 |
+
+Now change the experiment. Suppose we know that **only core05 fails in the entire batch**. Draw four core tasks, one ui task and the only docs task uniformly within repositories. There are `C(16,4) × C(3,1) × C(1,1) = 5,460` equally likely samples. Three quarters miss the defect and report zero. The other quarter report 20%. The average is exactly 5%, even though no individual sample reports 5%.
+
+Run `python3 -B sensitivity.py` here and compare the six rows with [sensitivity.csv](sensitivity.csv). The [script](sensitivity.py) scores each possible placement in the original sample and counts inclusion across every possible draw. The final column assumes one defect in the whole batch. The original audit cannot establish that assumption.

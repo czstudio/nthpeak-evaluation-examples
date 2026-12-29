@@ -1,10 +1,12 @@
 """Run from this directory with python3 -B -m unittest -v."""
+import csv
 import itertools
 import json
 import unittest
 from fractions import Fraction
 from pathlib import Path
 from sample import allocate, audit
+from sensitivity import scenarios
 
 manifest = Path("manifest.csv").read_bytes()
 outcomes = Path("outcomes.csv").read_bytes()
@@ -14,6 +16,14 @@ class TestSampling(unittest.TestCase):
     def test_fixture(self):
         self.assertEqual(audit(manifest, 6, 17, outcomes),
                          json.loads(Path("expected.json").read_text()))
+
+    def test_every_defect_placement(self):
+        with Path("sensitivity.csv").open(newline="") as f:
+            rows = list(csv.reader(f))[1:]
+        self.assertEqual(rows, [list(map(str, r)) for r in scenarios()])
+        self.assertEqual(len(rows), 6)
+        self.assertEqual({r[2] for r in rows}, {"1/5", "3/20", "1/20"})
+        self.assertEqual({r[-1] for r in rows}, {"1/20"})
 
     def test_budget_and_capacity(self):
         for values in itertools.product(range(1, 7), repeat=3):

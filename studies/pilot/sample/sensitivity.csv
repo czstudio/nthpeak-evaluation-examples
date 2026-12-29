@@ -1,0 +1,7 @@
+failed_id,sample_fraction,weighted_estimate,draws_containing_id,possible_draws,mean_if_only_defect_in_lot
+core05,1/6,1/5,1365,5460,1/20
+core06,1/6,1/5,1365,5460,1/20
+core13,1/6,1/5,1365,5460,1/20
+core14,1/6,1/5,1365,5460,1/20
+docs01,1/6,1/20,5460,5460,1/20
+ui01,1/6,3/20,1820,5460,1/20
