@@ -1,4 +1,4 @@
-# Four saves can catch 49 table errors. Which four?
+# Four saves can catch 49 lookup errors from one move. Which four?
 
 [English](https://www.nthpeak.tech/blog/game-patch-migration-kit#four-saves) · [中文](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit#four-saves) · [Sources](reading.md)
 
@@ -10,6 +10,8 @@ python3 sweep.py
 python3 verify.py
 python3 sampling.py
 python3 batches.py
+python3 twice.py
+python3 independent.py
 ```
 
 The original example actually inserts a new destination. The expanded stress test holds the set of eight destination IDs fixed. It models alternative historical lookup tables, not eight-slot executions of the two-slot patch. All items are synthetic. Indexes start at 0.
@@ -22,3 +24,5 @@ The original example actually inserts a new destination. The expanded stress tes
 中文。两槽位实测与八槽位枚举是两个实验。旧存档的预期目的地必须来自独立的历史记录。如果从待验收的新表反推答案，就失去了参照。
 
 batches.py runs an additional synthetic eight-slot loader in eight subprocesses. Each process receives one panel across 49 move tables, nine insertion positions including a harmless append, a nonadjacent exchange and a clean table. For each selected slot, runner.py converts the old object and reads the resulting object a second time after JSON serialization. batches.csv contains the expected and observed IDs. The loader is deliberately minimal. Only valid test records are supplied.
+
+twice.csv reports coverage after one or two single-item moves, excluding the correct table. independent.py inverts subset counts and checks all 441 rows of sampling.csv. The original replay.py supports Python 3.9, while the full study requires 3.10 or newer.
