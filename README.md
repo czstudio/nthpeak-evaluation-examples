@@ -2,6 +2,19 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
+## Reproducible tests for AI evaluation data
+
+These synthetic examples test what can be inferred from aggregate results, annotations and acceptance rules. They do not rank providers.
+
+- [Session resets](https://www.nthpeak.tech/blog/harbor-format-rl-environments-guide#study-sessions) · [环境重启](https://www.nthpeak.tech/zh/blog/harbor-format-rl-environments-guide#study-sessions) · [Code and data](studies/sessions)
+- [Agent time budgets](https://www.nthpeak.tech/blog/long-running-coding-agents#study-timegain) · [智能体时间预算](https://www.nthpeak.tech/zh/blog/long-running-coding-agents#study-timegain) · [Code and data](studies/timegain)
+- [Synthetic tests](https://www.nthpeak.tech/blog/synthetic-data-expert-review#study-triples) · [合成测试](https://www.nthpeak.tech/zh/blog/synthetic-data-expert-review#study-triples) · [Code and data](studies/triples)
+- [Asset records](https://www.nthpeak.tech/blog/game-asset-rights-matrix#study-rights) · [资产记录](https://www.nthpeak.tech/zh/blog/game-asset-rights-matrix#study-rights) · [Code and data](studies/rights)
+- [Assembly tolerances](https://www.nthpeak.tech/blog/chip-cooling#study-fit) · [装配公差](https://www.nthpeak.tech/zh/blog/chip-cooling#study-fit) · [Code and data](studies/fit)
+- [Chemistry graders](https://www.nthpeak.tech/blog/grader-calibration#study-chemistry) · [化学评分器](https://www.nthpeak.tech/zh/blog/grader-calibration#study-chemistry) · [Code and data](studies/chemistry)
+- [Diagram controls](https://www.nthpeak.tech/blog/radius-diameter#study-sector) · [图形对照](https://www.nthpeak.tech/zh/blog/radius-diameter#study-sector) · [Code and data](studies/sector)
+- [Measurement precision](https://www.nthpeak.tech/blog/replaying-experiments#study-decay) · [测量精度](https://www.nthpeak.tech/zh/blog/replaying-experiments#study-decay) · [Code and data](studies/decay)
+
 ## Why Flat Pass Rates Can Hide Joint Upgrade Failures in RL Environment Pilots
 
 [English](https://www.nthpeak.tech/blog/choosing-an-rl-environment-partner#joint-upgrades) · [中文](https://www.nthpeak.tech/zh/blog/choosing-an-rl-environment-partner#joint-upgrades) · [Synthetic outcomes](studies/crossover/replays.csv) · [Exact counts and independent checks](studies/crossover)
@@ -10,9 +23,9 @@
 
 [Auditing AI Agent Evaluation Samples and Grading Logic · 采购验收记录](studies/buyer-guide.md)
 
-[Download v1.21.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.21.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.22.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.22.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 35 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 43 studies.
 
 **[Why End-State Checks Miss Self-Canceling Save-Game Bugs](studies/claims)** · [English](https://www.nthpeak.tech/blog/save-game-regression#last-chest) · [中文](https://www.nthpeak.tech/zh/blog/save-game-regression#last-chest)
 
@@ -86,7 +99,7 @@ Replay 278 historical τ²-bench tasks. One agent passes 61.51% of the full four
 
 [Download v1.10.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.10.0) · [43 bilingual articles](journal/README.md) · [Cite this version](CITATION.cff)
 
-Run `python3 journal/check.py` to check 43 examples and selected results across 20 studies offline.
+Run `python3 journal/check.py` to check 43 examples and selected results across 43 studies offline.
 
 **[The retriever that wins at two loses at eight](studies/context)** · [English](https://www.nthpeak.tech/blog/long-context-retrieval-evidence#one-more-page) · [中文](https://www.nthpeak.tech/zh/blog/long-context-retrieval-evidence#one-more-page)
 
@@ -116,7 +129,7 @@ We scored 100 feature subsets on handwritten digits. With the same number of val
 
 [Download v1.9.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.9.0) · [43 bilingual articles and code](journal/README.md) · [Citation metadata](CITATION.cff)
 
-Run `python3 journal/check.py` in a copy of the source archive for the 43 short examples and selected results across 14 studies. Each study documents the original data, what can be inferred and how to run deeper checks. These public examples are for development and audit. Keep them out of private test sets.
+Run `python3 journal/check.py` in a copy of the source archive for the 43 short examples and selected results across 43 studies. Each study documents the original data, what can be inferred and how to run deeper checks. These public examples are for development and audit. Keep them out of private test sets.
 
 
 **[The one-question gap behind two 60.24% scores](studies/mix)** · [English](https://www.nthpeak.tech/blog/whose-average#one-question) · [中文](https://www.nthpeak.tech/zh/blog/whose-average#one-question)
@@ -197,7 +210,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.21.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.22.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="760" viewBox="0 0 400 380">
+<rect width="400" height="380" fill="#faf9f5"/>
+<path d="M200 192 L69.230164 116.500000 A151 151 0 0 1 330.769836 116.500000 Z" fill="#a3daca" stroke="#17564d" stroke-width="2.5"/>
+<circle cx="200" cy="192" r="151" fill="none" stroke="#192e2d" stroke-width="3"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" font-size="24" fill="#132f2c"><text x="200" y="114">120°</text>
+<text x="184" y="216" font-size="19">O</text></g>
+<path d="M200 192 H351" stroke="#a23b13" stroke-width="3"/>
+<path d="M200 192 l15 -6 v12 Z M351 192 l-15 -6 v12 Z" fill="#a23b13"/>
+<circle cx="200" cy="192" r="4" fill="#152f2c"/>
+<text x="275.5" y="253" font-family="Arial,sans-serif" font-size="24" text-anchor="middle" fill="#8f3010">12 cm</text>
+</svg>

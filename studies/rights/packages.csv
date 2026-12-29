@@ -1,0 +1,65 @@
+voice,locale,theme,debug,archive,mirror,shallow_missing,complete_missing,after_font
+0,0,0,0,0,0,,font,
+0,0,0,0,0,1,font,font,
+0,0,0,0,1,0,unused_demo,font unused_demo,unused_demo
+0,0,0,0,1,1,font unused_demo,font unused_demo,unused_demo
+0,0,0,1,0,0,,font,
+0,0,0,1,0,1,font,font,
+0,0,0,1,1,0,unused_demo,font unused_demo,unused_demo
+0,0,0,1,1,1,font unused_demo,font unused_demo,unused_demo
+0,0,1,0,0,0,,font theme_image,theme_image
+0,0,1,0,0,1,font,font theme_image,theme_image
+0,0,1,0,1,0,unused_demo,font theme_image unused_demo,theme_image unused_demo
+0,0,1,0,1,1,font unused_demo,font theme_image unused_demo,theme_image unused_demo
+0,0,1,1,0,0,,font theme_image,theme_image
+0,0,1,1,0,1,font,font theme_image,theme_image
+0,0,1,1,1,0,unused_demo,font theme_image unused_demo,theme_image unused_demo
+0,0,1,1,1,1,font unused_demo,font theme_image unused_demo,theme_image unused_demo
+0,1,0,0,0,0,alternate_font,alternate_font font,alternate_font
+0,1,0,0,0,1,alternate_font font,alternate_font font,alternate_font
+0,1,0,0,1,0,alternate_font unused_demo,alternate_font font unused_demo,alternate_font unused_demo
+0,1,0,0,1,1,alternate_font font unused_demo,alternate_font font unused_demo,alternate_font unused_demo
+0,1,0,1,0,0,alternate_font,alternate_font font,alternate_font
+0,1,0,1,0,1,alternate_font font,alternate_font font,alternate_font
+0,1,0,1,1,0,alternate_font unused_demo,alternate_font font unused_demo,alternate_font unused_demo
+0,1,0,1,1,1,alternate_font font unused_demo,alternate_font font unused_demo,alternate_font unused_demo
+0,1,1,0,0,0,alternate_font,alternate_font font theme_image,alternate_font theme_image
+0,1,1,0,0,1,alternate_font font,alternate_font font theme_image,alternate_font theme_image
+0,1,1,0,1,0,alternate_font unused_demo,alternate_font font theme_image unused_demo,alternate_font theme_image unused_demo
+0,1,1,0,1,1,alternate_font font unused_demo,alternate_font font theme_image unused_demo,alternate_font theme_image unused_demo
+0,1,1,1,0,0,alternate_font,alternate_font font theme_image,alternate_font theme_image
+0,1,1,1,0,1,alternate_font font,alternate_font font theme_image,alternate_font theme_image
+0,1,1,1,1,0,alternate_font unused_demo,alternate_font font theme_image unused_demo,alternate_font theme_image unused_demo
+0,1,1,1,1,1,alternate_font font unused_demo,alternate_font font theme_image unused_demo,alternate_font theme_image unused_demo
+1,0,0,0,0,0,audio,audio font,audio
+1,0,0,0,0,1,audio font,audio font,audio
+1,0,0,0,1,0,audio unused_demo,audio font unused_demo,audio unused_demo
+1,0,0,0,1,1,audio font unused_demo,audio font unused_demo,audio unused_demo
+1,0,0,1,0,0,audio,audio font,audio
+1,0,0,1,0,1,audio font,audio font,audio
+1,0,0,1,1,0,audio unused_demo,audio font unused_demo,audio unused_demo
+1,0,0,1,1,1,audio font unused_demo,audio font unused_demo,audio unused_demo
+1,0,1,0,0,0,audio,audio font theme_image,audio theme_image
+1,0,1,0,0,1,audio font,audio font theme_image,audio theme_image
+1,0,1,0,1,0,audio unused_demo,audio font theme_image unused_demo,audio theme_image unused_demo
+1,0,1,0,1,1,audio font unused_demo,audio font theme_image unused_demo,audio theme_image unused_demo
+1,0,1,1,0,0,audio,audio font theme_image,audio theme_image
+1,0,1,1,0,1,audio font,audio font theme_image,audio theme_image
+1,0,1,1,1,0,audio unused_demo,audio font theme_image unused_demo,audio theme_image unused_demo
+1,0,1,1,1,1,audio font unused_demo,audio font theme_image unused_demo,audio theme_image unused_demo
+1,1,0,0,0,0,alternate_font audio,alternate_font audio font,alternate_font audio
+1,1,0,0,0,1,alternate_font audio font,alternate_font audio font,alternate_font audio
+1,1,0,0,1,0,alternate_font audio unused_demo,alternate_font audio font unused_demo,alternate_font audio unused_demo
+1,1,0,0,1,1,alternate_font audio font unused_demo,alternate_font audio font unused_demo,alternate_font audio unused_demo
+1,1,0,1,0,0,alternate_font audio,alternate_font audio font,alternate_font audio
+1,1,0,1,0,1,alternate_font audio font,alternate_font audio font,alternate_font audio
+1,1,0,1,1,0,alternate_font audio unused_demo,alternate_font audio font unused_demo,alternate_font audio unused_demo
+1,1,0,1,1,1,alternate_font audio font unused_demo,alternate_font audio font unused_demo,alternate_font audio unused_demo
+1,1,1,0,0,0,alternate_font audio,alternate_font audio font theme_image,alternate_font audio theme_image
+1,1,1,0,0,1,alternate_font audio font,alternate_font audio font theme_image,alternate_font audio theme_image
+1,1,1,0,1,0,alternate_font audio unused_demo,alternate_font audio font theme_image unused_demo,alternate_font audio theme_image unused_demo
+1,1,1,0,1,1,alternate_font audio font unused_demo,alternate_font audio font theme_image unused_demo,alternate_font audio theme_image unused_demo
+1,1,1,1,0,0,alternate_font audio,alternate_font audio font theme_image,alternate_font audio theme_image
+1,1,1,1,0,1,alternate_font audio font,alternate_font audio font theme_image,alternate_font audio theme_image
+1,1,1,1,1,0,alternate_font audio unused_demo,alternate_font audio font theme_image unused_demo,alternate_font audio theme_image unused_demo
+1,1,1,1,1,1,alternate_font audio font unused_demo,alternate_font audio font theme_image unused_demo,alternate_font audio theme_image unused_demo

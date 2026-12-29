@@ -1,0 +1,13 @@
+unit,rule,false_accept,false_reject,total
+mol/L,ignore_unit,0,161,241
+mol/L,round_first,40,0,241
+mol/L,float_difference,0,2,241
+mmol/L,ignore_unit,0,0,241
+mmol/L,round_first,40,0,241
+mmol/L,float_difference,0,2,241
+µmol/L,ignore_unit,0,161,241
+µmol/L,round_first,40,0,241
+µmol/L,float_difference,0,2,241
+μmol/L,ignore_unit,0,161,241
+μmol/L,round_first,40,0,241
+μmol/L,float_difference,0,2,241

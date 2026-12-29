@@ -1,0 +1,11 @@
+# When does giving a coding agent more time help?
+
+Continue https://www.nthpeak.tech/blog/long-running-coding-agents. CPython 3.10+, assertions enabled. Run `python3 gains.py` to regenerate gain_bounds.csv and witness.csv, then `python3 verify.py` here. [Reading notes](reading.md).
+
+A synthetic thought experiment, no real agent outcomes or causal estimates. We observe the same 100 task IDs in four conditions: a fresh start with 30 or 60 minutes, and a supplied reproducing test fixture with 30 or 60 minutes. Pass totals are 30,35,32,55. The extra half-hour improves net counts by five and 23. The difference in those gains is 18 percentage points. A gain means a task fails early and passes late in a given arm. A loss is the reverse. A fixture-only gain is a gain with the fixture but not a gain without it. It can include tasks already passing in both fresh runs. It is not synonymous with tasks solved only by the fixture, or evidence that a fixture caused a success.
+
+If no solved task can regress, the gain sets have sizes five and 23. They may overlap on zero to five IDs, so there are between 18 and 23 fixture-only gains. Allow at most k losses separately in each arm: fresh gains = 5 + fresh losses, fixture gains = 23 + fixture losses. Fresh losses cannot exceed 30, fixture losses cannot exceed 32. For sizes x,y, the intersection can be any integer from max(0,x+y−100) to min(x,y). The tight fixture-only bounds are max(0,18−min(k,30)) to 23+min(k,32). The accompanying table shows caps 0,1,5,18,32. At k=18 a zero is attainable. The fresh arm gains 23 and loses 18 while the fixture arm gains those same 23 with zero losses. The aggregate contrast is unchanged. At k=32 the range spans 0 through 55.
+
+There are 21,119 feasible (losses in each arm, overlap) summaries. They have no frequency interpretation. witness.csv has 800 binary rows in eight explicit endpoint constructions. The verifier recomputes margins, losses and bounds. Best-so-far scoring is monotone for nested checkpoints with a fixed deterministic grader and retained valid candidates. Last-artifact scoring need not be. Separate runs with different seeds are not automatically nested.
+
+中文。同一百个任务按是否提供复现用例、运行三十或六十分钟组成四列。统计仅在有用例时发生的由失败到成功的变化。八组构造有相同的列总数，不能用来估计产品实际故障率。

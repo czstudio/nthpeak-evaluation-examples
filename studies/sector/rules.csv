@@ -1,0 +1,17 @@
+segment,angle,A,B,C,D
+read,read,24,6,12,48
+read,invert,48,12,6,24
+read,first,24,6,6,24
+read,second,48,12,12,48
+invert,read,6,24,48,12
+invert,invert,12,48,24,6
+invert,first,6,24,24,6
+invert,second,12,48,48,12
+first,read,24,24,48,48
+first,invert,48,48,24,24
+first,first,24,24,24,24
+first,second,48,48,48,48
+second,read,6,6,12,12
+second,invert,12,12,6,6
+second,first,6,6,6,6
+second,second,12,12,12,12

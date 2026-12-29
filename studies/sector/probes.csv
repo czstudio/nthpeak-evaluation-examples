@@ -1,0 +1,16 @@
+cards,numeric_signatures,pass_fail_signatures,perfect_rules
+A,4,2,4
+B,4,2,4
+C,4,2,4
+D,4,2,4
+AB,8,4,2
+AC,16,4,1
+AD,8,4,2
+BC,8,4,2
+BD,16,4,1
+CD,8,4,2
+ABC,16,7,1
+ABD,16,7,1
+ACD,16,7,1
+BCD,16,7,1
+ABCD,16,10,1
