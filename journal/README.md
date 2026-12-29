@@ -1,8 +1,8 @@
 # Nth Peak research notes · 研究笔记
 
-These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Thirty-two longer studies have separate data and code linked below.
+These 43 short calculations accompany the English and Chinese articles. They include arithmetic examples, finite enumerations and illustrative scenarios. They do not train models. Thirty-four longer studies have separate data and code linked below.
 
-在本目录运行 `python3 check.py`，核对 43 个短算例及三十二项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
+在本目录运行 `python3 check.py`，核对 43 个短算例及三十四项研究的主要结果。短算例和完整研究分列。验算使用已发布的数据，不会调用模型，也不会重新构建 Django。
 
 Run `python3 check.py` from this directory with Python 3.10+ and the standard library. It works on a temporary copy. The check uses archived observations and does not repeat the historical Django run, launch LibreOffice or download upstream results. See each study for those steps.
 
@@ -26,7 +26,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [14.py](14.py) | [Eight correct out of ten. How precise is an 80% score?](https://www.nthpeak.tech/blog/eight-of-ten-wilson-interval) | [十次全过，能证明成功率超过八成吗？](https://www.nthpeak.tech/zh/blog/eight-of-ten-wilson-interval) | [looks](../studies/looks) |
 | [15.py](15.py) | [The library passed 87% of its tests. Can you install it?](https://www.nthpeak.tech/blog/from-mmmu-to-swe-cowork) | [单测平均通过率 87.2%，150 个库里只有 7 个完整过关](https://www.nthpeak.tech/zh/blog/from-mmmu-to-swe-cowork) | [map](../studies/map) |
 | [16.py](16.py) | [A four-column rights matrix for game repository purchases](https://www.nthpeak.tech/blog/game-asset-rights-matrix) | [游戏能随包运行，音乐文件能交给外包吗？](https://www.nthpeak.tech/zh/blog/game-asset-rights-matrix) |  |
-| [17.py](17.py) | [What to request with a game patch that migrates old saves](https://www.nthpeak.tech/blog/game-patch-migration-kit) | [老玩家一觉醒来，矿场怎么变成了集市？](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit) |  |
+| [17.py](17.py) | [What to request with a game patch that migrates old saves](https://www.nthpeak.tech/blog/game-patch-migration-kit) | [老玩家一觉醒来，矿场怎么变成了集市？](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit) | [migration](../studies/migration) |
 | [18.py](18.py) | [A unit-aware grader for chemistry answers](https://www.nthpeak.tech/blog/grader-calibration) | [删掉单位，判分器放过了一个千倍误差](https://www.nthpeak.tech/zh/blog/grader-calibration) |  |
 | [19.py](19.py) | [Why an 80 mm CAD Edit Passes Pitch Checks and Fails DRC](https://www.nthpeak.tech/blog/harbor-cad-dxf-clearance-verifier) | [孔距改到 80 毫米，为什么板边又薄了一毫米？](https://www.nthpeak.tech/zh/blog/harbor-cad-dxf-clearance-verifier) | [tolerance](../studies/tolerance) |
 | [20.py](20.py) | [Harbor-Format RL Environments: Spec, Oracle Gates, and Portability](https://www.nthpeak.tech/blog/harbor-format-rl-environments-guide) | [Harbor 环境能跑，拔掉网线再试一次](https://www.nthpeak.tech/zh/blog/harbor-format-rl-environments-guide) |  |
@@ -41,7 +41,7 @@ Run `python3 check.py` from this directory with Python 3.10+ and the standard li
 | [29.py](29.py) | [The Economics of RL Environments After the First Run](https://www.nthpeak.tech/blog/rl-environment-cost) | [第九轮才回本的 RL 环境，第六轮就得重建](https://www.nthpeak.tech/zh/blog/rl-environment-cost) | [retirement](../studies/retirement) |
 | [30.py](30.py) | [When a Better RLVR Training Signal Means a Worse Verifier](https://www.nthpeak.tech/blog/rlvr-verifier-errors) | [判分器放错了 2%，混合组却涨到近三倍](https://www.nthpeak.tech/zh/blog/rlvr-verifier-errors) | [credit](../studies/credit) |
 | [31.py](31.py) | [How many independent recoveries are in a robot dataset?](https://www.nthpeak.tech/blog/robot-detours) | [一千条机器人动作里，有几次真的在救场？](https://www.nthpeak.tech/zh/blog/robot-detours) | [robot](../studies/robot) |
-| [32.py](32.py) | [A save-game regression that a round-trip test misses](https://www.nthpeak.tech/blog/save-game-regression) | [存档读回来还是七枚金币。再开一次宝箱试试](https://www.nthpeak.tech/zh/blog/save-game-regression) |  |
+| [32.py](32.py) | [A save-game regression that a round-trip test misses](https://www.nthpeak.tech/blog/save-game-regression) | [存档读回来还是七枚金币。再开一次宝箱试试](https://www.nthpeak.tech/zh/blog/save-game-regression) | [claims](../studies/claims) |
 | [33.py](33.py) | [Does a multimodal STEM question actually need its figure?](https://www.nthpeak.tech/blog/scientific-agent-data) | [这道读图题，拿走图还能答吗？](https://www.nthpeak.tech/zh/blog/scientific-agent-data) | [blind](../studies/blind) |
 | [34.py](34.py) | [A replay record for scientific AI evaluations](https://www.nthpeak.tech/blog/scientific-replay-record) | [同一份数据，两台机器算出两个标准差](https://www.nthpeak.tech/zh/blog/scientific-replay-record) | [variance](../studies/variance) |
 | [35.py](35.py) | [How to score numerical answers near zero](https://www.nthpeak.tech/blog/scoring-near-zero) | [从正一变成负一，判分器为什么还给满分？](https://www.nthpeak.tech/zh/blog/scoring-near-zero) | [units](../studies/units) |

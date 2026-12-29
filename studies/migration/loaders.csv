@@ -1,0 +1,11 @@
+reader,schema,input,expected,first,second,correct
+control,1,0,harbor,harbor,harbor,1
+control,1,1,quarry,market,market,0
+control,2,harbor,harbor,harbor,harbor,1
+control,2,market,market,market,market,1
+control,2,quarry,quarry,quarry,quarry,1
+patched,1,0,harbor,harbor,harbor,1
+patched,1,1,quarry,quarry,quarry,1
+patched,2,harbor,harbor,harbor,harbor,1
+patched,2,market,market,market,market,1
+patched,2,quarry,quarry,quarry,quarry,1

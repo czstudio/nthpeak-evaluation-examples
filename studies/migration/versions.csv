@@ -1,0 +1,4 @@
+build,save_schema,zero_based_display_order,stored_field,migration_rule
+1.0,1,harbor / quarry,slot,source manifest for old slots
+2.0-control,2,harbor / market / quarry,checkpoint,incorrectly reads old slots against the new order
+2.0-patch,2,harbor / market / quarry,checkpoint,reads old slots against the 1.0 order

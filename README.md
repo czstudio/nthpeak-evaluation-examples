@@ -2,11 +2,19 @@
 
 [nthpeak](https://www.nthpeak.tech/about) (publishing academically as **[tokenwave](https://tokenwave.ai/research/)**) publishes nine small, synthetic exercises for testing an evaluation harness or RLVR verifier before running a model. All answers are public. Exclude these examples from scored holdouts. No customer data or commercial task collections are included.
 
-## Invoice reconciliation in v1.19.0 · 发票错配实验
+## Save-game evaluation in v1.20.0 · 存档回放与迁移
 
-[Download v1.19.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.19.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
+[Download v1.20.0](https://github.com/czstudio/nthpeak-evaluation-examples/releases/tag/v1.20.0) · [43 bilingual notes](journal/README.md) · [Citation](CITATION.cff)
 
-Run `python3 -B journal/check.py` for 43 examples and selected results across 32 studies.
+Run `python3 -B journal/check.py` for 43 examples and selected results across 34 studies.
+
+**[When a full tour hides a swapped reward](studies/claims)** · [English](https://www.nthpeak.tech/blog/save-game-regression#last-chest) · [中文](https://www.nthpeak.tech/zh/blog/save-game-regression#last-chest)
+
+Compare [255 reading schedules](studies/claims/schedules.csv) on 4,830 ordered substitutions. A final balance can be perfect even if the replay paid the wrong chest. The [fault mixture](studies/claims/mixture.csv) changes which two readings work best.
+
+**[Four old saves for 49 single moves](studies/migration)** · [English](https://www.nthpeak.tech/blog/game-patch-migration-kit#four-saves) · [中文](https://www.nthpeak.tech/zh/blog/game-patch-migration-kit#four-saves)
+
+Try the [lookup tables](studies/migration/batches.csv) and [historical loader](studies/migration/replay.py). A one-entry overwrite requires a different test panel. These experiments use synthetic Python records, with no game engine or player data.
 
 **[How £2.53m could move across invoices with 11,958 subtotals unchanged](studies/ledger)** · [English](https://www.nthpeak.tech/blog/dataset-delivery#invoice-swap) · [中文](https://www.nthpeak.tech/zh/blog/dataset-delivery#invoice-swap)
 
@@ -183,7 +191,7 @@ Read the [SWE-bench Verified weighting study](https://www.nthpeak.tech/blog/swe-
 
 ## Reproduce all nine examples
 
-Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.19.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
+Download the [release archive](https://github.com/czstudio/nthpeak-evaluation-examples/archive/refs/tags/v1.20.0.zip) and open the extracted directory. With [uv](https://docs.astral.sh/uv/) installed, run:
 
 ```sh
 uv run reproduce.py
