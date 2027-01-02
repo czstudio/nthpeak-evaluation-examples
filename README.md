@@ -6,6 +6,8 @@
 
 [Run the nine examples](https://www.nthpeak.tech/evaluation-examples) · [Browse all 43 studies](journal/README.md) · [Download synthetic evaluation data](studies/synthetic-data.md) · [中文数据说明](studies/synthetic-data.zh.md)
 
+**On Hugging Face:** [nthpeak-evaluation-examples (v1.5.0, CC-BY-4.0)](https://huggingface.co/datasets/aistudioyes/nthpeak-evaluation-examples) — the nine verification controls with oracle/nop/shortcut expected outputs, browsable on the Hub.
+
 The [dataset card](studies/synthetic-data.md) covers 14 CSV files from eight synthetic studies. Other studies analyze published results or third-party data. For example, the [invoice audit](studies/ledger) uses UCI Online Retail. Check the individual study for provenance and reuse terms.
 
 [Run the coding-agent regression test](coding/README.md) · [中文复现指南](coding/README.zh.md) · [Case-level results](coding/expected.json)
